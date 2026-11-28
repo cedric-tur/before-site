@@ -9,6 +9,22 @@ versionné. L'historique git réel démarre au premier commit.
 
 ## 28 novembre 2026
 
+- **La page `/auteur/` est réécrite par Cédric.** Le portrait passe de 320 à
+  200 pixels de large, le texte est le sien. L'introduction dit maintenant
+  « J'enseigne le yoga depuis 2015 et mon objectif est la précision du placement
+  corporel dans chaque posture », suivie de la trame commune aux corps raides et aux
+  corps souples. « Pourquoi Before-S » gagne le soir à côté du matin et
+  la gratuité, et perd la phrase sur le procédé.
+
+- **2 passages retirés à sa demande, et les raisons comptent.** Le paragraphe
+  « J'ai passé 1 an à réécrire chaque posture, et 1 an et demi à
+  détourer les 90 postures » disparaît : *« les gens ne doivent pas savoir
+  combien de temps cela m'a pris, ça amène du jugement »*. Et la mention du
+  shiatsu et du modelage corporel quitte le texte visible : *« les gens n'ont pas
+  besoin de connaître mon pedigré »*. Elle reste dans la fiche structurée,
+  invisible aux lecteurs, pour les moteurs de recherche.
+
+
 - **Le mot « massage » quitte le site.** *Décision de Cédric.* Ce que la loi
   réserve aux masseurs-kinésithérapeutes, c'est l'acte à visée
   thérapeutique, et le massage de bien-être a plutôt été admis par les
