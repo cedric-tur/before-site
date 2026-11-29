@@ -613,6 +613,52 @@ clients pour un service analogue est permise avec un lien de désinscription, ma
 durée de conservation autorisée, relation commerciale plus 3 ans, est **écoulée
 depuis 2023**. Il en a été averti, c'est sa décision.
 
+**capzen.fr refait et publié le 29 novembre 2026.** À savoir avant toute intervention
+future : **le site servi est le dossier `mobile`, pas `www`**. `www` contient le site de
+2014 de shiatsu-thai-paris.fr, qui n'est plus servi. J'ai perdu une heure sur le mauvais
+dossier. Le site compte désormais **7 pages** : accueil, 5 présentations
+(shiatsu, yoga, méditation, modelage corps, thaï au sol) et `ma-formation`.
+
+Retiré : les 12 rangées de vidéos YouTube, toute la réservation (menu, cartes,
+page de confirmation, WordPress fermé par un `.htaccess`), les blocs et boutons de
+réseaux sociaux, le chargeur et les modules Facebook, le téléphone, l'adresse
+postale et le Gmail du pied de page, les balises cachées d'adresse professionnelle, les
+liens sortants vers Iokaï, les Thermes marins et Aquatonic, et la page Partenaires, qui
+publiait le portable d'une réflexologue au nom d'une activité fermée.
+
+Ajouté : un bandeau sur chaque page, *« L'activité a pris fin. Je me consacre au
+yoga avec la méthode Before-S, des postures accessibles peu importe votre souplesse.
+Retrouvez-moi sur before-s.com »*, et un pied de page réduit à l'essentiel avec
+`contact@capzen.fr`. **Le cabinet était au quartier des Batignolles, Paris 17**, et non
+Paris 18, qui était son domicile de 2018 à 2020 : corrigé partout, le quartier
+parlant mieux qu'un arrondissement. Les 104 liens internes sont devenus **relatifs**, ce
+qui permet de prévisualiser le site hors ligne et le prépare à https.
+
+**Le blocage qui reste.** Le domaine expiré `shiatsu-thai-paris.fr` est le **domaine
+principal** de l'hébergement, et OVH interdit de détacher un domaine principal :
+l'API répond `can't delete primary domain`. Seul le support peut le remplacer. Le
+certificat gratuit a finalement pu être demandé **par domaine**, en cochant capzen.fr
+et www.capzen.fr sans le domaine mort. Son déploiement est progressif sur les serveurs
+d'OVH, de quelques minutes à plusieurs heures.
+
+**Les commentaires Facebook sont perdus, définitivement.** Pas à cause de la version
+v2.4 du module, comme je le croyais, mais parce que **Meta a supprimé les modules sociaux
+« J'aime » et « Commentaires » pour les sites externes le 10 février 2026**,
+sans remplacement, en les faisant « se dégrader en éléments invisibles ».
+L'outil de modération a disparu avec eux. Les archives d'internet ont conservé les
+pages mais pas les commentaires, qui étaient servis dans un cadre par Facebook. Ne plus
+chercher. Les nouveaux témoignages viendront des réponses aux SMS et au courriel.
+
+**La base de données `shiatsuty2`** existe toujours sur l'hébergement, 950 ko,
+MySQL 8. Elle n'est joignable que depuis le réseau interne d'OVH. 2 exports de 2019 et
+2020 ont été rapatriés et **2 sauvegardes SQL qui traînaient dans un dossier
+servi par le web ont été supprimées du serveur le 28 novembre** : elles
+contenaient plus de 1 000 adresses de clients, téléphones et rendez-vous compris, et
+étaient téléchargeables par quiconque connaissait leur nom.
+
+**Sauvegarde complète du site avant intervention** dans
+`C:\Users\cedri\capzen-sauvegarde-2026-11-28`, les 2 dossiers et les 2 exports SQL.
+
 **Branché en novembre 2026** : les 3 liens de paiement Stripe de la boutique, les
 mentions légales, les CGV, la politique de confidentialité, et le formulaire
 d'inscription à la lettre d'information, présent au bas des articles du blog.
