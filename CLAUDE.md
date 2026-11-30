@@ -233,6 +233,21 @@ sur toutes les pages.
 **3. Pas de vocabulaire spirituel ni de sanskrit** sur les pages gratuites. Le nom sanskrit
 d'une posture peut apparaître sur les planches et dans la partie payante, jamais comme accroche.
 
+**Précision du 30 novembre 2026, en préparant l'article sur le nom des postures.**
+La règle vise le sanskrit **décoratif**, pas le sanskrit **expliqué**. Cédric :
+*« il faut parler du sanskrit, déjà pour avoir du référencement et parce que le
+yoga vient d'Inde où la langue ancienne utilisée était le sanskrit »*.
+
+- **Interdit** : le mot posé là pour impressionner, qui demande au lecteur d'apprendre
+  un vocabulaire avant de bouger. *« Pratiquez Adho Mukha Svanasana pour délier vos
+  épaules »*.
+- **Admis** : le mot dont on explique le sens, et qui apprend quelque chose. *« vajra
+  signifie à la fois foudre et diamant, et c'est pour cela que 2 professeurs ne donnent
+  pas le même nom à la même posture »*.
+
+Le test : si l'on peut retirer le mot sanskrit sans rien perdre, c'est qu'il était
+décoratif. Un titre ou une accroche n'en porte jamais.
+
 **4. Vouvoiement**, sur tout le site.
 
 **4 ter. Aucun tiret cadratin.** Le tiret long, celui que les traitements de texte
