@@ -86,6 +86,8 @@ arrivant sur le site, et le discours est « découvrez sans, équipez-vous ensui
 1 posture est retirée (12 → 11) et les 2 autres deviennent plus engageantes, les bras devant
 tenir là où la sangle laissait relâcher.
 
+**Les accroches annoncent 12 postures, pas 11.** *Décision de Cédric, 6 décembre 2026 :* « l'accroche avec les 12 postures doit rester car on doit avoir les sangles, c'est juste que j'ai aménagé sans les sangles pour que tout le monde puisse faire l'éveil musculaire ». L'éveil compte donc 12 postures partout dans les textes de présentation. Le 11 n'apparaît que là où le sélecteur de mode le produit, dans les durées et les listes de postures. Ne pas brancher `data-dur-sans` sur le nombre de postures d'une accroche.
+
 L'argument est **pédagogique, jamais commercial** : la sangle ne rend pas la posture possible,
 elle permet de s'y détendre. On explique le mécanisme, on ne pousse pas à l'achat.
 Le discours est « découvrez sans, équipez-vous ensuite ».
@@ -494,6 +496,34 @@ l'encadré « Vous manquez de mobilité ? » de l'accueil, qui mène à `/mobili
 **vidéo d'une vingtaine de secondes, en accéléré, sur la musique de Modjo**. Courte
 et démonstrative, elle montre l'installation plutôt qu'elle ne guide une séance.
 Son bouton d'écoute a donc disparu de l'accueil, et il ne faut pas le remettre.
+
+**La licence de la musique Modjo, relevée le 4 décembre 2026.** *« Savior Eyes »*,
+licence de synchronisation et de master du 15 octobre 2025 entre Finger Printz Music,
+pour Modjo Music, et Cédric Turmel, complétée d'un avenant n° 1 signé fin
+septembre 2026. Ce qu'il faut en savoir avant tout montage :
+
+- **Les réseaux sociaux sont couverts.** L'avenant autorise expressément les vidéos
+  promotionnelles et les vidéos de présentation des cours, publiées sur le site, la
+  chaîne YouTube et les comptes de réseaux sociaux, y compris quand ce site vend un
+  abonnement et du matériel. BEFORE-S y est nommée comme affiliée autorisée.
+- **Interdiction de toucher au morceau.** On peut le raccourcir, poser un fondu
+  d'entrée et de sortie, et baisser son volume sous une voix. Rien d'autre.
+  **Accélérer la bande son est donc exclu** : dans une version accélérée, l'image
+  s'accélère et la musique reste à sa vitesse d'origine.
+- **Aucun revenu ne peut être tiré du morceau lui-même.**
+- **Le crédit complet doit figurer**, celui du carton de fin, conservé chez Cédric
+  dans `credit-modjo.pdf`.
+- **Accord écrit préalable.** Toute version finale se soumet à Finger Printz avant
+  diffusion publique. Cela vaut pour chaque nouveau montage, pas une fois pour toutes.
+- **La licence court jusqu'en novembre 2031.**
+
+Les pièces sont chez Cédric, hors du dépôt, dans `Documents\BEFORE-S - Juridique`.
+
+**Les versions portrait de l'éveil accéléré, produites le 4 décembre 2026**, sont
+dans `Bureau\INSTAGRAM Before-S` chez Cédric, hors du dépôt : 3 traitements du cadre
+en 2 durées, 15 secondes et 68 secondes. Elles ne sont pas publiées tant que Finger
+Printz n'a pas donné son accord écrit. ffmpeg a été installé à cette occasion sur
+le poste, version 9.1.
 
 **Infrastructure prévue**
 - Paiement : **Stripe Payment Link**

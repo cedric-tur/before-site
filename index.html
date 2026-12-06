@@ -1108,6 +1108,7 @@ a { color: inherit; }
    courante, il devient donc sombre sur l'or tout seul. */
 .porte__btn {
   display: inline-flex; align-items: center; justify-content: center;
+  flex-wrap: wrap; gap: 0 .55rem;
   padding: 1.1rem 2rem; border-radius: var(--radius-lg);
   background: var(--or); border: 1px solid var(--or);
   color: var(--fonce); text-decoration: none; font-size: var(--step-2);
@@ -1115,6 +1116,11 @@ a { color: inherit; }
 }
 .porte__btn:hover { filter: brightness(1.08); }
 .porte__btn:focus-visible { outline: 2px solid var(--accent-lift); outline-offset: 3px; }
+/* « en vidéo » se pose après le verrou de la marque, un cran plus petit.
+   Le tracé manuscrit est un bloc de 4,82 em qui ne se coupe jamais : sans
+   flex-wrap le bouton déborderait d'un téléphone étroit, le suffixe passe
+   donc sous le nom. */
+.porte__suf { font-size: var(--step-1); }
 /* Pas de largeur maximale : la phrase doit tenir sur 1 ligne a cote du
    bouton sur un ecran large. min-width: 0 est indispensable, sans quoi
    l'element flex se dimensionne sur son contenu et deborde a droite sur un
@@ -1900,8 +1906,9 @@ fill="currentColor" stroke="none">
       <div class="porte">
         <a class="porte__btn" href="before-start/">
           <span class="bs"><span class="pre">Before-</span><span class="s">Start</span></span>
+          <span class="porte__suf">en vidéo</span>
         </a>
-        <p class="porte__txt">Avant de commencer, familiarisez-vous avec ces 3 vidéos.</p>
+        <p class="porte__txt">Avant de commencer, familiarisez-vous avec ces 12 postures.</p>
       </div>
 
       <!-- Porte vers /mobilite/, hors menu : le texte et la video y vivent,
