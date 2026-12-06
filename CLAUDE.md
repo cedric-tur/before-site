@@ -86,7 +86,7 @@ arrivant sur le site, et le discours est « découvrez sans, équipez-vous ensui
 1 posture est retirée (12 → 11) et les 2 autres deviennent plus engageantes, les bras devant
 tenir là où la sangle laissait relâcher.
 
-**Les accroches annoncent 12 postures, pas 11.** *Décision de Cédric, 6 décembre 2026 :* « l'accroche avec les 12 postures doit rester car on doit avoir les sangles, c'est juste que j'ai aménagé sans les sangles pour que tout le monde puisse faire l'éveil musculaire ». L'éveil compte donc 12 postures partout dans les textes de présentation. Le 11 n'apparaît que là où le sélecteur de mode le produit, dans les durées et les listes de postures. Ne pas brancher `data-dur-sans` sur le nombre de postures d'une accroche.
+**Les accroches annoncent 12 postures, pas 11.** *Décision de Cédric, 6 décembre 2026 :* « l'accroche avec les 12 postures doit rester car on doit avoir les sangles, c'est juste que j'ai aménagé sans les sangles pour que tout le monde puisse faire l'éveil musculaire ». L'éveil compte donc 12 postures partout dans les textes de présentation. Le 11 n'apparaît que là où le sélecteur de mode le produit, dans les durées et les listes de postures. Ne pas brancher `data-dur-sans` sur le nombre de postures d'une accroche. **Le même jour, Cédric a retiré le nombre de la phrase sous le bouton Before-Start**, qui dit désormais « Avant de commencer, familiarisez-vous avec chaque mouvement » : une phrase qui ne compte pas ne peut pas contredire le bandeau. Le 12 reste dans le bandeau d'ouverture.
 
 L'argument est **pédagogique, jamais commercial** : la sangle ne rend pas la posture possible,
 elle permet de s'y détendre. On explique le mécanisme, on ne pousse pas à l'achat.
