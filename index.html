@@ -1107,7 +1107,7 @@ a { color: inherit; }
    l'accent. Le trace manuscrit de la marque est un masque sur la couleur
    courante, il devient donc sombre sur l'or tout seul. */
 .porte__btn {
-  display: inline-flex; align-items: center; justify-content: center;
+  display: inline-flex; align-items: baseline; justify-content: center;
   flex-wrap: wrap; gap: 0 .55rem;
   padding: 1.1rem 2rem; border-radius: var(--radius-lg);
   background: var(--or); border: 1px solid var(--or);
@@ -1119,7 +1119,12 @@ a { color: inherit; }
 /* « en vidéo » se pose après le verrou de la marque, un cran plus petit.
    Le tracé manuscrit est un bloc de 4,82 em qui ne se coupe jamais : sans
    flex-wrap le bouton déborderait d'un téléphone étroit, le suffixe passe
-   donc sous le nom. */
+   donc sous le nom.
+   align-items: baseline et non center : le tracé manuscrit descend de .58 em
+   sous la ligne d'écriture, donc la boîte du nom est bien plus haute que celle
+   du suffixe. Centrées l'une sur l'autre, les 2 lignes d'écriture ne tombaient
+   pas au même niveau. Alignées sur la ligne d'écriture, « Start » et
+   « en vidéo » reposent sur la même base. */
 .porte__suf { font-size: var(--step-1); }
 /* Pas de largeur maximale : la phrase doit tenir sur 1 ligne a cote du
    bouton sur un ecran large. min-width: 0 est indispensable, sans quoi
