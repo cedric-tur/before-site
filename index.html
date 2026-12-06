@@ -1387,6 +1387,32 @@ a { color: inherit; }
 
 /* Bande dont l'en-tete est centre. Le titre des 90 postures le demande :
    le repertoire s'annonce au milieu de la page, pas en marge. */
+/* Les premiers retours recus. Grille qui retombe sur 1 colonne sous 42 rem.
+   Le texte garde la police de lecture : un temoignage doit ressembler a une
+   voix, pas a un element d'interface. Les guillemets sont poses en CSS et non
+   dans le texte, pour qu'une citation copiee reste propre. Les 2 personnes ont
+   donne leur accord par SMS et ont choisi leur prenom seul : pas d'initiale de
+   nom de famille, c'est la forme des faux temoignages. */
+.dires {
+  display: grid; gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+}
+.dire {
+  margin: 0; padding: 1.7rem 1.9rem;
+  background: var(--fonce); border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+}
+.dire blockquote {
+  margin: 0; font-family: "Newsreader", serif;
+  font-size: var(--step-0); line-height: 1.68; text-wrap: pretty;
+}
+.dire blockquote::before { content: "« "; color: var(--or); }
+.dire blockquote::after  { content: " »"; color: var(--or); }
+.dire figcaption {
+  margin-top: 1.1rem; font-family: "Archivo", sans-serif;
+  font-size: var(--step--1); letter-spacing: .09em;
+  text-transform: uppercase; color: var(--or);
+}
 .band--centre .band__head { text-align: center; justify-items: center; }
 
 .note { margin-top: 1.5rem; font-size: .95rem; color: var(--ink-muted); }
@@ -1923,6 +1949,29 @@ fill="currentColor" stroke="none">
         <a class="btn" href="mobilite/">Visionnez cet éveil adapté</a>
       </div>
 
+    </div>
+  </section>
+
+  <!-- Les 2 premiers retours, decembre 2026. Accords de publication obtenus
+       par SMS, les messages complets sont hors du depot dans before-s-retours.
+       Place ici volontairement : le visiteur vient de voir les 12 postures et
+       le bouton Before-Start, c'est le moment ou il se demande si cela vaut
+       son quart d'heure. -->
+  <section class="band band--tint">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 class="sm">Les premiers retours</h2>
+      </div>
+      <div class="dires">
+        <figure class="dire">
+          <blockquote>Je suis moi-même une pratiquante de yoga et j'ai parfois recours à des vidéos et tutos. Le vôtre est très clair, facile à comprendre, ludique, il permet plein de possibilités. Vos explications sont elles aussi très claires, la voix agréable, elle accompagne bien le mouvement. Franchement, c'est un bon site qui fait moins commercial ou IA que ceux que j'ai pu regarder parfois.</blockquote>
+          <figcaption>Stéphanie</figcaption>
+        </figure>
+        <figure class="dire">
+          <blockquote>Ta voix très claire et agréable, tes explications sont précises. Moi qui ne suis pas très partante pour des cours en visio, là ça me convient pour reprendre ou entretenir le yoga, faire un minimum de postures chez moi guidée et accompagnée. Merci, j'adore !</blockquote>
+          <figcaption>Sylvie</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
