@@ -2527,7 +2527,7 @@ fill="currentColor" stroke="none">
      et ne doit JAMAIS porter de cle d'API, sinon n'importe qui pourrait lire
      la liste des contacts. Le champ email_address_check est le piege a robots
      attendu par Brevo : il reste vide et hors ecran, ne pas le supprimer. -->
-<section class="lettre">
+<section class="lettre" id="lettre">
   <div class="wrap">
     <div class="membre__form">
       <h3>Recevez les nouvelles séances à venir et des conseils</h3>
@@ -2578,9 +2578,17 @@ fill="currentColor" stroke="none">
   var VIEWS = ["accueil", "seances", "postures", "methode", "boutique"];
 
   /* ---------- routage par ancre ---------- */
+  /* Une ancre qui n'est pas une vue n'est plus jetee : si elle designe un
+     element reel de la page, on ouvre l'accueil et on descend jusqu'a lui.
+     Sans cela, #lettre et #membre ramenaient en haut de l'accueil, parce que
+     le scrollTo(0, 0) de fin de fonction annulait le saut du navigateur. */
   function route() {
     var id = (location.hash || "#accueil").slice(1);
-    if (VIEWS.indexOf(id) === -1) { id = "accueil"; }
+    var cible = null;
+    if (VIEWS.indexOf(id) === -1) {
+      cible = id ? document.getElementById(id) : null;
+      id = "accueil";
+    }
 
     VIEWS.forEach(function (name) {
       var view = document.getElementById("view-" + name);
@@ -2596,7 +2604,20 @@ fill="currentColor" stroke="none">
       }
     });
 
-    window.scrollTo(0, 0);
+    allerA(cible);
+  }
+
+  /* Le saut doit attendre le chargement complet : les images de la page sont
+     encodees dans le document et tant qu'elles ne sont pas posees, la hauteur
+     des blocs change encore. Un scrollIntoView lance trop tot vise une
+     position qui n'existera plus. */
+  function allerA(cible) {
+    if (!cible) { window.scrollTo(0, 0); return; }
+    var saut = function () {
+      requestAnimationFrame(function () { cible.scrollIntoView(); });
+    };
+    if (document.readyState === "complete") { saut(); }
+    else { window.addEventListener("load", saut, { once: true }); }
   }
 
   window.addEventListener("hashchange", route);
