@@ -28,6 +28,65 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Before-S, 12 postures à pratiquer dans son lit">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Donnees structurees : dit a Google que Before-S et Cedric TURMEL sont
+     une meme entite, et relie le site a ses profils publics. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://before-s.com/#site",
+      "url": "https://before-s.com/",
+      "name": "Before-S",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://before-s.com/#organisation"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://before-s.com/#organisation",
+      "name": "Before-S",
+      "url": "https://before-s.com/",
+      "email": "contact@before-s.com",
+      "logo": "https://before-s.com/photo-marque/before-s.png",
+      "founder": {
+        "@id": "https://before-s.com/auteur/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://before-s.com/#accueil",
+      "url": "https://before-s.com/",
+      "name": "Méthode Before-S",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://before-s.com/#site"
+      },
+      "about": {
+        "@id": "https://before-s.com/auteur/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://before-s.com/auteur/#person",
+      "name": "Cédric TURMEL",
+      "givenName": "Cédric",
+      "familyName": "TURMEL",
+      "jobTitle": "Professeur de yoga",
+      "url": "https://before-s.com/auteur/",
+      "image": "https://before-s.com/photo-moi/cedric-turmel.png",
+      "worksFor": {
+        "@id": "https://before-s.com/#organisation"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/cedricturmel"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="fonts/fonts.css">
 
 <style>
@@ -2571,6 +2630,7 @@ fill="currentColor" stroke="none">
       <a href="#methode">La méthode</a>
       <a href="#boutique">Boutique</a>
       <a href="blog/">Blog</a>
+      <a href="auteur/">L’auteur</a>
       <a href="#methode">Contact</a>
     </nav>
     <p class="foot__legal">
