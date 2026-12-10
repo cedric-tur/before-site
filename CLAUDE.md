@@ -521,9 +521,26 @@ Les pièces sont chez Cédric, hors du dépôt, dans `Documents\BEFORE-S - Jurid
 
 **Les versions portrait de l'éveil accéléré, produites le 4 décembre 2026**, sont
 dans `Bureau\INSTAGRAM Before-S` chez Cédric, hors du dépôt : 3 traitements du cadre
-en 2 durées, 15 secondes et 68 secondes. Elles ne sont pas publiées tant que Finger
-Printz n'a pas donné son accord écrit. ffmpeg a été installé à cette occasion sur
+en 2 durées, 15 secondes et 68 secondes. ffmpeg a été installé à cette occasion sur
 le poste, version 9.1.
+
+**Gino Olivieri a donné son accord écrit le 10 décembre 2026 à 15 h 41**, en réponse
+au courriel du 9 décembre : *« All good Cedric, thank you for this, go ahead. »*
+La preuve est conservée en 2 endroits chez Cédric, hors du dépôt :
+`Documents\BEFORE-S - Juridique` et `Bureau\Claude - archives par theme\04 - Musique Modjo`,
+sous le nom `2026-12-10 accord Gino - Reel Instagram 23s Savior Eyes.pdf`.
+
+**Ce que cet accord couvre, et rien d'autre** : le montage `before-S Insta - VERSION B
+a publier.mp4`, 27,1 Mo, 23,7 s, 1080x1920, carton de fin raccourci de 5 s à 2,4 s, et
+une ligne de crédit sous le logo Before-S présente du premier au dernier plan,
+*« Savior Eyes . MODJO . under license from Finger Printz Entertainment Group »*.
+L'article 11(g) impose une nouvelle soumission **à chaque montage**, même avec le même
+morceau. Ne jamais traiter cet accord comme un blanc-seing.
+
+**Le crédit complet des 9 lignes doit figurer dans la légende de chaque publication**,
+en plus du carton de fin. Cédric s'y est engagé par écrit auprès de Gino et l'annexe A
+l'exige. Le texte est dans `04 - Musique Modjo\credit.txt` et la légende prête à coller
+dans `Bureau\INSTAGRAM Before-S\legende publication instagram.txt`.
 
 **Infrastructure prévue**
 - Paiement : **Stripe Payment Link**
@@ -556,6 +573,14 @@ le poste, version 9.1.
 - **Aucun compte utilisateur.** Après paiement, Stripe redirige vers une adresse d'accès
   impossible à deviner, envoyée aussi par e-mail. Pas de mot de passe à gérer. On n'ajoutera
   de vrais comptes (Memberstack, Outseta) que si le volume le justifie un jour.
+- **Instagram : `instagram.com/beforesyoga`**, ouvert le 10 décembre 2026. Photo de
+  profil carrée tirée de `photo-moi/cedric-turmel.png`, rangée dans
+  `Bureau\INSTAGRAM Before-S\photo profil instagram.jpg`. Le champ Nom affiche encore
+  « TURMEL Cédric » : Instagram limite à 2 changements par 14 jours, **à remplacer par
+  « Cédric Turmel | Before-S » vers le 24 décembre 2026**. L'ancien compte
+  `capzen.ced`, 135 abonnés, est conservé avec une bio qui renvoie vers le nouveau.
+  Cédric a écarté l'échange de pseudos : les 135 sont des amis, il préfère les
+  réinviter depuis un compte propre. **Reste à ajouter dans `sameAs`.**
 
 ---
 
@@ -563,9 +588,18 @@ le poste, version 9.1.
 
 - Marque déposée, domaines réservés, société créée
 - Vidéos tournées (deux angles), plans drone sur deux postures de l'éveil
-- **Les 12 audios de l'offre gratuite sont en ligne.** Les masters du 7 novembre 2026 remplacent
-  ceux d'octobre pour Before-Sleep et Before-Standup, et Before-Speed arrive. Il n'en
-  manque aucun : la version adaptée, qu'on attendait, n'aura pas d'audio.
+- **Les 12 audios de l'éveil musculaire sont en ligne.** Les masters du 7 novembre 2026 remplacent
+  ceux d'octobre pour Before-Sleep et Before-Standup, et Before-Speed arrive. La version
+  adaptée, qu'on attendait, n'aura pas d'audio.
+
+  **Mais 4 des 8 séances gratuites n'ont toujours aucun audio**, relevé le 10 décembre 2026 :
+  **Before-Sport, Before-Step 1, Before-Step 2 et Before-School** portent un `data-audio=""`
+  sur l'accueil. Leur carte affiche une durée et un bouton inactif. Ce qui est réellement
+  écoutable aujourd'hui, ce sont **4 durées d'un même éveil musculaire** plus les 3 versions
+  d'apprentissage de Before-Start. **Ne jamais écrire « 8 séances gratuites » dans un texte
+  public tant que ces 4 audios manquent** : le visiteur venu d'Instagram trouve 4 boutons
+  morts. La formule de remplacement est « gratuit et sans inscription », qui dit la vraie
+  barrière sans avancer de nombre. Le 8 redeviendra juste le jour où les 4 audios existeront.
   **Recette d'encodage, à reprendre telle quelle** : coupe sous 70 Hz, puis loudnorm
   EBU R128 en 2 passes vers -16,0 LUFS et -1,5 dB de pic vrai, sortie AAC 96 kbit/s
   stéréo 48 kHz avec `-movflags +faststart`. Les 2 passes ne sont pas un luxe :
@@ -693,6 +727,27 @@ sans remplacement, en les faisant « se dégrader en éléments invisibles ».
 L'outil de modération a disparu avec eux. Les archives d'internet ont conservé les
 pages mais pas les commentaires, qui étaient servis dans un cadre par Facebook. Ne plus
 chercher. Les nouveaux témoignages viendront des réponses aux SMS et au courriel.
+
+**Le premier témoignage est arrivé le 10 décembre 2026.** Stéphanie, après avoir essayé
+l'éveil musculaire, par SMS. Elle a donné son accord écrit le même jour pour une citation
+sous son prénom seul, sans limiter les supports. Le texte intégral de son retour **et**
+celui de son accord sont conservés dans
+`Bureau\Claude - archives par theme\01 - Before-S la marque\temoignages eleves.txt` :
+c'est la preuve du consentement, elle doit survivre à tout.
+
+Ce qui est publié est le bloc `.mot` de `/before-start/`. Les règles à tenir pour les
+suivants : demander l'accord avant publication et sous quel nom ; conserver le retour
+et l'accord dans ce fichier ; **ne jamais retoucher leurs mots**, une phrase trop bien
+écrite ne ressemble plus à un témoignage ; **ne pas baliser en données structurées
+`Review`**, Google ignore les avis qu'un site publie sur lui-même depuis 2019 et une
+balise mal posée expose à une pénalité manuelle ; et écarter toute phrase qui promet
+de soigner, même donnée de bon cœur, car c'est le site qui répond de ce qu'il affiche.
+
+Ce qu'elle valide, et qui vaut plus que le compliment : *« j'apprécie d'avoir une petite
+explication sur les bienfaits de chacune des postures, ça aide à comprendre et centrer
+son mouvement et du coup les effets sont plus notables »*. C'est la confirmation que le
+choix d'expliquer chaque posture, qu'on aurait pu croire superflu, change ce qu'elle
+ressent. C'est l'argument à opposer à ceux qui déroulent sans expliquer.
 
 **La base de données `shiatsuty2`** existe toujours sur l'hébergement, 950 ko,
 MySQL 8. Elle n'est joignable que depuis le réseau interne d'OVH. 2 exports de 2019 et

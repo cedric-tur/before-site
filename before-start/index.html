@@ -99,6 +99,16 @@
   .seances b { font-family: "Archivo", sans-serif; font-size: .98rem; font-weight: 600; color: var(--ink); }
   .seances span { font-size: .9rem; color: var(--ink-muted); }
 
+  /* Retour d'une personne qui vient d'essayer. Volontairement sobre :
+     pas de guillemets geants, pas d etoiles, pas de photo. */
+  .mot { max-width: var(--texte); margin: 2.2rem auto 0; padding-left: 1.1rem;
+    border-left: 2px solid var(--accent); }
+  .mot p { font-size: var(--step-0); line-height: 1.7; color: var(--ink-soft);
+    margin: 0; font-style: italic; }
+  .mot footer { font-family: "Archivo", sans-serif; font-size: .82rem; font-weight: 600;
+    letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted);
+    margin-top: .7rem; font-style: normal; }
+
   /* Fenêtre vidéo, même comportement que sur l'accueil : clic sur le fond ou
      touche Échap pour fermer, source vidée à la fermeture. */
   .vid { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center;
@@ -217,6 +227,19 @@
         </li>
       </ul>
     </div>
+
+    <!-- Accord ecrit de Stephanie le 10 decembre 2026, prenom seul, par SMS.
+         Copie conservee hors depot. Ne pas baliser en Review : Google ignore
+         les avis qu'un site publie sur lui-meme et une balise mal posee
+         expose a une penalite manuelle. -->
+    <blockquote class="mot">
+      <p>La voix est agréable, les explications claires, on se laisse facilement
+      guider. J'apprécie d'avoir une petite explication sur les bienfaits de chacune
+      des postures. Ça aide à comprendre et centrer son mouvement et du coup les
+      effets sont plus notables.</p>
+      <footer>Stéphanie</footer>
+    </blockquote>
+
   </div>
 
 </main>
