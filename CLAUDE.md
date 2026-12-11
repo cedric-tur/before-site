@@ -575,12 +575,65 @@ dans `Bureau\INSTAGRAM Before-S\legende publication instagram.txt`.
   de vrais comptes (Memberstack, Outseta) que si le volume le justifie un jour.
 - **Instagram : `instagram.com/beforesyoga`**, ouvert le 10 décembre 2026. Photo de
   profil carrée tirée de `photo-moi/cedric-turmel.png`, rangée dans
-  `Bureau\INSTAGRAM Before-S\photo profil instagram.jpg`. Le champ Nom affiche encore
-  « TURMEL Cédric » : Instagram limite à 2 changements par 14 jours, **à remplacer par
-  « Cédric Turmel | Before-S » vers le 24 décembre 2026**. L'ancien compte
+  `Bureau\INSTAGRAM Before-S\photo profil instagram.jpg`. L'ancien compte
   `capzen.ced`, 135 abonnés, est conservé avec une bio qui renvoie vers le nouveau.
   Cédric a écarté l'échange de pseudos : les 135 sont des amis, il préfère les
-  réinviter depuis un compte propre. **Reste à ajouter dans `sameAs`.**
+  réinviter depuis un compte propre. **Le 11 décembre 2026 il a aussi écarté le pseudo
+  `@beforeyoga`**, pourtant libre : le S est la variable de la marque (Sleep, Sport,
+  Step, School, Start) et le site porte désormais `beforesyoga` dans son balisage.
+  Le champ Nom est passé le 11 décembre à **« Cédric Turmel | Yoga accessible »**.
+  La raison, à ne pas perdre : la recherche Instagram explore le nom d'utilisateur
+  et le champ Nom, **jamais la bio**, et « Before-S.com » y faisait doublon avec le
+  pseudo et le lien du site sans apporter le mot que les gens tapent. Le compte est
+  passé en **compte Créateur**, catégorie « Coaching » et non « Coach de fitness »,
+  qui installerait l'idée de performance. Sans compte professionnel il n'y a aucune
+  statistique.
+
+---
+
+**Le reel a été publié le 11 décembre 2026 au matin**, le montage validé par Gino,
+avec la légende de `legende publication instagram.txt` et ses 9 lignes de crédit.
+Ce qui a été réglé à la publication, et qu'il faut refaire à chaque fois :
+remix, téléchargement et audio original désactivés, « Importer dans les meilleures
+conditions » activé, puis **« Désactiver la réutilisation »** depuis les 3 points une
+fois en ligne. C'est ce dernier réglage qui empêche de reprendre « Savior Eyes »,
+et c'est ce que l'article 4 de la licence impose en pratique. Instagram ne propose
+**pas** de « supprimer de la page audio » dans cette version, les 2 fonctions ont été
+fusionnées. Le partage automatique vers Facebook a été refusé : aucune page Before-S
+n'y existe et aucun réglage de réutilisation n'y a été posé.
+
+**Les premiers chiffres, le jour même** : 9 vues pour 5 spectatrices, **40 secondes de
+visionnage moyen sur une vidéo de 23,7 secondes**, donc près de 2 lectures par personne,
+et 60 % d'abandon. La rétention est excellente, la diffusion nulle. Le montage n'est
+donc pas le problème. Une story relayant le reel est partie de `capzen.ced` le même
+jour : 30 vues sur 135 abonnés, 2 mentions « j'aime », et 4 abonnés gagnés sur
+`@beforesyoga`. **À savoir pour la prochaine fois : Instagram en navigateur ne sait pas
+faire de story**, ni la créer ni en repartager une. Tout ce qui touche aux stories se
+fait depuis l'application.
+
+**Ce qui a été écarté, et pourquoi.** Pas d'envoi groupé du reel aux contacts ni de SMS
+demandant de s'abonner : des abonnés qui ne regardent pas abaissent la diffusion des
+publications suivantes, puisque Instagram teste chaque publication sur un échantillon
+d'abonnés. On demande un **avis**, jamais un abonnement, et par message individuel
+depuis `capzen.ced`, le compte qu'ils reconnaissent. Pas de promotion dans les
+commentaires d'autres comptes non plus : rien ne l'interdit formellement mais c'est
+supprimé, signalé, et ça vaut une restriction.
+
+**Un seul lien sortant vers Instagram sur le site**, dans « Me lire » de `/auteur/`,
+posé le 11 décembre 2026 avec `rel="me"` pour corroborer le `sameAs`. **Pas sur
+l'accueil** : son rôle est de faire appuyer sur lecture, et un visiteur déjà sur le
+site n'a rien à gagner à partir vers une vitrine. À vérifier : le `sameAs` pointe
+encore vers `linkedin.com/in/cedricturmel`, à retirer si la page ne s'affiche plus
+hors connexion, le compte Before-S ayant été bloqué.
+
+**La trame « vidéo puis audio » est désormais obligatoire** partout où l'offre gratuite
+est décrite. *Demande de Cédric, 11 décembre 2026.* La formule de référence : la vidéo
+détaille chaque posture pour l'initiation, puis l'audio prend le relais et on pratique
+sans écran. Elle remplace les mentions « 8 séances gratuites » retirées le même jour
+de la description Google, du titre de la vue Séances, de sa note de bas de page et de
+`/auteur/`. Elle règle 2 choses d'un coup : elle n'avance aucun nombre que les 4 audios
+manquants démentiraient, et elle explique pourquoi il y a des vidéos sur un site qui
+promet de pratiquer sans écran.
 
 ---
 
