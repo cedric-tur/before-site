@@ -622,9 +622,19 @@ supprimé, signalé, et ça vaut une restriction.
 **Un seul lien sortant vers Instagram sur le site**, dans « Me lire » de `/auteur/`,
 posé le 11 décembre 2026 avec `rel="me"` pour corroborer le `sameAs`. **Pas sur
 l'accueil** : son rôle est de faire appuyer sur lecture, et un visiteur déjà sur le
-site n'a rien à gagner à partir vers une vitrine. À vérifier : le `sameAs` pointe
-encore vers `linkedin.com/in/cedricturmel`, à retirer si la page ne s'affiche plus
-hors connexion, le compte Before-S ayant été bloqué.
+site n'a rien à gagner à partir vers une vitrine. **LinkedIn est sorti du `sameAs`
+des 2 pages le même jour** : `linkedin.com/in/cedricturmel` répond 404 hors connexion.
+Une déclaration d'identité vers une page morte n'est pas vérifiable. À remettre si le
+profil revient.
+
+**Pourquoi le compte LinkedIn reste bloqué, hypothèse du 11 décembre 2026.** Cédric a
+refait la vérification Persona, SMS et passeport, avec le bon mot de passe, et le
+blocage persiste. Son explication était l'adresse Hotmail : ce n'est pas ça. Le plus
+probable est qu'il possède **2 profils personnels**, ce que les conditions de LinkedIn
+interdisent. La vérification confirme son identité, le système trouve que ce nom porte
+déjà un compte actif, et le déblocage échoue en boucle. Seule une fusion demandée à
+l'assistance en sort. Cédric a demandé qu'on laisse tomber le sujet, le brouillon
+attend dans `07 - LinkedIn\blocage et fusion - demande a l'assistance.txt`.
 
 **La trame « vidéo puis audio » est désormais obligatoire** partout où l'offre gratuite
 est décrite. *Demande de Cédric, 11 décembre 2026.* La formule de référence : la vidéo
