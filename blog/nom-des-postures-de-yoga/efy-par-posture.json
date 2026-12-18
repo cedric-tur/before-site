@@ -1,0 +1,782 @@
+{
+ "_lisez_moi": [
+  "Le nom que les 2 recueils de postures de la Federation nationale des enseignants de yoga",
+  "donnent a chaque posture.",
+  "Source : 'blog 4 - tableau des noms.docx', colonne Sanskrit (EFY), arbitree avec Cedric le 16 decembre 2026.",
+  "sk = nom sanskrit de l'ouvrage, fr = son nom francais, ref = la reference RFY, photo = la planche photographiee.",
+  "herite = cette variante n'a pas d'entree propre dans l'ouvrage, la ligne vient de la posture nommee.",
+  "Une valeur vide veut dire que l'ouvrage ne donne rien, jamais que l'information manque ici."
+ ],
+ "postures": {
+  "aile": {
+   "sk": "utthita pârshva pâdângushthâsana / pakshâsana",
+   "fr": "la jambe levée latéralement tenue par le gros orteil, l’Aile",
+   "ref": "RFY 4/10",
+   "photo": "photo 200459"
+  },
+  "aile-variante": {
+   "sk": "utthita pârshva pâdângushthâsana / pakshâsana",
+   "fr": "la jambe levée latéralement tenue par le gros orteil, l’Aile",
+   "ref": "RFY 4/10",
+   "photo": "photo 200459",
+   "herite": "aile"
+  },
+  "aigle-en-torsion": {
+   "sk": "",
+   "fr": "",
+   "ref": "",
+   "photo": "photo 200019",
+   "note": "pas d'entree propre. La planche la plus proche, vakra makarasana, la Torsion en Crocodile RFY 8/43, se fait debout"
+  },
+  "bambou": {
+   "sk": "",
+   "fr": "Postures du Bambou",
+   "ref": "RFY 12/42 et 43",
+   "photo": "photo 202202"
+  },
+  "bateau-variante": {
+   "sk": "naukâsana",
+   "fr": "Bateau",
+   "ref": "",
+   "photo": "photo 200432"
+  },
+  "bateau": {
+   "sk": "",
+   "fr": "",
+   "ref": "",
+   "photo": "",
+   "note": "aucune entree propre. La photo 222243 du tableau etait le Chien qui s'etire retourne, confusion corrigee le 19 decembre 2026"
+  },
+  "aigle": {
+   "sk": "garudâsana",
+   "fr": "l’Aigle",
+   "ref": "RFY 4/5",
+   "photo": "photo 195342"
+  },
+  "arbre-variante": {
+   "sk": "vrikshâsana",
+   "fr": "Posture de l’Arbre",
+   "ref": "RFY 4/1",
+   "photo": "photo arbre"
+  },
+  "arbre": {
+   "sk": "vrikshâsana",
+   "fr": "Posture de l’Arbre",
+   "ref": "RFY 4/1",
+   "photo": "photo arbre"
+  },
+  "arc": {
+   "sk": "dhanurâsana",
+   "fr": "l’Arc simple",
+   "ref": "RFY 6/11",
+   "photo": "photo 195311"
+  },
+  "baton": {
+   "sk": "supta dandâsana",
+   "fr": "le bâton allongé sur le dos",
+   "ref": "",
+   "photo": "photo 195407"
+  },
+  "barque": {
+   "sk": "shalabhâsana / naukâsana",
+   "fr": "Barque",
+   "ref": "",
+   "photo": "photo 201117"
+  },
+  "chameau": {
+   "sk": "jânu cakrâsana / ushtrâsana",
+   "fr": "Roue agenouillée / Fermeté / Chameau",
+   "ref": "RFY 18/18",
+   "photo": "photo chameau",
+   "note": "l’EFY le range dans la famille Roue"
+  },
+  "chameau-variante": {
+   "sk": "jânu cakrâsana / ushtrâsana",
+   "fr": "Roue agenouillée / Fermeté / Chameau",
+   "ref": "RFY 18/18",
+   "photo": "photo chameau",
+   "note": "l’EFY le range dans la famille Roue",
+   "herite": "chameau"
+  },
+  "chandelle": {
+   "sk": "sarvângâsana",
+   "fr": "La posture de tous les membres",
+   "ref": "",
+   "photo": "photo chandelle",
+   "note": "aucun nom Chandelle en français"
+  },
+  "chien-qui-s-etire": {
+   "sk": "adho mukha(shvân)âsana",
+   "fr": "la face vers le sol, le Chien qui s’étire",
+   "ref": "RFY 2/79 ; RFY 16/7 ; RFY 18/49",
+   "photo": "photo 200315"
+  },
+  "chien-qui-s-etire-pointe": {
+   "sk": "eka pada adho mukha(shvan)asana",
+   "fr": "la meme, une jambe levee",
+   "ref": "RFY 2/80 ; RFY 10/87 ; RFY 16/8 ; RFY 18/50",
+   "photo": "photo 200315",
+   "note": "entree distincte du Chien qui s'etire dans l'ouvrage"
+  },
+  "chat": {
+   "sk": "vyâghrâsana",
+   "fr": "Le Tigre",
+   "ref": "RFY 16/1",
+   "photo": "photo chat",
+   "note": "le ouvrage imprime « Voir aussi mârjarâsana », il relie lui-même les 2"
+  },
+  "chien": {
+   "sk": "mârjarâsana",
+   "fr": "Le chat",
+   "ref": "",
+   "photo": "photos 200137 et 222142",
+   "note": "le Chien n’existe pas chez l’EFY, c’est leur Chat"
+  },
+  "croissant-de-lune": {
+   "sk": "",
+   "fr": "Flexion latérale couchée",
+   "ref": "RFY 14/29",
+   "photo": "photo 202235"
+  },
+  "chaise": {
+   "sk": "utkatâsana",
+   "fr": "la posture à demi accroupie",
+   "ref": "F.B. RFY 18 p.54",
+   "photo": "photo 201902"
+  },
+  "croise": {
+   "sk": "jathara parivartanâsana",
+   "fr": "le Croisé plat dos",
+   "ref": "RFY 8/42",
+   "photo": "photo 195606"
+  },
+  "charrue": {
+   "sk": "halâsana",
+   "fr": "Posture de la Charrue",
+   "ref": "RFY 2/41 ; RFY 10/129",
+   "photo": "photo charrue"
+  },
+  "charrue-variante": {
+   "sk": "halâsana",
+   "fr": "Posture de la Charrue",
+   "ref": "RFY 2/41 ; RFY 10/129",
+   "photo": "photo charrue",
+   "herite": "charrue"
+  },
+  "corbeau": {
+   "sk": "kâkâsana",
+   "fr": "le Corbeau",
+   "ref": "RFY 16/40",
+   "photo": "photo 195551"
+  },
+  "croise-ventral": {
+   "sk": "",
+   "fr": "le Croisé plat ventre",
+   "ref": "RFY 6/53 ; RFY 8/39",
+   "photo": "photo 202208"
+  },
+  "cygne-endormi": {
+   "sk": "hamsâsana",
+   "fr": "le Cygne, front au sol",
+   "ref": "RFY 18/35",
+   "photo": "photo 195440"
+  },
+  "cygne": {
+   "sk": "hamsâsana",
+   "fr": "le Cygne, front levé",
+   "ref": "RFY 18/36",
+   "photo": "photo 195440"
+  },
+  "cygne-demi-pigeon": {
+   "sk": "ardha hamsâsana",
+   "fr": "le demi-Cygne, front levé",
+   "ref": "RFY 18/38",
+   "photo": "photo 195440",
+   "note": "une jambe tendue en arriere ; l'ouvrage 2 donne ardha hamsâsana"
+  },
+  "cobra": {
+   "sk": "bhujangâsana",
+   "fr": "le Cobra classique",
+   "ref": "RFY 6/24 à 27",
+   "photo": "photo 194846"
+  },
+  "danseur": {
+   "sk": "utthita ardha dhanurâsana",
+   "fr": "Demi-arc levé",
+   "ref": "RFY 4/23 ; RFY 18/56",
+   "photo": "photo 195251"
+  },
+  "demi-lune": {
+   "sk": "ardha candrâsana",
+   "fr": "la demi-Lune",
+   "ref": "RFY 14/6",
+   "photo": "photo 195136"
+  },
+  "demi-pont-pointe": {
+   "sk": "eka pâda kamdharâsana",
+   "fr": "Posture des Épaules, une jambe levée",
+   "ref": "RFY 2/64 ; RFY 18/13",
+   "photo": "photo demi pont pointé"
+  },
+  "demi-roue-en-rotation": {
+   "sk": "vakra ardha cakrâsana",
+   "fr": "demi-Roue en rotation",
+   "ref": "RFY 8/9 et 10 ; RFY 18/16",
+   "photo": "photo 195025"
+  },
+  "demi-roue-en-rotation-2": {
+   "sk": "vakra ardha cakrâsana",
+   "fr": "Demi-Roue en rotation",
+   "ref": "RFY 8/9 et 10 ; RFY 18/16",
+   "photo": "photo 195025",
+   "note": "le ouvrage ne distingue pas les 2 variantes"
+  },
+  "demi-singe": {
+   "sk": "hanumânâsana",
+   "fr": "Variante du Grand Écart, buste couché sur la jambe",
+   "ref": "RFY 10/36 et P.T.",
+   "photo": "photo demi singe, p.47",
+   "note": "l’EFY ne traduit jamais Hanuman par Singe : il garde le nom propre et rend la posture par Grand Écart"
+  },
+  "demi-chien": {
+   "sk": "",
+   "fr": "la déclive",
+   "ref": "",
+   "photo": "photo 222525"
+  },
+  "demi-lune-agenouillee": {
+   "sk": "jânu pârshvatanâsana",
+   "fr": "l’étirement latéral agenouillé",
+   "ref": "RFY 14/1 et 2",
+   "photo": "photo 201934"
+  },
+  "demi-lune-laterale": {
+   "sk": "",
+   "fr": "Postures du Croissant de lune",
+   "ref": "RFY 14/19, 20, 21",
+   "photo": "photo 202220"
+  },
+  "demi-roue": {
+   "sk": "ardha cakrâsana",
+   "fr": "demi-Roue debout",
+   "ref": "RFY 18/15",
+   "photo": "photo 194951"
+  },
+  "demi-roue-soleil": {
+   "sk": "ardha cakrâsana",
+   "fr": "demi-Roue debout",
+   "ref": "RFY 18/15",
+   "photo": "photo 194951",
+   "herite": "demi-roue"
+  },
+  "deesse": {
+   "sk": "ûrva pâdângushthâsana",
+   "fr": "les Cuisses sur les gros orteils",
+   "ref": "RFY 4/37",
+   "photo": "photo 201748"
+  },
+  "deesse-variante": {
+   "sk": "uru âsana",
+   "fr": "la posture des Cuisses",
+   "ref": "",
+   "photo": "photo 222355"
+  },
+  "demi-pince": {
+   "sk": "pashcimottânâsana",
+   "fr": "l’étirement du dos (l’Ouest)",
+   "ref": "",
+   "photo": "photo 221943"
+  },
+  "demi-lune-assis": {
+   "sk": "ardha paryankâsana en flexion latérale",
+   "fr": "RFY 14/31 · photo 200732 · voir aussi « posture du Lit », RFY 10/60 et 12/45, photo 202305",
+   "ref": ""
+  },
+  "diamant": {
+   "sk": "vajrâsana",
+   "fr": "la Foudre, le Diamant",
+   "ref": "",
+   "photo": "photo 221312"
+  },
+  "demi-lotus": {
+   "sk": "ardha padma viparîta dandâsana",
+   "fr": "Le bâton inversé en demi-lotus",
+   "ref": "",
+   "photo": "photo pont, même page",
+   "note": "c’est le Bâton inversé, pas le demi-lotus assis"
+  },
+  "demi-pont": {
+   "sk": "kamdharâsana",
+   "fr": "Posture des Épaules",
+   "ref": "RFY 2/63 ; RFY 18/12",
+   "photo": "photo demi pont pointé",
+   "note": "voir aussi ardha setu âsana, photo 201127"
+  },
+  "equerre-en-rotation": {
+   "sk": "konâsana",
+   "fr": "posture de l’Angle",
+   "ref": "RFY 2/92 ; RFY 10/66 à 70 ; RFY 14/11",
+   "photo": "photo 195812"
+  },
+  "fente-sur-cote": {
+   "sk": "utthita pârshva konâsana",
+   "fr": "l’angle latéral levé",
+   "ref": "RFY 8/25 ; RFY 14/30",
+   "photo": "photo 195856"
+  },
+  "fente-sur-cote-variante": {
+   "sk": "utthita pârshva konâsana",
+   "fr": "l’angle latéral levé",
+   "ref": "RFY 8/25 ; RFY 14/30",
+   "photo": "photo 195856",
+   "herite": "fente-sur-cote"
+  },
+  "fente-sur-orteils": {
+   "sk": "sira hasta pâdângushtha pâda prasârana ûrvâsana",
+   "fr": "Fente sur orteils, poings à la tête",
+   "ref": "RFY 4/41",
+   "photo": "photo 201808"
+  },
+  "fente-triangle": {
+   "sk": "pada prasârana vakra trikonâsana",
+   "fr": "Triangle, quatrième variante",
+   "ref": "RFY 8/24",
+   "photo": "photo 201605"
+  },
+  "fente-triangle-variante": {
+   "sk": "pada prasârana vakra trikonâsana",
+   "fr": "Triangle, quatrième variante",
+   "ref": "RFY 8/24",
+   "photo": "photo 201605",
+   "herite": "fente-triangle"
+  },
+  "estomac": {
+   "sk": "jâtharâsana",
+   "fr": "Torsion de l’estomac",
+   "ref": "RFY 8/40 et 41",
+   "photo": "photo 195534"
+  },
+  "estomac-sangle": {
+   "sk": "jâtharâsana",
+   "fr": "Torsion de l’estomac",
+   "ref": "RFY 8/40 et 41",
+   "photo": "photo 195534",
+   "note": "le ouvrage ne distingue pas la version avec sangle"
+  },
+  "eleve": {
+   "sk": "shelâsana / shishyâsana",
+   "fr": "La posture de l’Élève",
+   "ref": "RFY 18/48",
+   "photo": "photos repos et eleve",
+   "note": "shelâsana dans le ouvrage 1, shishyâsana dans le ouvrage 2, même référence"
+  },
+  "force": {
+   "sk": "sira pâda âsana",
+   "fr": "Posture de la tête et des pieds",
+   "ref": "RFY 18/64",
+   "photo": "photo 201355",
+   "note": "voir aussi bali âsana, « Postures de Force », RFY 12/17 à 22, photo 194704"
+  },
+  "equerre-debout": {
+   "sk": "ardha uttânâsana",
+   "fr": "la demi-posture de l’étirement intense",
+   "ref": "",
+   "photo": "photo 221504"
+  },
+  "equerre-allongee": {
+   "sk": "ûrdhva prasârita pâdâsana",
+   "fr": "posture du L",
+   "ref": "RFY 10 A.M. p.135 ; RFY 12/50, 51",
+   "photo": "photo 200640"
+  },
+  "etoile": {
+   "sk": "târâsana",
+   "fr": "L’étoile",
+   "ref": "",
+   "photo": "photo enfant, même page"
+  },
+  "fente-demi-lune": {
+   "sk": "ardha jânu cakrâsana",
+   "fr": "La demi-roue agenouillée",
+   "ref": "",
+   "photo": "photo fente demi lune",
+   "note": "forme complète : pûrna ardha jânu cakrâsana"
+  },
+  "fente-en-rotation": {
+   "sk": "ardha vakra jânu cakrâsana",
+   "fr": "demi-Roue agenouillée en rotation",
+   "ref": "RFY 8/32 ; RFY 18/23",
+   "photo": "photo 195049"
+  },
+  "foudre": {
+   "sk": "laghu vajrâsana / laghu utthita supta vajrâsana",
+   "fr": "Variante sous forme complète",
+   "ref": "RFY 2/66 ; RFY 18/31 et 32",
+   "photo": "photo 202800"
+  },
+  "enfant": {
+   "sk": "shashâsana",
+   "fr": "La posture du lièvre, appelée aussi la feuille pliée",
+   "ref": "",
+   "photo": "photo enfant",
+   "note": "pas bâlâsana, et même racine que votre Rocher"
+  },
+  "enfant-front-au-sol": {
+   "sk": "shashâsana",
+   "fr": "La posture du lièvre, appelée aussi la feuille pliée",
+   "ref": "",
+   "photo": "photo enfant"
+  },
+  "expire": {
+   "sk": "",
+   "fr": "",
+   "ref": "",
+   "note": "mouvement respiratoire, pas une posture : l'ouvrage n'en attend aucune entree"
+  },
+  "foetus": {
+   "sk": "supta garbhâsana",
+   "fr": "Foetus sur le dos",
+   "ref": "",
+   "photo": "photo 195342"
+  },
+  "foetus-sangle": {
+   "sk": "baddha sira hasta supta garbhâsana",
+   "fr": "Le Foetus lié, 1re forme",
+   "ref": "RFY 10/121",
+   "photo": "photo 195342",
+   "note": "le ouvrage a bien une entrée propre pour la version liée"
+  },
+  "guetteur-en-rotation": {
+   "sk": "vakra tripâdâsana",
+   "fr": "Guetteur face au sol, en rotation",
+   "ref": "RFY 8/29 ; RFY 16/21",
+   "photo": "photo 201640"
+  },
+  "guetteur-en-rotation-variante": {
+   "sk": "vakra tripâdâsana",
+   "fr": "Guetteur face au sol, en rotation",
+   "ref": "RFY 8/29 ; RFY 16/21",
+   "photo": "photo 201640",
+   "herite": "guetteur-en-rotation"
+  },
+  "grand-ecart": {
+   "sk": "supta upavishta konâsana",
+   "fr": "Angle couché",
+   "ref": "RFY 10/17",
+   "photo": "photo 195915"
+  },
+  "grand-ecart-sangle": {
+   "sk": "supta upavishta konâsana",
+   "fr": "Angle couché",
+   "ref": "RFY 10/17",
+   "photo": "photo 195915",
+   "herite": "grand-ecart"
+  },
+  "grand-ecart-incline": {
+   "sk": "vakra jânushîrshâsana / parivritta jânushîrshâsana",
+   "fr": "La posture de la tête au genou en rotation",
+   "ref": "",
+   "photo": "photo grand ecart incliné"
+  },
+  "hamac-sangle": {
+   "sk": "supta upavishta konâsana",
+   "fr": "l’angle couché",
+   "ref": "",
+   "photo": "photo 222042"
+  },
+  "heros": {
+   "sk": "vîrâsana",
+   "fr": "Héros",
+   "ref": "RFY 10/35",
+   "photo": "photo heros selon efy, p.136",
+   "note": "3 des 5 entrées de la page portent l’astérisque P.T."
+  },
+  "heros-variante": {
+   "sk": "vîrâsana",
+   "fr": "Héros",
+   "ref": "RFY 10/35",
+   "photo": "photo heros selon efy, p.136",
+   "note": "3 des 5 entrées de la page portent l’astérisque P.T.",
+   "herite": "heros"
+  },
+  "inspire": {
+   "sk": "",
+   "fr": "",
+   "ref": "",
+   "note": "mouvement respiratoire, pas une posture : l'ouvrage n'en attend aucune entree"
+  },
+  "grenouille": {
+   "sk": "mandûkâsana",
+   "fr": "posture de la Grenouille",
+   "ref": "RFY 12/54",
+   "photo": "photo 200103"
+  },
+  "grenouille-penchee": {
+   "sk": "nata sira hasta utthita mandûkâsana",
+   "fr": "la Grenouille levée et penchée, poings derrière la tête",
+   "ref": "RFY 4/36 ; RFY 10/32",
+   "photo": "photo 200103"
+  },
+  "guetteur": {
+   "sk": "catush pâdâsana / utthita pâdâsana",
+   "fr": "le Guetteur",
+   "ref": "RFY 12/30 ; RFY 16/12",
+   "photo": "photo 200552"
+  },
+  "guirlande": {
+   "sk": "utkata garbhâsana",
+   "fr": "le Foetus accroupi, mains en prière",
+   "ref": "",
+   "photo": "photo 221753"
+  },
+  "demi-guirlande": {
+   "sk": "utkata garbhâsana",
+   "fr": "le Foetus accroupi, mains en prière",
+   "ref": "",
+   "photo": "photo 221753"
+  },
+  "loquet": {
+   "sk": "parighâsana",
+   "fr": "Le loquet de portail, la traverse",
+   "ref": "",
+   "photo": "photo loquet 1",
+   "note": "votre nom francais vient mot pour mot de celui de l'ouvrage"
+  },
+  "loquet-2": {
+   "sk": "pâda prasârana jânu ardha cândrâsana",
+   "fr": "Demi-Lune agenouillée, un pied écarté",
+   "ref": "RFY 14/4",
+   "photo": "photos 195136 et loquet 1",
+   "note": "l’EFY la range dans la famille demi-Lune"
+  },
+  "mains-jointes": {
+   "sk": "",
+   "fr": "enseignée par Patrick Tomatis, sans nom",
+   "ref": "",
+   "note": "introuvable dans le ouvrage et sur internet"
+  },
+  "oreilles-pressees": {
+   "sk": "karna pîdâsana",
+   "fr": "Posture des oreilles pressées",
+   "ref": "RFY 2/43, 44",
+   "photo": "photo 200820",
+   "note": "titre de famille : karna pîdâsana, « Posture du Repos »"
+  },
+  "oreilles-pressees-variante": {
+   "sk": "karna pîdâsana",
+   "fr": "Posture des oreilles pressées",
+   "ref": "RFY 2/43, 44",
+   "photo": "photo 200820",
+   "note": "titre de famille : karna pîdâsana, « Posture du Repos »",
+   "herite": "oreilles-pressees"
+  },
+  "perche": {
+   "sk": "utthita satyeshikâsana / vîrabhadrâsana",
+   "fr": "Perche levée, posture de Virabhadra",
+   "ref": "RFY 4/7 ; RFY 12/7",
+   "photo": "photo 201032"
+  },
+  "perche-jambe-pliee": {
+   "sk": "pada prasârana ardha utthita satyeshikâsana",
+   "fr": "Perche levée sur jambe fléchie",
+   "ref": "RFY 4/9 ; RFY 12/12",
+   "photo": "photo 201041"
+  },
+  "palmier": {
+   "sk": "hasta uttâna utthita tâdâsana",
+   "fr": "Palmier levé, bras tendus vers le haut",
+   "ref": "RFY 4/34b ; RFY 12/15",
+   "photo": "photo 201511"
+  },
+  "pigeon-en-rotation": {
+   "sk": "vakra kapotâsana",
+   "fr": "Pigeon en rotation",
+   "ref": "RFY 8/37 ; RFY 18/39",
+   "photo": "photo 195726"
+  },
+  "pilier-sangle": {
+   "sk": "supta pâdahastâsana",
+   "fr": "la posture couchée des mains aux pieds",
+   "ref": "",
+   "photo": "photo 202910"
+  },
+  "planche-inversee": {
+   "sk": "katikâsana",
+   "fr": "Guetteur dorsal, posture du bassin levé",
+   "ref": "RFY 16/22",
+   "photo": "photo 195750"
+  },
+  "prosternation": {
+   "sk": "vîrabhadrâsana",
+   "fr": "la posture de Virabhadra",
+   "ref": "",
+   "photo": "photo 202827"
+  },
+  "pyramide": {
+   "sk": "",
+   "fr": "la posture du grand pas",
+   "ref": "",
+   "photo": "photo 221803"
+  },
+  "poirier": {
+   "sk": "shîrshâsana / sâlamba shîrshâsana",
+   "fr": "posture sur la tête avec support",
+   "ref": "RFY 2/1 ; RFY 16/69",
+   "photo": "photo 201431"
+  },
+  "poirier-variante": {
+   "sk": "shîrshâsana / sâlamba shîrshâsana",
+   "fr": "posture sur la tête avec support",
+   "ref": "RFY 2/1 ; RFY 16/69",
+   "photo": "photo 201431",
+   "herite": "poirier"
+  },
+  "poisson": {
+   "sk": "matsyâsana",
+   "fr": "Poisson",
+   "ref": "",
+   "photo": "photo 200231"
+  },
+  "pigeon-royal": {
+   "sk": "râjakapotâsana",
+   "fr": "le Pigeon royal (variante)",
+   "ref": "RFY 6/34",
+   "photo": "photo 195655"
+  },
+  "pigeon-royal-variante": {
+   "sk": "râjakapotâsana",
+   "fr": "le Pigeon royal (variante)",
+   "ref": "RFY 6/34",
+   "photo": "photo 195655",
+   "herite": "pigeon-royal"
+  },
+  "pont": {
+   "sk": "setubandhâsana",
+   "fr": "Le pont de Rama. Le petit pont sur la tête",
+   "ref": "",
+   "photo": "photo pont"
+  },
+  "pont-variante": {
+   "sk": "setubandhâsana",
+   "fr": "Le pont de Rama. Le petit pont sur la tête",
+   "ref": "",
+   "photo": "photo pont",
+   "herite": "pont"
+  },
+  "papillon": {
+   "sk": "târâsana",
+   "fr": "Étoile, et « L’As de cœur » pour la forme penchée",
+   "ref": "RFY 10/13",
+   "photo": "photo papillon selon efy",
+   "note": "voir aussi bhadrâsana, « Posture heureuse », P.T., photo 194601"
+  },
+  "repos": {
+   "sk": "shavâsana",
+   "fr": "photo repos · porte l’astérisque P.T.",
+   "ref": ""
+  },
+  "roi-des-poissons": {
+   "sk": "ardha matsyendrâsana",
+   "fr": "la demi-posture de Matsyendra",
+   "ref": "RFY 8/50 et 51",
+   "photo": "photo 200214"
+  },
+  "table": {
+   "sk": "catush pâdapîtham",
+   "fr": "la Table",
+   "ref": "RFY 16/31",
+   "photo": "photo 200609"
+  },
+  "tigre": {
+   "sk": "vyâghrâsana",
+   "fr": "Le tigre",
+   "ref": "",
+   "photo": "photo tigre selon efy",
+   "note": "dos rond à 4 pattes. La même page nomme mârjarâsana « le Chat » une posture jambe tendue"
+  },
+  "rocher": {
+   "sk": "",
+   "fr": "le Rocher",
+   "ref": "RFY 2 Y.M. p.78",
+   "photo": "photo 202322"
+  },
+  "triangle-incline": {
+   "sk": "pârshvatana trikonâsana",
+   "fr": "le deuxième Triangle",
+   "ref": "RFY 14/9",
+   "photo": "photo 201712"
+  },
+  "triangle": {
+   "sk": "trikonâsana",
+   "fr": "Triangle",
+   "ref": "RFY 8/19",
+   "photo": "photo 201531"
+  },
+  "sphinx": {
+   "sk": "ûrdhva mukha shvânâsana",
+   "fr": "le grand Sphinx",
+   "ref": "RFY 6/2 et 3 ; RFY 16/5",
+   "photo": "photo 202344"
+  },
+  "tourniquet": {
+   "sk": "",
+   "fr": "",
+   "ref": "",
+   "photo": "photo 200432",
+   "note": "aucune entree propre dans l'ouvrage. La planche la plus proche est naukasana, le Bateau, photo 200432. A arbitrer : le tableau dit la posture forgee par Cedric, la lecture du livre de Hahoutoff du 16 decembre dit l'inverse"
+  },
+  "trepied": {
+   "sk": "supta baddha konâsana",
+   "fr": "Angle couché, les jambes liées",
+   "ref": "RFY 10/18",
+   "photo": "photo 195934"
+  },
+  "sauterelle": {
+   "sk": "shalabhâsana / naukâsana",
+   "fr": "Sauterelle, et Barque pour la forme bras joints",
+   "ref": "RFY 2/82 ; RFY 6/57",
+   "photo": "photos 201203 et sauterelle barque, RFY 6/42 à 45"
+  },
+  "y-majuscule": {
+   "sk": "utthita hasta pâdângushthâsana",
+   "fr": "Posture de la main au pied levé",
+   "ref": "RFY 4/12",
+   "photo": "photo 200537",
+   "note": "aussi utthita eka pâdângushthâsana, utthita eka pâdâsana, eka pâda utthitâsana, « Posture d’un pied levé »"
+  },
+  "y-majuscule-variante": {
+   "sk": "utthita hasta pâdângushthâsana",
+   "fr": "Posture de la main au pied levé",
+   "ref": "RFY 4/12",
+   "photo": "photo 200537",
+   "note": "aussi utthita eka pâdângushthâsana, utthita eka pâdâsana, eka pâda utthitâsana, « Posture d’un pied levé »",
+   "herite": "y-majuscule"
+  },
+  "virgule": {
+   "sk": "",
+   "fr": "la posture sur le flanc avec étirement",
+   "ref": "",
+   "photo": "photo 202941"
+  },
+  "voilier": {
+   "sk": "eka pâda supta pâdahastâsana",
+   "fr": "la posture couchée des mains à un seul pied",
+   "ref": "",
+   "photo": "photo 202924"
+  },
+  "voilier-sangle": {
+   "sk": "eka pâda supta pâdahastâsana",
+   "fr": "la posture couchée des mains à un seul pied",
+   "ref": "",
+   "photo": "photo 202924",
+   "herite": "voilier"
+  },
+  "tigre-posture-dynamique": {
+   "sk": "vyâghrâsana",
+   "fr": "Le Tigre",
+   "ref": "RFY 16/1",
+   "photo": "photo chat",
+   "note": "le ouvrage ne dessine que la forme tenue"
+  }
+ }
+}

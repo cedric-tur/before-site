@@ -19,3 +19,11 @@ $RECYCLE.BIN/
 *.tmp
 *.bak
 ~$*
+
+# Scans des ouvrages sous droits d'auteur : ils servent a la transcription
+# et ne doivent jamais partir sur un depot public.
+# Nil Hahoutoff est mort en 1982, ses droits courent jusqu'en 2052, et les
+# 2 recueils de la FNEY sont des publications protegees.
+blog/nom-des-postures-de-yoga/recueil EFY/
+blog/nom-des-postures-de-yoga/hahoutoff/*.png
+blog/nom-des-postures-de-yoga/hahoutoff/*.jpg

@@ -318,6 +318,16 @@ correction, « j'ai passé des années les mains sur des corps » a quitté `/au
 c'est l'image que Cédric avait lui-même jugée « très limite » en refusant un
 objet de lettre, et elle était en ligne depuis la publication du site.
 
+**11. On écrit « ouvrage », ni « recueil » ni « manuel ».** *Décision de Cédric,
+17 décembre 2026 : « recueil est proche de cercueil ». Révisée le 19 décembre 2026 :
+« ouvrage, c'est plus classe ».* « Manuel », qui avait d'abord remplacé « recueil »,
+a cédé à son tour : on écrit « l'ouvrage français », « les 2 ouvrages ». 2 exceptions.
+Le **titre des 2 livres** ne se réécrit jamais : *Recueil de postures*, Revue française
+de yoga n° 20, FNEY, 1999, et *Nouveau recueil de postures*, n° 66, FNEY, 2022. Et la
+**ligne de source** des fiches de postures les cite par leur titre : « Sources : les
+2 recueils de postures de la Fédération nationale des enseignants de yoga. »
+La valeur technique `src` vaut toujours `manuel` : c'est une clé, elle ne s'affiche pas.
+
 ---
 
 ## Le système de nommage
@@ -473,6 +483,25 @@ partir d'eux et de `_liste.tsv`. Modifier une image sans régénérer ne change 
   3 temps de Before-Start. Vide → le bouton affiche sa durée ou « Bientôt » et reste
   inactif. Renseigné → il devient un lecteur. Rien d'autre à modifier.
 - Le filtre par durée de la page Séances utilise `data-max` sur chaque carte.
+- **Chaque posture porte ses 3 noms**, affichés en tableau sur sa fiche et sur
+  `/noms-des-postures/` : le nom sanskrit international, ce qu’il veut dire, et le nom
+  que le manuel de la Fédération nationale des enseignants de yoga imprime, avec sa
+  référence RFY. **La table `window.SANSKRIT` est indexée par slug depuis le 17 décembre
+  2026**, pas par famille : 2 postures d’une même famille portent souvent 2 noms
+  différents dans le manuel, et elles partageaient jusque-là la même fiche. 121 entrées.
+  Les sources sont `blog/nom-des-postures-de-yoga/noms-sanskrit-par-posture.json`
+  (familles plus surcharges par posture) et `efy-par-posture.json` (le nom du manuel,
+  posture par posture, tiré du tableau arbitré `blog 4 - tableau des noms.docx`).
+  On corrige le JSON puis on relance `construire-efy.py` et `construire-les-noms.py`,
+  jamais les sorties à la main. Chiffres à jour : 78 postures avec un nom sanskrit,
+  dont 7 que seul le manuel nomme, et 12 sans aucun nom.
+
+- **Les articles du blog ouvrent une fiche de posture par un lien.**
+  `/?posture=trepied#postures` ouvre la fiche au chargement, après avoir activé la
+  tranche du glossaire qui contient la posture, sinon la fermeture de la fiche laisse
+  le lecteur devant un répertoire vide. L'identifiant est le **slug** de la posture,
+  pas son nom : `hamac-sangle` et non `Hamac`. Un slug inconnu ne fait rien.
+  `/?famille=Rotation#postures` fait la même chose pour une pastille de famille.
 - **Les 6 séances audio de l'éveil ont 2 enregistrements**, un par mode, et portent
   donc `data-audio-sans` et `data-audio-avec` : le sélecteur change l'enregistrement en
   même temps que la durée. Les 4 autres séances gardent `data-audio`. Soit **12 fichiers

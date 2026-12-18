@@ -1,0 +1,106 @@
+/* Page « Les 90 postures et leur nom ».
+   Reprend blog.css pour la palette, la typo et l'enveloppe : cette feuille
+   n'ajoute que la grille des cartes. Aucune couleur en dur, rien que des tokens. */
+
+.chapo { max-width: var(--texte); }
+.chapo p { color: var(--ink-soft); }
+
+/* les 3 chiffres qui resument la page, lisibles d'un coup d'oeil */
+.compte {
+  display: flex; flex-wrap: wrap; gap: .6rem;
+  margin: 1.6rem 0 2.4rem; padding: 0; list-style: none;
+}
+.compte li {
+  font-family: "Archivo", sans-serif; font-size: var(--step--1);
+  color: var(--ink-soft); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 100px; padding: .5rem 1rem;
+}
+.compte b { color: var(--accent); font-weight: 600; }
+
+/* un bandeau de lettres pour sauter dans la liste */
+.lettres { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 2.4rem; }
+.lettres a {
+  font-family: "Archivo", sans-serif; font-size: var(--step--1); font-weight: 600;
+  color: var(--ink-soft); background: var(--surface); text-decoration: none;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  min-width: 2.1rem; text-align: center; padding: .35rem .5rem;
+}
+.lettres a:hover { border-color: var(--accent); color: var(--accent); }
+
+.groupe { margin: 0 0 2.8rem; scroll-margin-top: 5rem; }
+.groupe > h2 {
+  font-family: "Archivo", sans-serif; font-size: var(--step-1); color: var(--accent);
+  border-bottom: 1px solid var(--line); padding-bottom: .5rem; margin: 0 0 1.4rem;
+}
+
+/* la grille : 1 colonne sur telephone, 2 a partir de 740px */
+.grille { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media (min-width: 740px) { .grille { grid-template-columns: 1fr 1fr; } }
+
+.pos {
+  display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 1rem;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius-lg); padding: 1rem; align-items: start;
+}
+
+.pos__img {
+  background: var(--fonce); border-radius: var(--radius);
+  aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden;
+}
+.pos__img img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+
+.pos__corps { min-width: 0; display: grid; gap: .35rem; }
+
+.pos h3 {
+  font-family: "Archivo", sans-serif; font-size: var(--step-0); font-weight: 600;
+  color: var(--ink); margin: 0; line-height: 1.25;
+}
+
+/* Les 3 noms d'une posture en regard : le sanskrit international, ce qu'il
+   veut dire, et le nom que le recueil de la federation imprime. Grille a
+   2 colonnes qui se replie sous 620 px, sinon la reference RFY casse le
+   libelle. Remplace les anciens paragraphes .sk et .tr. */
+.pos .noms {
+  display: grid; gap: .3rem; margin: 0;
+  border-left: 2px solid var(--line); padding-left: .8rem;
+}
+
+/* Les cartes vivent dans une grille a 2 colonnes : il n'y a jamais la place
+   d'une 2e colonne a l'interieur. Le libelle passe donc au-dessus de sa valeur. */
+.pos .noms > div { display: grid; gap: .1rem; }
+
+.pos .noms dt {
+  font-family: "Archivo", sans-serif; font-size: .66rem; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted);
+}
+
+.pos .noms dd {
+  margin: 0; font-size: .95rem; color: var(--ink-soft); overflow-wrap: break-word;
+}
+
+.pos .noms dd i {
+  font-family: "Archivo", sans-serif; font-style: italic; font-weight: 600;
+  color: var(--accent-lift);
+}
+
+.pos .noms dd.vide { color: var(--ink-muted); }
+
+.pos .noms .ref {
+  font-family: "Archivo", sans-serif; font-size: .7rem; color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.pos .o { font-size: .92rem; line-height: 1.55; color: var(--ink-soft); margin: .25rem 0 0; }
+.pos .src { font-family: "Archivo", sans-serif; font-size: .72rem; color: var(--ink-muted); margin: 0; }
+
+.pos .vars {
+  display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; list-style: none;
+}
+.pos .vars li {
+  font-family: "Archivo", sans-serif; font-size: .7rem; color: var(--ink-muted);
+  border: 1px solid var(--line-soft); border-radius: 100px; padding: .15rem .55rem;
+}
+
+@media (max-width: 420px) {
+  .pos { grid-template-columns: 84px minmax(0, 1fr); gap: .8rem; }
+}

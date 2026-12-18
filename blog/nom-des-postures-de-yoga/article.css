@@ -1,0 +1,75 @@
+/* Tableau des noms de l'article sur les noms de postures.
+   Reprend les tokens de blog.css, aucune couleur en dur.
+   Calque sur /blog/epaisseur-tapis-de-yoga/article.css, mais les 3 colonnes
+   sont du texte et non des chiffres : tout est aligne a gauche et rien
+   n'est en nowrap, sinon les noms sanskrit forcent un scroll sur telephone. */
+
+.tbl {
+  margin: 2rem 0;
+  width: 100%;
+  max-width: none;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tbl table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  font-family: "Archivo", sans-serif;
+  font-size: var(--step--1);
+}
+
+.tbl caption {
+  margin-bottom: .7rem;
+  font-family: "Archivo", sans-serif;
+  font-size: var(--step--1);
+  color: var(--ink-muted);
+  text-align: left;
+}
+
+.tbl th,
+.tbl td {
+  padding: .55rem .7rem;
+  border-bottom: 1px solid var(--line-soft);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tbl thead th {
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* la premiere colonne porte le nom que le lecteur connait deja */
+.tbl tbody th {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* la reference bibliographique sous un tableau ou un paragraphe :
+   elle se lit comme une note, pas comme la suite du texte */
+.corps .source {
+  margin-top: -.6rem;
+  font-size: var(--step--1);
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .tbl table, .tbl caption { font-size: .76rem; }
+  .tbl th, .tbl td { padding: .45rem .5rem; }
+}
+
+/* le renvoi vers la page des 90 noms. Pose sous la reference bibliographique,
+   la ou le lecteur vient de voir le tableau et veut la liste complete. */
+.corps .suite-lecture {
+  margin: 1.8rem 0;
+  padding: .9rem 1.1rem;
+  border-left: 2px solid var(--accent);
+  background: var(--surface);
+  font-family: "Archivo", sans-serif;
+  font-size: var(--step--1);
+}
+.corps .suite-lecture a { color: var(--accent-lift); }

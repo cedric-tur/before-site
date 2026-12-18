@@ -24,11 +24,11 @@ demi Lune agenouillée, Trépied, Loquet, Triangle incliné, demi Lune
 
 ### Inversion (8)
 Chien qui s'étire, Chien qui s'étire (pointé), demi Chien,
-Poirier, Poirier (niveau confirmé), Corbeau, Rocher, Chandelle
+Poirier, Poirier (variante), Corbeau, Rocher, Chandelle
 
 ### Renforcement (18)
 Cygne, demi Lune latérale, Croisé ventral, Planche inversée, Table,
-Force, Voilier, demi Pont, demi Pont pointé, Bateau, Tourniquet,
+Force, Voilier, demi Pont, demi Pont pointé, Bateau (variante), Tourniquet,
 Fente sur côté, Tigre, Guetteur, Fente sur orteils, Étoile, Déesse, Chaise
 
 ### Rotation (9)
@@ -39,7 +39,7 @@ Guetteur en rotation, Fente triangle, Fente en rotation
 ### Étirement (18)
 Bâton, Mains jointes, Virgule, Inspire, demi Lotus, Repos,
 Grand écart, Pilier, demi Pince, Diamant, Bambou, Héros,
-Guirlande, Prosternation, demi Singe, Equerre en rotation, Equerre allongée, Pyramide
+Guirlande, Prosternation, demi Singe, Équerre en rotation, Équerre allongée, Pyramide
 
 ## Les 11 questions
 
@@ -54,8 +54,8 @@ Bâton, Virgule, Aigle en torsion, Mains jointes, Sauterelle, Arc,
 Cygne, Pigeon royal, Fente sur côté, demi Lune, demi Roue, Palmier, Danseur
 
 **Ischio-jambiers (14)**
-Estomac, Equerre allongée, Voilier, Pilier, Hamac, demi Pince,
-demi Singe, Poirier, Charrue, Triangle, Pyramide, Perche, Danseur, Equerre en rotation
+Estomac, Équerre allongée, Voilier, Pilier, Hamac, demi Pince,
+demi Singe, Poirier, Charrue, Triangle, Pyramide, Perche, Danseur, Équerre en rotation
 
 **Nuque (8)**
 Oreilles pressées, Oreilles pressées (2), Charrue,
@@ -69,12 +69,12 @@ Virgule, demi Lune assis, Pigeon royal, demi Roue
 ### 6 renforcements
 
 **Abdominaux (8)**
-Foetus, Bateau, Tourniquet, Bambou,
-demi Lune latérale, Voilier, Equerre, demi Roue en rotation
+Foetus, Bateau (variante), Tourniquet, Bambou,
+demi Lune latérale, Voilier, Équerre, demi Roue en rotation
 
 **Bras (18)**
 Cygne, Barque, Poisson, Force, Foudre,
-demi Singe, Equerre, Guetteur en rotation, Chien qui s'étire, Planche inversée, Table, Pont,
+demi Singe, Équerre, Guetteur en rotation, Chien qui s'étire, Planche inversée, Table, Pont,
 Sphinx, Guetteur, Élève, demi Chien, Corbeau, Poirier
 
 **Cou (7)**
@@ -100,7 +100,7 @@ déjà un mollet sur leur fiche : Chaise renforce MOLLETS 3, Chien qui s'étire
 tonifie MOLLETS 4.
 
 **Quadriceps (13)**
-Arc, Bateau, Table, Pont, demi Pont pointé, Fente sur côté,
+Arc, Bateau (variante), Table, Pont, demi Pont pointé, Fente sur côté,
 Tigre, Fente sur orteils, Perche, Danseur, Aigle, Chaise, Déesse
 
 ## 3 thèmes supplémentaires
@@ -159,7 +159,7 @@ Les familles ne sont jamais triées, elles ne portent pas de muscle.
    et qu'un nom de plaquette, **Aigle en rotation**, cité à l'identique par
    `famille rotation` et `etirement bras`. « Aile en rotation » n'existe pas : c'était
    une mauvaise lecture de la plaquette `etirement BRAS`, corrigée ci-dessus.
-   **Aile** et **Aile (niveau confirmé)** sont de tout autres postures, de la famille
+   **Aile** et **Aile (variante)** sont de tout autres postures, de la famille
    Équilibre.
 
    Le nom retenu est **Aigle en torsion**, celui du site, de `_liste.tsv` et du carrousel

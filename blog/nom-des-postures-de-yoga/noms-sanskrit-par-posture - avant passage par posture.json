@@ -1,0 +1,542 @@
+{
+ "Aigle": {
+  "sk": "garudasana",
+  "tr": "la posture de Garuda",
+  "o": "Garuda est l’oiseau mythique qui sert de monture au dieu Vishnu, le roi des oiseaux. Les bras et les jambes s’enroulent comme les serres de l’oiseau posé sur sa branche. Le recueil de la Fédération nationale des enseignants de yoga la nomme simplement l’Aigle.",
+  "src": "recueil"
+ },
+ "Aigle en torsion": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit connu. Cette torsion sur le dos, les 2 mains enroulées l’une autour de l’autre, reprend les bras de l’Aigle sans sa station debout. Le nom est posé par Before-S.",
+  "src": "before-s"
+ },
+ "Aile": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit attesté. Le mot paksa, qui veut dire aile, côté, flanc, figure bien au lexique des recueils français, mais aucune planche ne nomme cette posture. Elle vient de la lignée Hahoutoff, qui numérote ses exercices sans les nommer. Le nom français est posé par Before-S.",
+  "src": "before-s"
+ },
+ "arbre": {
+  "sk": "vrikshasana",
+  "tr": "la posture de l’arbre",
+  "o": "vriksa veut dire arbre. C’est l’un des rares noms que l’on retrouve à l’identique en sanskrit, en anglais et en français. Attention à l’homonymie : dans un texte indien du 19e siècle, le nom ardha candrasana, aujourd’hui la demi-Lune, désignait cet Arbre.",
+  "src": "recueil"
+ },
+ "Arc": {
+  "sk": "dhanurasana",
+  "tr": "la posture de l’arc",
+  "o": "dhanur veut dire arc. Le corps devient l’arc et les bras la corde. Le recueil français cite son texte source : « Saisissant les deux gros orteils avec les deux mains... ». C’est l’un des noms les plus anciens et les plus stables du répertoire.",
+  "src": "recueil"
+ },
+ "bambou": {
+  "sk": "",
+  "tr": "",
+  "o": "Les 2 recueils français donnent « les postures du Bambou » sans aucun nom sanskrit en regard. Le nom est donc français et il est attesté dans ma formation, pas inventé ici.",
+  "src": "recueil"
+ },
+ "barque": {
+  "sk": "naukasana",
+  "tr": "la posture du bateau",
+  "o": "nauka veut dire bateau. Le recueil range la Barque dans la famille shalabhasana, la Sauterelle. Le sanskrit emploie le même mot pour 3 postures contraires : assis en V, sur le dos et sur le ventre. Le français a tranché : la Barque se fait sur le ventre, le Bateau en position assise.",
+  "src": "recueil"
+ },
+ "bateau": {
+  "sk": "navasana",
+  "tr": "la posture du bateau",
+  "o": "nava veut dire bateau. Le recueil français la nomme aussi « posture du Triangle ouvert », parce que les jambes et le buste dessinent un V. Même racine que la Barque, pour une posture opposée.",
+  "src": "recueil"
+ },
+ "baton": {
+  "sk": "dandasana",
+  "tr": "la posture du bâton",
+  "o": "danda veut dire bâton. Le corps dessine un L parfaitement droit, d’où l’image du bâton. Le recueil donne aussi supta dandasana, le bâton allongé sur le dos.",
+  "src": "recueil"
+ },
+ "chaise": {
+  "sk": "utkatasana",
+  "tr": "la posture puissante",
+  "o": "utkata veut dire puissant, intense. Le sanskrit ne parle donc pas de chaise du tout : « chaise » est une trouvaille des traducteurs, qui ont regardé la forme plutôt que la sensation. C’est un bon exemple de nom français plus parlant que l’original.",
+  "src": "recueil"
+ },
+ "Chameau": {
+  "sk": "ustrasana",
+  "tr": "la posture du chameau",
+  "o": "ustra veut dire chameau. Le recueil français la range dans la famille de la Roue, sous le nom janu cakrasana, la roue agenouillée. Les 2 noms désignent la même posture.",
+  "src": "recueil"
+ },
+ "chandelle": {
+  "sk": "sarvangasana",
+  "tr": "la posture de tous les membres",
+  "o": "sarva veut dire tout et anga le membre : la posture de tout le corps. Le recueil français ne donne aucun nom « Chandelle » : c’est un mot d’usage courant en France, venu de la forme droite du corps.",
+  "src": "recueil"
+ },
+ "charrue": {
+  "sk": "halasana",
+  "tr": "la posture de la charrue",
+  "o": "hala veut dire charrue. Le corps replié rappelle l’outil que l’on tirait derrière un attelage. C’est un objet d’un quotidien vieux de 2 000 ans, comme l’arc et le bâton.",
+  "src": "recueil"
+ },
+ "Chat": {
+  "sk": "marjarasana",
+  "tr": "la posture du chat",
+  "o": "marjara veut dire chat sauvage. Les 2 recueils français confirment que le Chat est bien la position à 4 pattes. Le couple Chat et Vache qui circule aujourd’hui est récent : la vache des textes anciens, gomukhasana, est une posture assise sans rapport.",
+  "src": "recueil"
+ },
+ "Chien": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucune posture ne s’appelle simplement le Chien, ni en sanskrit ni dans les recueils français. Le Chat existe seul, le Tigre, le Cobra et le Chameau aussi. Ce Chien à 4 pattes vient de mes professeurs et je l’ai gardé, parce que la posture qui le précède et celle qui le suit sont elles aussi des chiens.",
+  "src": "before-s"
+ },
+ "Chien qui s'étire": {
+  "sk": "adho mukha svanasana",
+  "tr": "la posture du chien face vers le sol",
+  "o": "adho veut dire vers le bas, mukha la face et shvan le chien. Le recueil français lui donne 3 noms pour la même posture : le Marsouin, la Montagne et le Chien qui s’étire. Il donne même un second nom sanskrit, bhumi hasta pada konasana, l’angle mains et pieds au sol.",
+  "src": "recueil"
+ },
+ "Cobra": {
+  "sk": "bhujangasana",
+  "tr": "la posture du serpent",
+  "o": "bhujanga veut dire serpent, le naga des récits indiens. Le recueil note lui-même que ce nom se balade : il sert aussi, dans certaines sources, à désigner une posture de la famille de la Sauterelle.",
+  "src": "recueil"
+ },
+ "corbeau": {
+  "sk": "kakasana",
+  "tr": "la posture du corbeau",
+  "o": "kaka veut dire corbeau. Le nom le plus répandu est pourtant bakasana, formé sur baka qui désigne la grue ou le héron. L’usage le traduit partout par le corbeau. Les écoles distinguent les 2 postures par les bras : pliés pour le corbeau, tendus pour la grue.",
+  "src": "recueil"
+ },
+ "Croise": {
+  "sk": "jathara parivartanasana",
+  "tr": "la posture du retournement du ventre",
+  "o": "jathara veut dire ce qui touche au ventre et parivritti le fait de tourner. Elle apparaît pour la première fois dans Light on Yoga, le livre que B. K. S. Iyengar publie en 1966 : elle a donc 60 ans, pas 2 000.",
+  "src": "recueil"
+ },
+ "croise ventral": {
+  "sk": "",
+  "tr": "",
+  "o": "Le recueil français donne « le Croisé plat ventre » sans aucun nom sanskrit. Je croyais avoir forgé ce nom : il existait déjà dans ma propre fédération.",
+  "src": "recueil"
+ },
+ "croissant de lune": {
+  "sk": "",
+  "tr": "",
+  "o": "Les recueils donnent « les postures du Croissant de lune » avec 3 variantes de bras, sans nom sanskrit. On est couché sur le côté et le corps dessine une courbe.",
+  "src": "recueil"
+ },
+ "Cygne": {
+  "sk": "hamsasana",
+  "tr": "la posture du cygne",
+  "o": "hamsa veut dire cygne. Le recueil en fait un titre de famille et distingue le Cygne front au sol du Cygne front levé, ainsi que le demi-Cygne, une jambe tendue en arrière.",
+  "src": "recueil"
+ },
+ "Danseur": {
+  "sk": "natarajasana",
+  "tr": "la posture du roi de la danse",
+  "o": "Nataraja est l’un des noms de Shiva dansant : nata le danseur et raja le roi. C’est l’un des noms de postures qui vient d’un dieu, comme Garuda pour l’Aigle et Hanuman pour le Grand écart. Le recueil français l’appelle utthita ardha dhanurâsana, le demi-arc levé.",
+  "src": "recueil"
+ },
+ "Deesse": {
+  "sk": "utkata konasana",
+  "tr": "la posture de l’angle puissant",
+  "o": "utkata veut dire puissant, farouche, et kona l’angle : le sanskrit décrit les genoux ouverts et rien d’autre. « Déesse » traduit l’anglais goddess pose, un nom récent sans équivalent sanskrit. La forme debout appartient au yoga du 20e siècle, dans la suite de l’enseignement de Krishnamacharya. Le recueil français la nomme ûrva pâdângushtâsana, les Cuisses sur les gros orteils.",
+  "src": "recueil"
+ },
+ "demi chien": {
+  "sk": "",
+  "tr": "",
+  "o": "Le recueil français l’appelle « la Déclive » et ne lui donne aucun nom sanskrit. Les avant-bras restent au sol, ce qui raccourcit le Chien qui s’étire.",
+  "src": "recueil"
+ },
+ "demi lotus": {
+  "sk": "ardha padmasana",
+  "tr": "la demi-posture du lotus",
+  "o": "ardha veut dire demi et padma le lotus. Un seul pied monte sur la cuisse opposée, ce qui rend la posture accessible sans la contrainte du lotus complet.",
+  "src": "classique"
+ },
+ "demi lune": {
+  "sk": "ardha candrasana",
+  "tr": "la posture de la demi-lune",
+  "o": "ardha veut dire demi et candra la lune. Attention au piège : dans un texte indien du 19e siècle, ce même nom désignait l’Arbre. Le même mot pour 2 postures sans aucun rapport, à 150 ans d’écart. L’inclinaison debout apparaît quant à elle vers 1900 dans la culture physique danoise.",
+  "src": "recueil"
+ },
+ "demi lune agenouillée": {
+  "sk": "janu parsvatanasana",
+  "tr": "la posture agenouillée de l’étirement latéral",
+  "o": "janu veut dire genou et parsva le côté. Le recueil donne aussi pada prasarana janu ardha candrasana, la demi-Lune agenouillée un pied écarté. Un seul mot la sépare du Trépied : kona, l’angle.",
+  "src": "recueil"
+ },
+ "demi lune assis": {
+  "sk": "ardha paryankasana en flexion latérale",
+  "tr": "la demi-posture du lit",
+  "o": "paryanka veut dire lit de repos. Le recueil l’appelle « déplacement latéral en demi-Lit ». Le buste se penche franchement sur le côté depuis la position assise.",
+  "src": "recueil"
+ },
+ "demi lune laterale": {
+  "sk": "",
+  "tr": "",
+  "o": "Le recueil la nomme « flexion latérale couchée » et ne lui donne aucun nom sanskrit. Sur le flanc, le corps reste droit comme une planche.",
+  "src": "recueil"
+ },
+ "demi pince": {
+  "sk": "janu sirsasana",
+  "tr": "la posture de la tête au genou",
+  "o": "janu veut dire genou et sirsa la tête. La famille complète s’appelle paschimottanasana, l’étirement de l’Ouest : l’Ouest désigne le dos, celui que le soleil levant laisse dans l’ombre. Le français a préféré « pince », qui décrit la forme.",
+  "src": "recueil"
+ },
+ "demi pont": {
+  "sk": "dvi pada pitham",
+  "tr": "le siège à deux pieds",
+  "o": "pitha veut dire siège ou chaise. Le recueil français donne ardha setu asana, le demi-pont, setu étant le pont de Rama du Ramayana. C’est le Pont de Before-S.",
+  "src": "recueil"
+ },
+ "demi pont pointé": {
+  "sk": "setubandha eka pada sarvangasana",
+  "tr": "le pont construit sur une seule jambe",
+  "o": "setu veut dire pont, bandha la construction, eka un et pada le pied. Le bassin monte et une jambe part vers le ciel.",
+  "src": "recueil"
+ },
+ "demi roue": {
+  "sk": "ardha cakrasana",
+  "tr": "la posture de la demi-roue",
+  "o": "cakra veut dire roue, cercle, mouvement circulaire. Le recueil en donne 4 variantes debout. Le corps se cambre en arrière et dessine la moitié d’un cercle.",
+  "src": "recueil"
+ },
+ "demi roue en rotation": {
+  "sk": "vakra ardha cakrasana",
+  "tr": "la demi-roue en torsion",
+  "o": "vakra veut dire courbe, de travers, et donne en français l’idée de rotation. C’est le même mot que dans vakrasana, la torsion assise accessible.",
+  "src": "recueil"
+ },
+ "demi singe": {
+  "sk": "ardha hanumanasana",
+  "tr": "la demi-posture de Hanuman",
+  "o": "Hanuman est le dieu-singe du Ramayana et le grand écart rejoue son bond au-dessus de l’océan. Fait notable : le recueil français ne traduit jamais Hanuman par Singe, il garde le nom propre et traduit par Grand écart.",
+  "src": "recueil"
+ },
+ "diamant": {
+  "sk": "vajrasana",
+  "tr": "la posture du diamant, ou de la foudre",
+  "o": "vajra veut dire les 2 à la fois : le diamant et la foudre, l’arme du dieu Indra. Le recueil l’écrit noir sur blanc, « la foudre, le diamant », pour une seule et même posture. Dans mon enseignement, la Foudre et le Diamant sont 2 postures distinctes.",
+  "src": "recueil"
+ },
+ "eleve": {
+  "sk": "shishyasana",
+  "tr": "la posture de l’élève",
+  "o": "shishya veut dire élève, disciple. Le premier recueil l’écrit shelasana, le second shishyasana : c’est la même entrée, à 23 ans d’écart. Front au sol, les mains poussent loin devant.",
+  "src": "recueil"
+ },
+ "enfant": {
+  "sk": "shashankasana",
+  "tr": "la posture du lièvre",
+  "o": "shasha veut dire lièvre. Le recueil l’appelle « le Lièvre » ou « la Feuille pliée » et précise que ce n’est pas balasana, le nom qui circule le plus souvent sur internet. Même racine que le Rocher.",
+  "src": "recueil"
+ },
+ "equerre en rotation": {
+  "sk": "",
+  "tr": "",
+  "o": "Exercice de la lignée Hahoutoff, qui numérote ses exercices sans les nommer. Aucun nom sanskrit ni dans les recueils ni ailleurs. Le nom est posé par Before-S.",
+  "src": "hahoutoff"
+ },
+ "Estomac NEW": {
+  "sk": "jatharasana",
+  "tr": "la posture du ventre",
+  "o": "jathara veut dire ce qui touche au ventre. Le recueil en fait un titre de famille et nomme la torsion de l’estomac : sur le dos, jambes croisées basculées de côté.",
+  "src": "recueil"
+ },
+ "etoile": {
+  "sk": "tarasana",
+  "tr": "la posture de l’étoile",
+  "o": "tara veut dire brillant, resplendissant, et par extension l’étoile. Les 2 recueils français la donnent sous ce nom.",
+  "src": "recueil"
+ },
+ "expire": {
+  "sk": "",
+  "tr": "",
+  "o": "Exercice de respiration de la lignée Hahoutoff, numéroté et non nommé. Aucun nom sanskrit : ce n’est pas un asana mais un temps de souffle.",
+  "src": "hahoutoff"
+ },
+ "inspire": {
+  "sk": "",
+  "tr": "",
+  "o": "Exercice de respiration de la lignée Hahoutoff, numéroté et non nommé. Aucun nom sanskrit : ce n’est pas un asana mais un temps de souffle.",
+  "src": "hahoutoff"
+ },
+ "fente demi lune": {
+  "sk": "",
+  "tr": "",
+  "o": "Assemblage de 2 postures du répertoire : la fente et l’inclinaison latérale de la demi-Lune. Le nom est posé par Before-S et décrit ce que fait le corps.",
+  "src": "before-s"
+ },
+ "Fente en rotation": {
+  "sk": "ardha vakra janu cakrasana",
+  "tr": "la demi-roue agenouillée en rotation",
+  "o": "ardha demi, vakra la courbe, janu le genou, cakra la roue. Le recueil français la nomme « demi-Roue agenouillée en rotation ».",
+  "src": "recueil"
+ },
+ "Fente sur cote": {
+  "sk": "utthita parsvakonasana",
+  "tr": "la posture de l’angle latéral étendu",
+  "o": "utthita veut dire étendu, parsva le côté et kona l’angle. Le nom dit exactement ce que fait le corps et personne ne le retient : c’est pour cela que le français a tranché avec « Fente côté ».",
+  "src": "recueil"
+ },
+ "Fente sur orteils": {
+  "sk": "sira hasta padangustha pada prasarana uru asana",
+  "tr": "les cuisses sur les gros orteils, mains à la tête",
+  "o": "C’est l’un des noms les plus longs du recueil : 6 mots sanskrits pour une seule posture. padangustha veut dire le gros orteil et uru la cuisse. Le genou de derrière reste en l’air et le poids passe devant.",
+  "src": "recueil"
+ },
+ "Fente triangle": {
+  "sk": "parivritta parsvakonasana",
+  "tr": "la posture de l’angle latéral en rotation",
+  "o": "parivritti veut dire en tournant, avec torsion. C’est la variante en rotation de la Fente côté : un seul mot sanskrit ajouté suffit à décrire le changement.",
+  "src": "recueil"
+ },
+ "foetus": {
+  "sk": "supta garbhasana",
+  "tr": "la posture de l’embryon couché",
+  "o": "garbha veut dire embryon et supta couché. Le recueil en fait un titre de famille avec le Foetus accoudé, le Foetus serré et le Foetus lié.",
+  "src": "recueil"
+ },
+ "force": {
+  "sk": "sira pada asana",
+  "tr": "la posture de la tête et des pieds",
+  "o": "sira veut dire tête et pada pied. Le recueil range aussi cette famille sous bali asana, les postures de Force, de balin qui veut dire fort, vigoureux. C’est l’exercice 50 de Nil Hahoutoff.",
+  "src": "recueil"
+ },
+ "foudre": {
+  "sk": "utthita supta vajrasana",
+  "tr": "la posture de la foudre couchée et étendue",
+  "o": "vajra veut dire foudre et diamant. Le recueil donne les 2 traductions pour la même entrée et renvoie même à kapotasana, le Pigeon. Un exemple net de nom qui se promène.",
+  "src": "recueil"
+ },
+ "Grand écart": {
+  "sk": "hanumanasana",
+  "tr": "la posture de Hanuman",
+  "o": "Hanuman est le dieu-singe du Ramayana : son bond au-dessus de l’océan, d’une seule enjambée, donne son nom au grand écart. Le recueil français garde le nom propre et le traduit par Grand écart, jamais par Singe.",
+  "src": "recueil"
+ },
+ "grand écart incliné": {
+  "sk": "vakra janushirshasana",
+  "tr": "la posture de la tête au genou en rotation",
+  "o": "vakra la courbe, janu le genou, sirsa la tête. On la trouve aussi sous parivritta janusirsasana. Le buste tourne vers la jambe tendue.",
+  "src": "recueil"
+ },
+ "Grenouille": {
+  "sk": "mandukasana",
+  "tr": "la posture de la grenouille",
+  "o": "manduka veut dire grenouille, et bheka est l’autre mot sanskrit pour le même animal. Le recueil distingue la Grenouille, la Grenouille couchée et la Grenouille levée, accroupi plantes de pieds jointes.",
+  "src": "recueil"
+ },
+ "guetteur": {
+  "sk": "catush padasana",
+  "tr": "la posture des quatre pieds",
+  "o": "catur veut dire composé de quatre éléments et pada le pied. Le recueil donne aussi katikasana, de kata la hanche : le bassin levé, en appui sur les mains et les talons. Il l’appelle le Guetteur dorsal.",
+  "src": "recueil"
+ },
+ "guetteur en rotation": {
+  "sk": "vakra tripadasana",
+  "tr": "les trois appuis en rotation",
+  "o": "tri veut dire trois et pada le pied : les 3 appuis sont ici les 2 pieds et une main. Le recueil l’appelle aussi « le guetteur face au sol, en rotation ». Ne pas la confondre avec le Trépied, qui porte un tout autre nom.",
+  "src": "recueil"
+ },
+ "Guirlande": {
+  "sk": "malasana",
+  "tr": "la posture de la guirlande",
+  "o": "mala veut dire guirlande, collier : les bras passent autour des jambes comme un collier. Le recueil français la range dans la famille du Foetus sous le nom utkata garbhasana, l’embryon accroupi, les mains en prière.",
+  "src": "recueil"
+ },
+ "Hamac": {
+  "sk": "supta upavista konasana",
+  "tr": "la posture de l’angle assis, couchée",
+  "o": "supta veut dire couché, upavista assis et kona l’angle. Le recueil la nomme « l’angle couché » : sur le dos, jambes écartées, mains aux pieds.",
+  "src": "recueil"
+ },
+ "Heros": {
+  "sk": "virasana",
+  "tr": "la posture du héros",
+  "o": "vira veut dire homme, héros. Le recueil en fait un titre de famille et donne une version couchée. Même racine que Virabhadra, le guerrier né d’une mèche de cheveux arrachée par Shiva en colère.",
+  "src": "recueil"
+ },
+ "loquet": {
+  "sk": "parighasana",
+  "tr": "la posture du verrou de portail",
+  "o": "parigha veut dire verrou, barre de fer qui ferme une porte. Le nom français que j’emploie vient mot pour mot du recueil, qui écrit « le loquet de portail, la traverse ». Une rare fois où le français colle au sanskrit.",
+  "src": "recueil"
+ },
+ "mains jointes": {
+  "sk": "",
+  "tr": "",
+  "o": "Cette posture n’a de nom nulle part, ni dans les recueils ni sur internet. Elle vient de la lignée Hahoutoff, qui numérote ses exercices sans les nommer. Le nom est posé par Before-S et décrit le geste : une main rejoint l’autre.",
+  "src": "before-s"
+ },
+ "oreilles pressées": {
+  "sk": "karna pidasana",
+  "tr": "la posture des oreilles pressées",
+  "o": "karna veut dire oreille et pida écrasé, pressé. Je croyais avoir inventé ce nom français : je l’avais simplement retrouvé. Nommer une posture n’est pas un acte poétique, c’est une description, et 2 personnes qui décrivent le même corps écrivent la même chose à 1 000 ans d’écart.",
+  "src": "recueil"
+ },
+ "Palmier": {
+  "sk": "hasta uttana utthita tadasana",
+  "tr": "la posture de la montagne, bras tendus vers le haut",
+  "o": "hasta veut dire main et uttana l’étirement intense. Le recueil la nomme « Palmier levé ». tada veut dire palmier et c’est le même mot que dans tadasana, la posture debout de base.",
+  "src": "recueil"
+ },
+ "papillon": {
+  "sk": "baddha konasana",
+  "tr": "la posture de l’angle lié",
+  "o": "baddha veut dire lié et kona l’angle : les mains tiennent les pieds joints. Le recueil la range aussi sous bhadrasana, la posture heureuse, de bhadra qui veut dire beau, heureux, prospère.",
+  "src": "recueil"
+ },
+ "Perche": {
+  "sk": "virabhadrasana",
+  "tr": "la posture de Virabhadra",
+  "o": "Virabhadra est le guerrier né d’une mèche de cheveux que Shiva arrache dans sa colère. Le recueil donne aussi utthita satyeshikasana, de satya la vérité et ishika la tige de roseau : le corps devient une flèche en équilibre sur une jambe.",
+  "src": "recueil"
+ },
+ "pigeon en rotation": {
+  "sk": "vakra kapotasana",
+  "tr": "la posture du pigeon en rotation",
+  "o": "kapota veut dire pigeon et vakra la courbe. Assis, une jambe tendue de côté.",
+  "src": "recueil"
+ },
+ "Pigeon royal": {
+  "sk": "eka pada rajakapotasana",
+  "tr": "la posture du roi des pigeons à une jambe",
+  "o": "eka un, pada le pied, raja le roi, kapota le pigeon : 8 mots français pour 4 mots sanskrits. C’est l’un des noms les plus longs du répertoire et le français a tranché avec « Pigeon royal ».",
+  "src": "recueil"
+ },
+ "pilier NEW": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit attesté. Le mot stambha, qui veut dire pilier, figure au lexique des recueils français mais aucune planche ne nomme cette posture. Un stambhasana existe pourtant : il désigne une tout autre posture, sur le dos avec les bras et les jambes dressés vers le ciel. Le nom français est posé par Before-S : le corps tient droit comme une colonne.",
+  "src": "before-s"
+ },
+ "planche inversée": {
+  "sk": "purvottanasana",
+  "tr": "l’étirement de l’Est",
+  "o": "purva veut dire l’Est et uttana l’étirement intense. L’Est, c’est la face avant du corps, celle qui regarde le soleil levant quand on est assis face à lui. Son contraire est paschimottanasana, l’étirement de l’Ouest, c’est-à-dire du dos. Le recueil de la Fédération nationale des enseignants de yoga la donne en 2 photos. Il la nomme katikâsana, le Guetteur dorsal ou posture du bassin levé.",
+  "src": "recueil"
+ },
+ "poirier": {
+  "sk": "sirsasana",
+  "tr": "la posture sur la tête",
+  "o": "sira et sirsa veulent dire tête. Le recueil donne aussi kapalasana, de kapala le crâne, et salamba sirsasana, la posture sur la tête avec support, en 6 étapes dessinées. C’est l’une des rares postures que les textes anciens décrivent en détail.",
+  "src": "recueil"
+ },
+ "Poisson": {
+  "sk": "matsyasana",
+  "tr": "la posture du poisson",
+  "o": "matsya veut dire poisson. Le recueil donne aussi le demi-Poisson. Même racine que Matsyendra, le seigneur des poissons, qui donne son nom au Roi des poissons.",
+  "src": "recueil"
+ },
+ "Pont": {
+  "sk": "setubandhasana",
+  "tr": "la posture du pont construit",
+  "o": "setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. Le recueil l’appelle « le pont de Rama, le petit pont sur la tête ».",
+  "src": "recueil"
+ },
+ "Prosternation": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit dans les recueils. Le geste, front et mains au sol, est proche de ce que le yoga moderne appelle la salutation en huit points. Le nom est posé par Before-S.",
+  "src": "before-s"
+ },
+ "Pyramide": {
+  "sk": "parsvottanasana",
+  "tr": "l’étirement latéral intense",
+  "o": "parsva veut dire côté et uttana l’étirement intense. Le sanskrit décrit la sensation, le français a regardé la forme : les 2 jambes et le sol dessinent un triangle. C’est le même procédé que pour la pince, l’équerre et la chaise. Le recueil français la nomme la posture du grand pas, sans aucun sanskrit en face.",
+  "src": "recueil"
+ },
+ "repos": {
+  "sk": "shavasana",
+  "tr": "",
+  "o": "Le recueil français la nomme simplement « le Repos » : allongé sur le dos, bras le long du corps. C’est la posture qui ferme presque toutes les séances et elle ne demande rien d’autre que de rester immobile.",
+  "src": "recueil"
+ },
+ "rocher": {
+  "sk": "",
+  "tr": "",
+  "o": "Le second recueil français la donne sans aucun nom sanskrit : roulé en boule sur le dos. Il la rapproche du Lièvre, shashankasana, qui partage la même idée de corps replié. Le nom français est attesté dans ma formation.",
+  "src": "recueil"
+ },
+ "roi des poissons": {
+  "sk": "ardha matsyendrasana",
+  "tr": "la demi-posture de Matsyendra",
+  "o": "Matsyendra est un maître légendaire du hatha yoga et son nom veut dire seigneur des poissons : c’est de là que vient le français « Roi des poissons ». Le recueil cite la Hatha Yoga Pradipika à son sujet. La version proposée ici s’appelle vakrasana, de vakra la courbe : la jambe reste tendue et la torsion se fait du côté le plus accessible.",
+  "src": "recueil"
+ },
+ "Sauterelle": {
+  "sk": "shalabhasana",
+  "tr": "la posture de la sauterelle",
+  "o": "shalabha veut dire sauterelle. Le recueil en fait un titre de famille, avec la demi-Sauterelle et une version front au sol. C’est aussi sous cette famille qu’il range la Barque.",
+  "src": "recueil"
+ },
+ "Sphinx": {
+  "sk": "urdhva mukha svanasana",
+  "tr": "la posture du chien face vers le haut",
+  "o": "urdhva veut dire dressé, vers le haut, mukha la face et shvan le chien. Le recueil français nomme « le grand Sphinx » cette version bras tendus, et « le petit Sphinx » l’appui sur les avant-bras. Le nom Sphinx que j’emploie vient donc de lui.",
+  "src": "recueil"
+ },
+ "table": {
+  "sk": "catush padapitham",
+  "tr": "le siège à quatre pieds",
+  "o": "catur veut dire quatre, pada le pied et pitha le siège. Le recueil écrit « la Table » entre guillemets : face au ciel, mains et pieds au sol, genoux fléchis. Le mot sanskrit dit bien ce que fait le corps, il devient un meuble à 4 pieds.",
+  "src": "recueil"
+ },
+ "Tigre": {
+  "sk": "vyaghrasana",
+  "tr": "la posture du tigre",
+  "o": "vyaghra veut dire tigre. Les 2 recueils portent la mention imprimée « voir aussi marjarasana », le Chat : les 2 postures se font à 4 pattes et les sources hésitent entre les 2 noms. Ici le Tigre tend une main devant et le pied opposé derrière.",
+  "src": "recueil"
+ },
+ "tourniquet": {
+  "sk": "",
+  "tr": "",
+  "o": "C’est l’exercice 17 de Nil Hahoutoff, qui numérote ses exercices sans les nommer : assis jambes repliées et les pieds au-dessus du sol, le corps pivote d’une fesse sur l’autre jusqu’au tour complet. Aucun nom sanskrit, aucune entrée dans les recueils. Le nom est posé par Before-S.",
+  "src": "hahoutoff"
+ },
+ "triangle": {
+  "sk": "trikonasana",
+  "tr": "la posture du triangle",
+  "o": "tri veut dire trois et kona l’angle : littéralement les 3 angles. Le recueil en donne 4 variantes, dont utthita trikonasana, le triangle étendu, et parivritta trikonasana, le triangle en rotation.",
+  "src": "recueil"
+ },
+ "triangle incliné": {
+  "sk": "parsvatan trikonasana",
+  "tr": "le triangle en étirement latéral",
+  "o": "Le recueil l’appelle « le deuxième Triangle » : debout jambes écartées, inclinaison latérale et un bras levé.",
+  "src": "recueil"
+ },
+ "trépied": {
+  "sk": "janu parshvatan konasana",
+  "tr": "la posture agenouillée de l’angle en étirement latéral",
+  "o": "janu le genou, parsva le côté, kona l’angle. Le nom français vient des 3 appuis : les 2 genoux écartés et les plantes de pied jointes. C’est l’exercice 58 de Nil Hahoutoff, qui pose la main sur le rebord du bassin ; ici le bras passe derrière les lombaires, ce qui rend la posture plus efficace.",
+  "src": "recueil"
+ },
+ "virgule": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit. Couché sur le côté, la main attrape le pied resté derrière et le corps dessine une virgule. Le nom est posé par Before-S.",
+  "src": "before-s"
+ },
+ "voilier": {
+  "sk": "",
+  "tr": "",
+  "o": "Aucun nom sanskrit dans les recueils. Assis, une jambe se déplie vers le ciel et dessine le mât. Le nom est posé par Before-S, dans la même famille d’images que la Barque et le Bateau.",
+  "src": "before-s"
+ },
+ "Y": {
+  "sk": "utthita hasta padangusthasana",
+  "tr": "la posture de la main étendue au gros orteil",
+  "o": "utthita étendu, hasta la main, padangustha le gros orteil. Le recueil la nomme « posture de la main au pied levé » et son dessin montre déjà le bras libre levé, c’est-à-dire le Y. Le sanskrit décrit le geste au doigt près, et c’est précisément ce qui le rend impossible à retenir.",
+  "src": "recueil"
+ },
+ "Équerre": {
+  "sk": "urdhva prasarita padasana",
+  "tr": "la posture des pieds tendus vers le haut",
+  "o": "urdhva veut dire dressé et prasarita tendu, écarté. Le recueil l’appelle « la posture du L », sur le dos jambes verticales. Comme la pince et la chaise, « équerre » est un mot français choisi pour la forme.",
+  "src": "recueil"
+ }
+}
