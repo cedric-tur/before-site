@@ -147,21 +147,32 @@ CORRECTIONS = {
             'note': "mouvement respiratoire, pas une posture : l'ouvrage n'en attend aucune entree"},
  'inspire': {'sk': '', 'fr': '', 'ref': '',
              'note': "mouvement respiratoire, pas une posture : l'ouvrage n'en attend aucune entree"},
+ # la planche 75 du tableau porte 2 noms : supta upavista konasana, l'angle
+ # couche, et ardha pavanmuktasana, la demi-posture de la liberation des vents.
+ # Cedric a tranche le 18 decembre 2026 pour le second : il n'y a qu'une photo
+ # de Hamac, et c'est elle.
+ 'hamac-sangle': {'sk': 'ardha pavanamukt\u00e2sana',
+                  'fr': 'la demi-posture de la lib\u00e9ration des vents',
+                  'ref': '', 'photo': 'photo 222042',
+                  'note': "la planche porte aussi supta upavista kon\u00e2sana, l'angle couche, "
+                          "qui nomme une autre posture de la meme page"},
  # la note du tableau s'arrete au milieu d'un mot, elle est completee ici
  'loquet': {'note': "votre nom francais vient mot pour mot de celui de l'ouvrage"},
  # naukasana est la posture voisine du manuel, pas le nom du Tourniquet :
- # l'afficher comme son nom EFY serait faux. A ARBITRER avec Cedric.
+ # l'afficher comme son nom EFY serait faux. Arbitre par Cedric le 19 decembre 2026 :
+ # c'est bien l'exercice 17 de Hahoutoff, seul le nom francais est de lui. Le tableau
+ # 'blog 4 - tableau des noms.docx' dit encore 'posture forgee par Cedric', il a tort.
  'tourniquet': {'sk': '', 'fr': '', 'ref': '',
                 'note': "aucune entree propre dans l'ouvrage. La planche la plus proche est "
-                        "naukasana, le Bateau, photo 200432. A arbitrer : le tableau dit la posture "
-                        "forgee par Cedric, la lecture du livre de Hahoutoff du 16 decembre dit l'inverse"},
+                        "naukasana, le Bateau, photo 200432. Arbitre par Cedric le 19 decembre "
+                        "2026 : c'est bien l'exercice 17 de Hahoutoff, seul le nom francais est de lui."},
  # la photo 222243, etiquetee "bateau (midi)" dans le tableau, est en fait le
- # Chien qui s'etire vu a l'envers : Cedric a renomme le fichier le 19 decembre
+ # Chien qui s'etire vu a l'envers : Cedric a renomme le fichier le 18 decembre
  # 2026. recueil-efy.tsv ligne 180 disait deja que 222243 porte le 2e nom
  # sanskrit du chien tete en bas. Le Bateau n'a donc aucune entree propre.
  'bateau': {'sk': '', 'fr': '', 'ref': '', 'photo': '',
             'note': "aucune entree propre. La photo 222243 du tableau etait le Chien "
-                    "qui s'etire retourne, confusion corrigee le 19 decembre 2026"},
+                    "qui s'etire retourne, confusion corrigee le 18 decembre 2026"},
  # l'ouvrage donne un nom propre a la variante pointee, releve sur la planche 200315
  'chien-qui-s-etire-pointe': {'sk': 'eka pada adho mukha(shvan)asana', 'fr': "la meme, une jambe levee",
                               'ref': 'RFY 2/80 ; RFY 10/87 ; RFY 16/8 ; RFY 18/50',

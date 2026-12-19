@@ -5,7 +5,7 @@ Lit ce que le site affiche vraiment (window.SANSKRIT et window.POSTURES
 dans index.html), pas les JSON de travail : ce que Cedric relit est donc
 exactement ce que le visiteur verra. Regroupe par famille.
 
-PRESENTATION, demandee par Cedric le 19 decembre 2026 :
+PRESENTATION, demandee par Cedric le 18 decembre 2026 :
   - le nom sanskrit et sa traduction tiennent sur une seule ligne ;
   - quand l'ouvrage de la FNEY donne le MEME nom sanskrit, on ne le repete
     pas : on ne garde que sa traduction francaise si elle differe ;
@@ -100,7 +100,7 @@ REGLES_OUVRAGE = [
 
 
 def ouvrager(t):
-    """Les remarques du tableau datent d avant le 19 decembre 2026 et disent
+    """Les remarques du tableau datent d avant le 18 decembre 2026 et disent
     encore manuel : on les lit a l ecran avec le mot retenu."""
     for a, b in REGLES_OUVRAGE:
         t = re.sub(r'\b' + a + r'\b', b, t)
@@ -249,7 +249,7 @@ for row in tb.rows:
             for r in par.runs:
                 r.font.size = Pt(9)
 
-# GARDE-FOU, pose le 19 decembre 2026 apres avoir ecrase les annotations de
+# GARDE-FOU, pose le 18 decembre 2026 apres avoir ecrase les annotations de
 # Cedric. Si le Word a ete touche depuis la derniere generation, on n'ecrase
 # pas : on ecrit a cote et on le dit. L'empreinte de la derniere sortie est
 # gardee dans _derniere-lecture.txt.

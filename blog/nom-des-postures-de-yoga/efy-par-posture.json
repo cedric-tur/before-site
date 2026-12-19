@@ -45,7 +45,7 @@
    "fr": "",
    "ref": "",
    "photo": "",
-   "note": "aucune entree propre. La photo 222243 du tableau etait le Chien qui s'etire retourne, confusion corrigee le 19 decembre 2026"
+   "note": "aucune entree propre. La photo 222243 du tableau etait le Chien qui s'etire retourne, confusion corrigee le 18 decembre 2026"
   },
   "aigle": {
    "sk": "garudâsana",
@@ -479,10 +479,11 @@
    "photo": "photo grand ecart incliné"
   },
   "hamac-sangle": {
-   "sk": "supta upavishta konâsana",
-   "fr": "l’angle couché",
+   "sk": "ardha pavanamuktâsana",
+   "fr": "la demi-posture de la libération des vents",
    "ref": "",
-   "photo": "photo 222042"
+   "photo": "photo 222042",
+   "note": "la planche porte aussi supta upavista konâsana, l'angle couche, qui nomme une autre posture de la meme page"
   },
   "heros": {
    "sk": "vîrâsana",
@@ -723,7 +724,7 @@
    "fr": "",
    "ref": "",
    "photo": "photo 200432",
-   "note": "aucune entree propre dans l'ouvrage. La planche la plus proche est naukasana, le Bateau, photo 200432. A arbitrer : le tableau dit la posture forgee par Cedric, la lecture du livre de Hahoutoff du 16 decembre dit l'inverse"
+   "note": "aucune entree propre dans l'ouvrage. La planche la plus proche est naukasana, le Bateau, photo 200432. Arbitre par Cedric le 19 decembre 2026 : c'est bien l'exercice 17 de Hahoutoff, seul le nom francais est de lui."
   },
   "trepied": {
    "sk": "supta baddha konâsana",
