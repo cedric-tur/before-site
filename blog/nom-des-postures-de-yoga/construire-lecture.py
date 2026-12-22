@@ -22,7 +22,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.join(ICI, '..', '..')
-SORTIE = u'C:/Users/cedri/OneDrive/Bureau/textes des 121 fiches de postures.docx'
+SORTIE = u'C:/Users/cedri/OneDrive/Bureau/121 fiches de postures/textes des 121 fiches de postures.docx'
 
 DORE = RGBColor(0xB0, 0x7A, 0x1E)
 GRIS = RGBColor(0x80, 0x80, 0x80)

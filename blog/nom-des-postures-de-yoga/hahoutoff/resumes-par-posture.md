@@ -174,10 +174,12 @@ nom d'animal ni d'objet. Seuls 4 portent un titre : l'Éveil, Relaxation génér
 Agenouillements, Circumductions du tronc. On ne peut pas chercher le nom d'une posture qui
 n'en a jamais reçu.
 
-## 2. Le nom « Éveil » vient de la lignée
+## 2. L'exercice 1 de Hahoutoff s'appelle « l'Éveil »
 
-L'exercice 1 de Hahoutoff s'appelle « l'Éveil », et c'est l'un des rares qu'il ait nommé.
-C'est le mot que porte l'éveil musculaire Before-S depuis 2020.
+C'est l'un des 4 seuls exercices auxquels il donne un titre, et il correspond à l'Inspire
+de Before-S. CONSIGNE DE CEDRIC, 21 decembre 2026 : ne jamais écrire que l'éveil
+musculaire Before-S vient de ce titre. Le rapprochement n'a pas à être fait, ni ici
+ni sur une fiche ni dans un article.
 
 ## 3. Le Tourniquet n'est pas une invention de Cédric
 

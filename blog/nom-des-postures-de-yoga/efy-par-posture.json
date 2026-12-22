@@ -176,15 +176,15 @@
    "photo": "photo 202208"
   },
   "cygne-endormi": {
-   "sk": "hamsâsana",
-   "fr": "le Cygne, front au sol",
-   "ref": "RFY 18/35",
+   "sk": "ardha hamsâsana",
+   "fr": "le demi Cygne, front au sol",
+   "ref": "RFY 18/37",
    "photo": "photo 195440"
   },
   "cygne": {
-   "sk": "hamsâsana",
-   "fr": "le Cygne, front levé",
-   "ref": "RFY 18/36",
+   "sk": "ardha hamsâsana",
+   "fr": "le demi Cygne, front levé",
+   "ref": "RFY 18/38",
    "photo": "photo 195440"
   },
   "cygne-demi-pigeon": {
@@ -207,9 +207,9 @@
    "photo": "photo 195251"
   },
   "demi-lune": {
-   "sk": "ardha candrâsana",
-   "fr": "la demi-Lune",
-   "ref": "RFY 14/6",
+   "sk": "ekapada ardha candrâsana",
+   "fr": "",
+   "ref": "RFY 14/8",
    "photo": "photo 195136"
   },
   "demi-pont-pointe": {
@@ -289,8 +289,10 @@
   },
   "demi-lune-assis": {
    "sk": "ardha paryankâsana en flexion latérale",
-   "fr": "RFY 14/31 · photo 200732 · voir aussi « posture du Lit », RFY 10/60 et 12/45, photo 202305",
-   "ref": ""
+   "fr": "",
+   "ref": "RFY 14/31",
+   "photo": "photo 200732",
+   "note": "l’ouvrage ne traduit pas cette entrée : la colonne française est vide au relevé, ligne 90. Il donne ailleurs « Déplacement latéral en demi-Lit » sans sanskrit (RFY 8 Y.M. p.33, photo 202305), rattaché à la « Posture du Lit » (RFY 10/60 et 12/45). 2 entrées distinctes, ne pas les souder. Nettoyé le 21 décembre 2026 : le champ fr portait les références au lieu du nom."
   },
   "diamant": {
    "sk": "vajrâsana",
@@ -727,10 +729,11 @@
    "note": "aucune entree propre dans l'ouvrage. La planche la plus proche est naukasana, le Bateau, photo 200432. Arbitre par Cedric le 19 decembre 2026 : c'est bien l'exercice 17 de Hahoutoff, seul le nom francais est de lui."
   },
   "trepied": {
-   "sk": "supta baddha konâsana",
-   "fr": "Angle couché, les jambes liées",
-   "ref": "RFY 10/18",
-   "photo": "photo 195934"
+   "sk": "janu parshvatan konâsana",
+   "fr": "posture agenouillée de l’angle en étirement latéral",
+   "ref": "RFY 14/3",
+   "photo": "photo 195934",
+   "note": "arbitré le 21 décembre 2026 : l’entrée portait supta baddha konâsana (RFY 10/18), qui nomme une posture couchée. recueil-efy.tsv ligne 58 donne ce nom au Trépied, confirmé sur la planche le 16 décembre."
   },
   "sauterelle": {
    "sk": "shalabhâsana / naukâsana",
@@ -760,8 +763,8 @@
    "photo": "photo 202941"
   },
   "voilier": {
-   "sk": "eka pâda supta pâdahastâsana",
-   "fr": "la posture couchée des mains à un seul pied",
+   "sk": "",
+   "fr": "",
    "ref": "",
    "photo": "photo 202924"
   },

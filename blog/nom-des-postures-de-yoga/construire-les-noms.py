@@ -96,7 +96,7 @@ SRC = {
  'manuel': 'Sources : les 2 recueils de postures de la F\u00e9d\u00e9ration nationale '
            'des enseignants de yoga.',
  'classique': 'Nom d\u2019usage international, absent des 2 recueils fran\u00e7ais.',
- 'hahoutoff': 'Exercice num\u00e9rot\u00e9 de la lign\u00e9e Nil Hahoutoff (1900-1982).',
+ 'hahoutoff': 'Exercice de la lign\u00e9e Nil Hahoutoff (1900-1982).',
  'before-s': 'Nom fran\u00e7ais pos\u00e9 par Before-S.',
 }
 
@@ -127,7 +127,7 @@ def carte(e):
     if ef.get('ref'):
         bout += ' <span class="ref">%s</span>' % H.escape(ef['ref'])
     if bout:
-        lig.append('            <div><dt>Nom dans mon \u00e9cole</dt><dd>%s</dd></div>' % bout)
+        lig.append('            <div><dt>Ouvrage de mon \u00e9cole</dt><dd>%s</dd></div>' % bout)
     lig.append('          </dl>')
     h += lig
     h.append('          <p class="o">%s</p>' % H.escape(typo(e['o']), quote=False))
