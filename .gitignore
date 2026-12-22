@@ -32,3 +32,9 @@ blog/nom-des-postures-de-yoga/hahoutoff/*.jpg
 *.docx
 *.doc
 ~$*
+
+# Les releves des 2 recueils FNEY restent hors du depot public (oeuvres protegees)
+blog/nom-des-postures-de-yoga/recueil-efy*.tsv
+blog/nom-des-postures-de-yoga/_efy-brut.tsv
+blog/nom-des-postures-de-yoga/lexique-sanskrit-efy.tsv
+blog/nom-des-postures-de-yoga/_apparie.txt
