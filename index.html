@@ -3552,9 +3552,17 @@ fill="currentColor" stroke="none">
       var b = e.target.closest(".fiche__var");
       if (b) { ouvrir(b.getAttribute("data-nom")); }
     });
-    document.getElementById("ficheclose").addEventListener("click", function () { fiche.hidden = true; });
-    fiche.addEventListener("click", function (e) { if (e.target === fiche) { fiche.hidden = true; } });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { fiche.hidden = true; } });
+    /* Quand la fiche vient d’un lien d’article, la fermer ramène à l’article.
+       Sans cela le lecteur se retrouvait sur le répertoire des postures, loin
+       de sa lecture. Le drapeau ne sert qu’une fois. */
+    var retourArticle = false;
+    function fermerFiche() {
+      fiche.hidden = true;
+      if (retourArticle) { retourArticle = false; history.back(); }
+    }
+    document.getElementById("ficheclose").addEventListener("click", fermerFiche);
+    fiche.addEventListener("click", function (e) { if (e.target === fiche) { fermerFiche(); } });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !fiche.hidden) { fermerFiche(); } });
 
     /* Lien direct vers une posture, utilise par les articles du blog :
        /?posture=trepied#postures ouvre la fiche au chargement. On clique
@@ -3576,6 +3584,11 @@ fill="currentColor" stroke="none">
         if (pastille) { pastille.click(); }
       }
       ouvrir(cherchee.n);
+      try {
+        var venu = document.referrer || "";
+        if (venu.indexOf(location.protocol + "//" + location.host) === 0 &&
+            venu.indexOf("/blog/") !== -1) { retourArticle = true; }
+      } catch (e) {}
     }());
   }}());
 
