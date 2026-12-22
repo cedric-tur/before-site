@@ -27,3 +27,8 @@ $RECYCLE.BIN/
 blog/nom-des-postures-de-yoga/recueil EFY/
 blog/nom-des-postures-de-yoga/hahoutoff/*.png
 blog/nom-des-postures-de-yoga/hahoutoff/*.jpg
+
+# Les documents de travail Word restent hors du depot, qui est public
+*.docx
+*.doc
+~$*
