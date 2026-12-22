@@ -640,7 +640,7 @@ a { color: inherit; }
 .tile img { flex: none; }
 .tile[data-plein] img { width: 100%; max-width: 100%; }
 .tile[data-bord] .tile__box { width: calc(100% + 1.6rem); margin-left: -.8rem; margin-right: -.8rem; }
-.tile[data-bord] img { width: 100%; max-width: 100%; }
+.tile[data-bord] img { width: calc(100% * var(--kb, 1)); max-width: 100%; }
 .tile[data-reduit] img { width: 93%; }
 
 .tile img { width: calc(var(--w) * var(--f) * var(--k, 1)); height: auto; max-width: 100%; max-height: 100%; margin-bottom: calc(var(--bl) * var(--f) * -1); }
@@ -3218,7 +3218,7 @@ fill="currentColor" stroke="none">
     var A_PLEIN = { "perche-jambe-pliee": 1 };
     // quelques postures paraissent trop imposantes a l'echelle commune
     var FACTEUR = { "equerre-debout": .95, "equerre-allongee": .95, "foetus": 1.10, "foetus-sangle": 1.10, "barque": .95, "sauterelle": .90, "tigre": .95, "pyramide": 1.02, "eleve": .98, "chaise": .98, "oreilles-pressees": 1.15, "oreilles-pressees-variante": 1.15 };
-    var A_BORD = { "perche": 1, "barque": 1, "demi-lune-laterale": 1, "cygne-endormi": 1, "cygne": 1, "cygne-demi-pigeon": 1 };
+    var A_BORD = { "perche": .98, "barque": 1, "demi-lune-laterale": 1, "cygne-endormi": 1, "cygne": 1, "cygne-demi-pigeon": 1 };
     var A_REDUIT = { "cygne-endormi": 1, "cygne": 1, "cygne-demi-pigeon": 1, "demi-lune-laterale": 1 };
 
     // dans une question d'etirement on cherche un verbe d'etirement,
@@ -3249,7 +3249,8 @@ fill="currentColor" stroke="none">
     function vignette(p, rub) {
       var large = A_BORD[p.s] ? " data-bord" + (A_REDUIT[p.s] ? " data-reduit" : "") : (A_PLEIN[p.s] ? " data-plein" : "");
       return '<article class="tile"' + large + ' data-nom="' + p.n.replace(/"/g, "&quot;") +
-             '" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl + (FACTEUR[p.s] ? ';--k:' + FACTEUR[p.s] : '') + '">' +
+             '" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl + (FACTEUR[p.s] ? ';--k:' + FACTEUR[p.s] : '') +
+             (A_BORD[p.s] && A_BORD[p.s] !== 1 ? ';--kb:' + A_BORD[p.s] : '') + '">' +
                '<div class="tile__box"><img src="' + p.i + '" alt="Posture ' + p.n + '" loading="lazy"></div>' +
                (noteThematique(p, rub) ? '<span class="tile__nota">' + pipsMuets(noteThematique(p, rub)) + "</span>" : "") +
                '<span class="tile__nom">' + nomHTML(p.n) + "</span>" +
