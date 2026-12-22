@@ -20,8 +20,8 @@ Chien	chien	Chien	434	341	0	0	Chien	1
 Croissant de lune	croissant-de-lune	croissant de lune	627	332	0	0	Croissant de lune	1
 Chaise	chaise	chaise	172	729	0	0	Chaise	2
 Croisé	croise	Croise	581	328	0	0	Croisé	1
-Charrue (variante)	charrue	charrue	613	282	0	0	Charrue (variante)	2
-Charrue	charrue-variante	charrue	595	254	0	0	Charrue	2
+Charrue (variante)	charrue-variante	charrue	613	282	0	0	Charrue (variante)	2
+Charrue	charrue	charrue	595	254	0	0	Charrue	2
 Corbeau	corbeau	corbeau	361	267	0	0	Corbeau	3
 Croisé ventral	croise-ventral	croise ventral	579	406	0	0	Croisé ventral	3
 Cygne (endormi)	cygne-endormi	Cygne	795	149	0	0	Cygne (endormi)	2
@@ -47,11 +47,11 @@ Diamant	diamant	diamant	224	376	0	0	Diamant	1
 demi Lotus	demi-lotus	demi lotus	658	204	0	0	demi Lotus	1
 demi Pont	demi-pont	demi pont	505	230	0	0	demi Pont	1
 Équerre en rotation	equerre-en-rotation	equerre en rotation	261	621	0	0	Équerre en rotation	2
-Fente sur côté (variante)	fente-sur-cote	Fente sur cote	649	444	0	0	Fente sur côté (variante)	2
-Fente sur côté	fente-sur-cote-variante	Fente sur cote	572	526	0	0	Fente sur côté	2
+Fente sur côté (variante)	fente-sur-cote-variante	Fente sur cote	649	444	0	0	Fente sur côté (variante)	2
+Fente sur côté	fente-sur-cote	Fente sur cote	572	526	0	0	Fente sur côté	2
 Fente sur orteils	fente-sur-orteils	Fente sur orteils	468	449	0	0	Fente sur orteils	3
-Fente triangle (variante)	fente-triangle	Fente triangle	516	617	0	0	Fente triangle (variante)	3
-Fente triangle	fente-triangle-variante	Fente triangle	557	590	0	0	Fente triangle	3
+Fente triangle (variante)	fente-triangle-variante	Fente triangle	516	617	0	0	Fente triangle (variante)	3
+Fente triangle	fente-triangle	Fente triangle	557	590	0	0	Fente triangle	3
 Estomac	estomac	Estomac NEW	512	382	0	0	Estomac	1
 Estomac (sangle)	estomac-sangle	Estomac NEW	621	406	0	0	Estomac (sangle)	1
 Élève	eleve	eleve	670	220	0	0	Élève	2
@@ -67,14 +67,14 @@ Enfant (front au sol)	enfant-front-au-sol	enfant	298	168	0	0	Enfant (front au so
 Expire	expire	expire	423	191	0	0	Expire	1
 Foetus	foetus	foetus	307	249	0	0	Foetus	2
 Foetus (sangle)	foetus-sangle	foetus	305	211	0	0	Foetus (sangle)	2
-Guetteur en rotation (variante)	guetteur-en-rotation	guetteur en rotation	509	602	0	0	Guetteur en rotation (variante)	3
-Guetteur en rotation	guetteur-en-rotation-variante	guetteur en rotation	596	560	0	0	Guetteur en rotation	3
+Guetteur en rotation (variante)	guetteur-en-rotation-variante	guetteur en rotation	509	602	0	0	Guetteur en rotation (variante)	3
+Guetteur en rotation	guetteur-en-rotation	guetteur en rotation	596	560	0	0	Guetteur en rotation	3
 Grand écart	grand-ecart	Grand écart	548	451	0	0	Grand écart	1
 Grand écart (sangle)	grand-ecart-sangle	Grand écart	556	438	0	0	Grand écart (sangle)	1
 Grand écart incliné	grand-ecart-incline	grand écart incliné	501	365	0	0	Grand écart incliné	2
 Hamac (sangle)	hamac-sangle	Hamac	589	262	0	0	Hamac (sangle)	2
-Héros (variante)	heros	Heros	444	262	0	0	Héros (variante)	2
-Héros	heros-variante	Heros	473	175	0	0	Héros	2
+Héros (variante)	heros-variante	Heros	444	262	0	0	Héros (variante)	2
+Héros	heros	Heros	473	175	0	0	Héros	2
 Inspire	inspire	inspire	595	184	0	0	Inspire	1
 Grenouille	grenouille	Grenouille	308	397	0	0	Grenouille	1
 Grenouille penchée	grenouille-penchee	Grenouille	197	397	0	0	Grenouille penchée	1
@@ -84,8 +84,8 @@ demi Guirlande	demi-guirlande	Guirlande	447	290	0	0	demi Guirlande	2
 Loquet	loquet	loquet	397	439	0	0	Loquet	2
 Loquet 2	loquet-2	loquet	568	382	0	1	Loquet 2	2
 Mains jointes	mains-jointes	mains jointes	621	304	0	0	Mains jointes	2
-Oreilles pressées (variante)	oreilles-pressees	oreilles pressées	324	257	0	0	Oreilles pressées (variante)	3
-Oreilles pressées	oreilles-pressees-variante	oreilles pressées	491	216	0	0	Oreilles pressées	3
+Oreilles pressées (variante)	oreilles-pressees-variante	oreilles pressées	324	257	0	0	Oreilles pressées (variante)	3
+Oreilles pressées	oreilles-pressees	oreilles pressées	491	216	0	0	Oreilles pressées	3
 Perche	perche	Perche	906	512	0	0	Perche	4
 Perche jambe pliée	perche-jambe-pliee	Perche	840	489	0	0	Perche jambe pliée	4
 Palmier	palmier	Palmier	145	814	0	0	Palmier	1
@@ -94,13 +94,13 @@ Pilier (sangle)	pilier-sangle	pilier NEW	345	400	0	0	Pilier (sangle)	1
 Planche inversée	planche-inversee	planche inversée	622	289	0	0	Planche inversée	2
 Prosternation	prosternation	Prosternation	444	422	0	0	Prosternation	1
 Pyramide	pyramide	Pyramide	420	432	0	0	Pyramide	1
-Poirier (variante)	poirier	poirier	387	320	0	0	Poirier (variante)	4
-Poirier	poirier-variante	poirier	137	689	0	0	Poirier	4
+Poirier (variante)	poirier-variante	poirier	387	320	0	0	Poirier (variante)	4
+Poirier	poirier	poirier	137	689	0	0	Poirier	4
 Poisson	poisson	Poisson	506	184	0	0	Poisson	4
-Pigeon royal (variante)	pigeon-royal	Pigeon royal	426	420	0	0	Pigeon royal (variante)	3
-Pigeon royal	pigeon-royal-variante	Pigeon royal	330	457	0	0	Pigeon royal	3
-Pont (variante)	pont	Pont	512	207	0	0	Pont (variante)	4
-Pont	pont-variante	Pont	486	284	0	0	Pont	4
+Pigeon royal (variante)	pigeon-royal-variante	Pigeon royal	426	420	0	0	Pigeon royal (variante)	3
+Pigeon royal	pigeon-royal	Pigeon royal	330	457	0	0	Pigeon royal	3
+Pont (variante)	pont-variante	Pont	512	207	0	0	Pont (variante)	4
+Pont	pont	Pont	486	284	0	0	Pont	4
 Papillon	papillon	papillon	302	211	0	0	Papillon	1
 Repos	repos	repos	651	374	0	0	Repos	1
 Roi des poissons	roi-des-poissons	roi des poissons	473	338	0	0	Roi des poissons	2

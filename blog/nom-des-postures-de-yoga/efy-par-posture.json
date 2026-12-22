@@ -154,14 +154,14 @@
    "sk": "halâsana",
    "fr": "Posture de la Charrue",
    "ref": "RFY 2/41 ; RFY 10/129",
-   "photo": "photo charrue"
+   "photo": "photo charrue",
+   "herite": "charrue"
   },
   "charrue-variante": {
    "sk": "halâsana",
    "fr": "Posture de la Charrue",
    "ref": "RFY 2/41 ; RFY 10/129",
-   "photo": "photo charrue",
-   "herite": "charrue"
+   "photo": "photo charrue"
   },
   "corbeau": {
    "sk": "kâkâsana",
@@ -324,14 +324,14 @@
    "sk": "utthita pârshva konâsana",
    "fr": "l’angle latéral levé",
    "ref": "RFY 8/25 ; RFY 14/30",
-   "photo": "photo 195856"
+   "photo": "photo 195856",
+   "herite": "fente-sur-cote"
   },
   "fente-sur-cote-variante": {
    "sk": "utthita pârshva konâsana",
    "fr": "l’angle latéral levé",
    "ref": "RFY 8/25 ; RFY 14/30",
-   "photo": "photo 195856",
-   "herite": "fente-sur-cote"
+   "photo": "photo 195856"
   },
   "fente-sur-orteils": {
    "sk": "sira hasta pâdângushtha pâda prasârana ûrvâsana",
@@ -343,14 +343,14 @@
    "sk": "pada prasârana vakra trikonâsana",
    "fr": "Triangle, quatrième variante",
    "ref": "RFY 8/24",
-   "photo": "photo 201605"
+   "photo": "photo 201605",
+   "herite": "fente-triangle"
   },
   "fente-triangle-variante": {
    "sk": "pada prasârana vakra trikonâsana",
    "fr": "Triangle, quatrième variante",
    "ref": "RFY 8/24",
-   "photo": "photo 201605",
-   "herite": "fente-triangle"
+   "photo": "photo 201605"
   },
   "estomac": {
    "sk": "jâtharâsana",
@@ -452,14 +452,14 @@
    "sk": "vakra tripâdâsana",
    "fr": "Guetteur face au sol, en rotation",
    "ref": "RFY 8/29 ; RFY 16/21",
-   "photo": "photo 201640"
+   "photo": "photo 201640",
+   "herite": "guetteur-en-rotation"
   },
   "guetteur-en-rotation-variante": {
    "sk": "vakra tripâdâsana",
    "fr": "Guetteur face au sol, en rotation",
    "ref": "RFY 8/29 ; RFY 16/21",
-   "photo": "photo 201640",
-   "herite": "guetteur-en-rotation"
+   "photo": "photo 201640"
   },
   "grand-ecart": {
    "sk": "supta upavishta konâsana",
@@ -492,15 +492,15 @@
    "fr": "Héros",
    "ref": "RFY 10/35",
    "photo": "photo heros selon efy, p.136",
-   "note": "3 des 5 entrées de la page portent l’astérisque P.T."
+   "note": "3 des 5 entrées de la page portent l’astérisque P.T.",
+   "herite": "heros"
   },
   "heros-variante": {
    "sk": "vîrâsana",
    "fr": "Héros",
    "ref": "RFY 10/35",
    "photo": "photo heros selon efy, p.136",
-   "note": "3 des 5 entrées de la page portent l’astérisque P.T.",
-   "herite": "heros"
+   "note": "3 des 5 entrées de la page portent l’astérisque P.T."
   },
   "inspire": {
    "sk": "",
@@ -563,15 +563,15 @@
    "fr": "Posture des oreilles pressées",
    "ref": "RFY 2/43, 44",
    "photo": "photo 200820",
-   "note": "titre de famille : karna pîdâsana, « Posture du Repos »"
+   "note": "titre de famille : karna pîdâsana, « Posture du Repos »",
+   "herite": "oreilles-pressees"
   },
   "oreilles-pressees-variante": {
    "sk": "karna pîdâsana",
    "fr": "Posture des oreilles pressées",
    "ref": "RFY 2/43, 44",
    "photo": "photo 200820",
-   "note": "titre de famille : karna pîdâsana, « Posture du Repos »",
-   "herite": "oreilles-pressees"
+   "note": "titre de famille : karna pîdâsana, « Posture du Repos »"
   },
   "perche": {
    "sk": "utthita satyeshikâsana / vîrabhadrâsana",
@@ -625,14 +625,14 @@
    "sk": "shîrshâsana / sâlamba shîrshâsana",
    "fr": "posture sur la tête avec support",
    "ref": "RFY 2/1 ; RFY 16/69",
-   "photo": "photo 201431"
+   "photo": "photo 201431",
+   "herite": "poirier"
   },
   "poirier-variante": {
    "sk": "shîrshâsana / sâlamba shîrshâsana",
    "fr": "posture sur la tête avec support",
    "ref": "RFY 2/1 ; RFY 16/69",
-   "photo": "photo 201431",
-   "herite": "poirier"
+   "photo": "photo 201431"
   },
   "poisson": {
    "sk": "matsyâsana",
@@ -644,27 +644,27 @@
    "sk": "râjakapotâsana",
    "fr": "le Pigeon royal (variante)",
    "ref": "RFY 6/34",
-   "photo": "photo 195655"
+   "photo": "photo 195655",
+   "herite": "pigeon-royal"
   },
   "pigeon-royal-variante": {
    "sk": "râjakapotâsana",
    "fr": "le Pigeon royal (variante)",
    "ref": "RFY 6/34",
-   "photo": "photo 195655",
-   "herite": "pigeon-royal"
+   "photo": "photo 195655"
   },
   "pont": {
    "sk": "setubandhâsana",
    "fr": "Le pont de Rama. Le petit pont sur la tête",
    "ref": "",
-   "photo": "photo pont"
+   "photo": "photo pont",
+   "herite": "pont"
   },
   "pont-variante": {
    "sk": "setubandhâsana",
    "fr": "Le pont de Rama. Le petit pont sur la tête",
    "ref": "",
-   "photo": "photo pont",
-   "herite": "pont"
+   "photo": "photo pont"
   },
   "papillon": {
    "sk": "târâsana",
