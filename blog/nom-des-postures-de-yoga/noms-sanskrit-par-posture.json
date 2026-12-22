@@ -85,7 +85,7 @@
   "charrue": {
    "sk": "halasana",
    "tr": "la posture de la charrue",
-   "o": "hala veut dire charrue et le corps replié rappelle l’outil que l’on tirait derrière un attelage. C’est un objet d’un quotidien vieux de 2 000 ans, comme l’arc et le bâton.",
+   "o": "hala veut dire charrue et le corps replié rappelle l’outil que l’on tirait derrière un attelage. Dans cette variante, l’étirement de la nuque est allégé pour la rendre accessible.",
    "src": "manuel"
   },
   "Chat": {
@@ -289,7 +289,7 @@
   "Fente sur cote": {
    "sk": "utthita parsvakonasana",
    "tr": "la posture de l’angle latéral étendu",
-   "o": "utthita veut dire étendu, parsva le côté et kona l’angle. Le nom dit exactement ce que fait le corps et before-s a raccourci en « Fente sur côté ».",
+   "o": "utthita veut dire étendu, parsva le côté et kona l’angle. Le nom dit exactement ce que fait le corps et before-s a raccourci en « Fente sur côté ». Dans cette variante, l’avant-bras vient soutenir le poids du buste et allège l’étirement des adducteurs.",
    "src": "manuel"
   },
   "Fente sur orteils": {
@@ -301,7 +301,7 @@
   "Fente triangle": {
    "sk": "parivritta parsvakonasana",
    "tr": "la posture de l’angle latéral en rotation",
-   "o": "parivritti veut dire en tournant, avec torsion. C’est la variante en rotation de la Fente sur côté : un seul mot sanskrit ajouté suffit à décrire le changement.",
+   "o": "parivritti veut dire en tournant, avec torsion. C’est la variante en rotation de la Fente côté : un seul mot sanskrit ajouté suffit à décrire le changement.",
    "src": "manuel"
   },
   "foetus": {
@@ -349,7 +349,7 @@
   "guetteur en rotation": {
    "sk": "",
    "tr": "",
-   "o": "L’ouvrage l’appelle « Guetteur face au sol, en rotation » et lui donne vakra tripâdâsana : vakra la courbe, tri trois, pâda le pied. Le nom compte les appuis quand le français nomme la fonction.\nAucune source internationale ne reprend ce nom. A ne pas confondre avec le Trépied, qui compte lui aussi 3 appuis mais ne porte pas du tout le même nom.",
+   "o": "Dans cette version, on garde un genou au sol qui rend la posture plus accessible en gardant toujours l’objectif de la rotation du buste.",
    "src": "manuel"
   },
   "Guirlande": {
@@ -367,7 +367,7 @@
   "Heros": {
    "sk": "supta vajrâsana",
    "tr": "la Foudre allongée",
-   "o": "vîra veut dire homme, héros, et c’est la même racine que Virabhadra, le guerrier né d’une mèche de cheveux arrachée par Shiva en colère. L’ouvrage range cette forme couchée sous virâsana, le Héros.\nLes sources internationales disent supta vajrâsana, la Foudre allongée, alors que le même ouvrage garde vajrâsana pour une autre posture du répertoire : la Foudre. Assis entre les talons, le buste bascule en arrière jusqu’à ce que le dos se pose, et ce sont les quadriceps qui s’étirent sur toute leur longueur.",
+   "o": "vîra veut dire homme, héros. Cette variante est le chemin vers la posture : le buste bascule en arrière et ce sont les quadriceps qui décident si les coudes peuvent venir se déposer au sol. Les fibres musculaires ont besoin de temps pour s’étirer et rien ne gagne à aller au-delà de ses possibilités.",
    "src": "manuel"
   },
   "loquet": {
@@ -385,7 +385,7 @@
   "oreilles pressées": {
    "sk": "karna pidasana",
    "tr": "la posture des oreilles pressées",
-   "o": "karna veut dire oreille et pida écrasé, pressé. Il faut être vigilant car elle étire très fortement la nuque et les lombaires, à apprivoiser avec précaution.",
+   "o": "karna veut dire oreille et pida écrasé, pressé. Dans cette variante, on garde les genoux sur le front pour débuter, et petit à petit les genoux pourront se rapprocher des oreilles. Mais soyez vigilant, la posture avec les genoux reposant au sol engage très fortement la nuque et les lombaires.",
    "src": "manuel"
   },
   "Palmier": {
@@ -415,7 +415,7 @@
   "Pigeon royal": {
    "sk": "eka pâda râjakapotâsana II",
    "tr": "le roi des pigeons à une jambe, 2e forme",
-   "o": "eka (un), pada (le pied), raja (le roi), kapota (le pigeon) : l’ouvrage a tranché avec le « Pigeon royal ». En fente, la sangle vous aide à soulever le pied arrière et atteindre la posture sans devoir attraper votre pied avec vos mains.",
+   "o": "eka (un), pada (le pied), raja (le roi), kapota (le pigeon) : l’ouvrage a tranché avec le « Pigeon royal ».  Dans cette variante, vous gardez le pied arrière au sol et vous cherchez à creuser le haut du dos en vous aidant des sangles.",
    "src": "manuel"
   },
   "pilier NEW": {
@@ -433,7 +433,7 @@
   "poirier": {
    "sk": "sirsasana",
    "tr": "la posture sur la tête",
-   "o": "sira et sirsa veulent dire tête. L’ouvrage donne aussi kapalasana, de kapala le crâne, et salamba sirsasana, la posture sur la tête avec support, en 6 étapes dessinées. C’est l’une des rares postures que les textes anciens décrivent en détail.",
+   "o": "sira et sirsa veulent dire tête. Dans cette variante, ce sont les prémices pour se placer un jour dans le poirier (posture sur la tête).\nOn apprend à recevoir le poids du corps sur les avant-bras (formant un trépied) pour que le crane repose à peine sur le sol, c’est la puissance des bras qui est sollicitée avant tout. Ici, les pieds avancent vers le corps et les ischio-jambiers s’étirent intensément.",
    "src": "manuel"
   },
   "Poisson": {
@@ -443,9 +443,9 @@
    "src": "manuel"
   },
   "Pont": {
-   "sk": "setubandhasana",
-   "tr": "la posture du pont construit",
-   "o": "LE PONT N’EST PAS UN PONT EN SANSKRIT, et il porte 2 noms. Urdhva Dhanurasana dit l’arc vers le haut, Chakrasana dit la roue : c’est de là que viennent les 2 noms anglais, Upward Bow et Wheel. Le français dit pont, l’anglais dit roue, le sanskrit dit arc.\nEt le comble : c’est le DEMI-pont qui porte le mot pont en sanskrit, Setu Bandha Sarvangasana, setu bandha signifiant construction d’un pont. La moitié est un pont, le tout est une roue. setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête ».",
+   "sk": "",
+   "tr": "",
+   "o": "setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête ».\nDans cette variante, on garde les bras pliés et on maintient une pression avec les mains dans le sol pour permettre au crâne de toucher à peine. Lorsqu’on tend les bras, la tête est hors du sol et c’est la posture du pont.",
    "src": "manuel"
   },
   "Prosternation": {
@@ -610,10 +610,16 @@
    "tr": ""
   },
   "poirier-variante": {
-   "o": "sira et sirsa veulent dire tête. Dans cette variante, ce sont les prémices pour se placer un jour dans le poirier (posture sur la tête).\nOn apprend à recevoir le poids du corps sur les avant-bras (formant un trépied) pour que le crane repose à peine sur le sol, c’est la puissance des bras qui est sollicitée avant tout. Ici, les pieds avancent vers le corps et les ischio-jambiers s’étirent intensément."
+   "o": "sira et sirsa veulent dire tête. L’ouvrage donne aussi kapalasana, de kapala le crâne, et salamba sirsasana, la posture sur la tête avec support, en 6 étapes dessinées. C’est l’une des rares postures que les textes anciens décrivent en détail.",
+   "sk": "sirsasana",
+   "tr": "la posture sur la tête",
+   "src": "manuel"
   },
   "charrue-variante": {
-   "o": "hala veut dire charrue et le corps replié rappelle l’outil que l’on tirait derrière un attelage. Dans cette variante, l’étirement de la nuque est allégé pour la rendre accessible."
+   "o": "hala veut dire charrue et le corps replié rappelle l’outil que l’on tirait derrière un attelage. C’est un objet d’un quotidien vieux de 2 000 ans, comme l’arc et le bâton.",
+   "sk": "halasana",
+   "tr": "la posture de la charrue",
+   "src": "manuel"
   },
   "cygne": {
    "o": "hamsâsana, le Cygne, front levé, RFY 18/36\nhamsa veut dire cygne et l’ouvrage propose le demi Cygne front levé et les bras à l’horizontale. Le piège est ailleurs : hors de cet ouvrage, hamsâsana désigne un équilibre sur les mains, qui n’a aucun rapport.\nLes sources internationales rangent la forme pratiquée ici sous le demi-Pigeon (ardha kapotâsana), et le yin yoga l’appelle Sleeping Swan, le cygne endormi : c’est le seul endroit où l’anglais et le français gardent le même oiseau."
@@ -622,10 +628,16 @@
    "o": "vakra veut dire courbe, de travers, et donne en français l’idée de rotation. Comme la demi Roue en rotation, elle vient de l’exercice 81 de Nil Hahoutoff, la circumduction du tronc debout et elle est rangée dans Extension et pas dans Torsion : c’est bien l’ouverture de l’avant du corps qui domine."
   },
   "fente-sur-cote-variante": {
-   "o": "utthita veut dire étendu, parsva le côté et kona l’angle. Le nom dit exactement ce que fait le corps et before-s a raccourci en « Fente sur côté ». Dans cette variante, l’avant-bras vient soutenir le poids du buste et allège l’étirement des adducteurs."
+   "o": "utthita veut dire étendu, parsva le côté et kona l’angle. Le nom dit exactement ce que fait le corps et before-s a raccourci en « Fente sur côté ».",
+   "sk": "utthita parsvakonasana",
+   "tr": "la posture de l’angle latéral étendu",
+   "src": "manuel"
   },
   "fente-triangle-variante": {
-   "o": "parivritti veut dire en tournant, avec torsion. C’est la variante en rotation de la Fente côté : un seul mot sanskrit ajouté suffit à décrire le changement."
+   "o": "parivritti veut dire en tournant, avec torsion. C’est la variante en rotation de la Fente sur côté : un seul mot sanskrit ajouté suffit à décrire le changement.",
+   "sk": "parivritta parsvakonasana",
+   "tr": "la posture de l’angle latéral en rotation",
+   "src": "manuel"
   },
   "equerre-allongee": {
    "o": "urdhva veut dire dressé et prasarita tendu, écarté. L’ouvrage l’appelle « la posture du L », sur le dos jambes verticales. Comme la pince et la chaise, « équerre » est un mot français choisi pour la forme.\nLa fiche et le tableau vérifié sur internet ne donnent pas le même nom sanskrit. Il n’y a rien à corriger dans le texte tant que vous n’avez pas choisi : dites-moi lequel garder et je reprends la fiche."
@@ -634,21 +646,34 @@
    "o": "A l’origine nommé shashankasana, la posture du lièvre avec les bras tendus, la posture de l’enfant est similaire avec les mains se plaçant proche des pieds. Le nom bâlâsana est récent : aucun texte ancien ne décrit cette posture, et la première trace d’une forme voisine est un manuel de gymnastique danois de 1924."
   },
   "guetteur-en-rotation-variante": {
-   "o": "Dans cette version, on garde un genou au sol qui rend la posture plus accessible en gardant toujours l’objectif de la rotation du buste."
+   "o": "L’ouvrage l’appelle « Guetteur face au sol, en rotation » et lui donne vakra tripâdâsana : vakra la courbe, tri trois, pâda le pied. Le nom compte les appuis quand le français nomme la fonction. Aucune source internationale ne reprend ce nom.",
+   "sk": "",
+   "tr": "",
+   "src": "manuel"
   },
   "heros-variante": {
-   "o": "vîra veut dire homme, héros. Cette variante est le chemin vers la posture : le buste bascule en arrière et ce sont les quadriceps qui décident si les coudes peuvent venir se déposer au sol. Les fibres musculaires ont besoin de temps pour s’étirer et rien ne gagne à aller au-delà de ses possibilités."
+   "o": "vîra veut dire homme, héros, et c’est la même racine que Virabhadra, le guerrier né d’une mèche de cheveux arrachée par Shiva en colère. L’ouvrage range cette forme couchée sous virâsana, le Héros.\nLes sources internationales disent supta vajrâsana, la Foudre allongée, alors que le même ouvrage garde vajrâsana pour une autre posture du répertoire : la Foudre. Assis sur les talons, le buste bascule en arrière jusqu’à ce que le dos se pose, et ce sont les quadriceps qui s’étirent sur toute leur longueur.",
+   "sk": "supta vajrâsana",
+   "tr": "la Foudre allongée",
+   "src": "manuel"
   },
   "oreilles-pressees-variante": {
-   "o": "karna veut dire oreille et pida écrasé, pressé. Dans cette variante, on garde les genoux sur le front pour débuter, et petit à petit les genoux pourront se rapprocher des oreilles. Mais soyez vigilant, la posture avec les genoux reposant au sol engage très fortement la nuque et les lombaires."
+   "o": "karna veut dire oreille et pida écrasé, pressé. Il faut être vigilant car elle étire très fortement la nuque et les lombaires, à apprivoiser avec précaution.",
+   "sk": "karna pidasana",
+   "tr": "la posture des oreilles pressées",
+   "src": "manuel"
   },
   "pigeon-royal-variante": {
-   "o": "eka (un), pada (le pied), raja (le roi), kapota (le pigeon) : l’ouvrage a tranché avec le « Pigeon royal ».  Dans cette variante, vous gardez le pied arrière au sol et vous cherchez à creuser le haut du dos en vous aidant des sangles."
+   "o": "eka (un), pada (le pied), raja (le roi), kapota (le pigeon) : l’ouvrage a tranché avec le « Pigeon royal ». En fente, la sangle vous aide à soulever le pied arrière et atteindre la posture sans devoir attraper votre pied avec vos mains.",
+   "sk": "eka pâda râjakapotâsana II",
+   "tr": "le roi des pigeons à une jambe, 2e forme",
+   "src": "manuel"
   },
   "pont-variante": {
-   "o": "setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête ».\nDans cette variante, on garde les bras pliés et on maintient une pression avec les mains dans le sol pour permettre au crâne de toucher à peine. Lorsqu’on tend les bras, la tête est hors du sol et c’est la posture du pont.",
-   "sk": "",
-   "tr": ""
+   "o": "Le pont n’est pas un pont en sanskrit et il porte 2 noms. Urdhva Dhanurasana dit l’arc vers le haut, Chakrasana dit la roue : c’est de là que viennent les 2 noms anglais, Upward Bow et Wheel. Le français dit pont, l’anglais dit roue, le sanskrit dit arc.\nEt le comble : c’est le DEMI-pont qui porte le mot pont en sanskrit, Setu Bandha Sarvangasana, setu bandha signifiant construction d’un pont. La moitié est un pont, le tout est une roue. setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête ».",
+   "sk": "ûrdhva dhanurâsana",
+   "tr": "l’arc vers le haut, aussi cakrâsana, la roue",
+   "src": "manuel"
   },
   "tigre-posture-dynamique": {
    "o": "vyaghra veut dire tigre et il s’enroule avec le genou vers le front et le coude opposé dans le ventre et ensuite, le corps retend ses 2 membres antagonistes en l’ouette à tête rousse (un oiseau).",
@@ -674,18 +699,25 @@
    "o": "En équilibre sur une jambe, buste à l’horizontale, bras tendus devant, jambe arrière à hauteur de hanche. Virabhadra n’est pas un guerrier générique mais un personnage précis, créé par Shiva pour détruire le sacrifice de Daksha.\nLes 3 guerriers sont 3 moments d’un même récit, pas 3 variantes d’une même forme : c’est pour ça qu’ils ne se ressemblent pas. La numérotation I, II, III est une convention moderne, rattachée à Iyengar. Conséquence pour le répertoire Before-S : la famille Virabhadra y est éclatée sous 2 noms français sans lien visible, Perche et Fente sur côté.\nVirabhadra est le guerrier né d’une mèche de cheveux que Shiva arrache dans sa colère. L’ouvrage donne aussi utthita satyeshikasana, de satya la vérité et ishika la tige de roseau : le corps devient une flèche en équilibre sur une jambe."
   },
   "pont": {
-   "sk": "ûrdhva dhanurâsana",
-   "tr": "l’arc vers le haut, aussi cakrâsana, la roue",
-   "o": "Le pont n’est pas un pont en sanskrit et il porte 2 noms. Urdhva Dhanurasana dit l’arc vers le haut, Chakrasana dit la roue : c’est de là que viennent les 2 noms anglais, Upward Bow et Wheel. Le français dit pont, l’anglais dit roue, le sanskrit dit arc.\nEt le comble : c’est le DEMI-pont qui porte le mot pont en sanskrit, Setu Bandha Sarvangasana, setu bandha signifiant construction d’un pont. La moitié est un pont, le tout est une roue. setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête »."
+   "sk": "",
+   "tr": "",
+   "o": "setu veut dire pont, précisément le pont de Rama que le Ramayana fait bâtir jusqu’à Lanka, et bandha la construction. L’ouvrage l’appelle « le pont de Rama, le petit pont sur la tête ».\nDans cette variante, on garde les bras pliés et on maintient une pression avec les mains dans le sol pour permettre au crâne de toucher à peine. Lorsqu’on tend les bras, la tête est hors du sol et c’est la posture du pont.",
+   "src": "manuel"
   },
   "foetus": {
    "o": "garbha veut dire à la fois embryon et matrice : l’ouvrage ouvre la famille sous supta garbhâsana, « Foetus sur le dos », et la décline en Foetus accoudé, Foetus « serré » et Foetus lié. Il y range même la Guirlande, sous utkata garbhâsana.\nLes sources internationales préfèrent pavanamuktâsana, la libération des vents, un nom qui désigne l’effet plutôt que la forme. L’anglais dit Embryo Pose (posture de l’embryon) : pour une fois les 3 langues nomment la même image."
   },
   "guetteur-en-rotation": {
-   "o": "L’ouvrage l’appelle « Guetteur face au sol, en rotation » et lui donne vakra tripâdâsana : vakra la courbe, tri trois, pâda le pied. Le nom compte les appuis quand le français nomme la fonction. Aucune source internationale ne reprend ce nom."
+   "o": "Dans cette version, on garde un genou au sol qui rend la posture plus accessible en gardant toujours l’objectif de la rotation du buste.",
+   "sk": "",
+   "tr": "",
+   "src": "manuel"
   },
   "heros": {
-   "o": "vîra veut dire homme, héros, et c’est la même racine que Virabhadra, le guerrier né d’une mèche de cheveux arrachée par Shiva en colère. L’ouvrage range cette forme couchée sous virâsana, le Héros.\nLes sources internationales disent supta vajrâsana, la Foudre allongée, alors que le même ouvrage garde vajrâsana pour une autre posture du répertoire : la Foudre. Assis sur les talons, le buste bascule en arrière jusqu’à ce que le dos se pose, et ce sont les quadriceps qui s’étirent sur toute leur longueur."
+   "o": "vîra veut dire homme, héros. Cette variante est le chemin vers la posture : le buste bascule en arrière et ce sont les quadriceps qui décident si les coudes peuvent venir se déposer au sol. Les fibres musculaires ont besoin de temps pour s’étirer et rien ne gagne à aller au-delà de ses possibilités.",
+   "sk": "supta vajrâsana",
+   "tr": "la Foudre allongée",
+   "src": "manuel"
   },
   "voilier": {
    "sk": "",
