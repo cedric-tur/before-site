@@ -130,7 +130,11 @@ def carte(e):
         lig.append('            <div><dt>Ouvrage de mon \u00e9cole</dt><dd>%s</dd></div>' % bout)
     lig.append('          </dl>')
     h += lig
-    h.append('          <p class="o">%s</p>' % H.escape(typo(e['o']), quote=False))
+    # Les sauts de ligne du document de Cedric font de vrais paragraphes.
+    for bout in e['o'].split(u'\n'):
+        bout = bout.strip()
+        if bout:
+            h.append('          <p class="o">%s</p>' % H.escape(typo(bout), quote=False))
     if e['vars']:
         h.append('          <ul class="vars">' + ''.join('<li>%s</li>' % H.escape(v) for v in e['vars']) + '</ul>')
     h += ['          <p class="src">%s</p>' % SRC[e['src']], '        </div>', '      </article>']
