@@ -43,14 +43,11 @@ charrue-variante	Charrue (variante)	ENROULEMENT	étire	NUQUE	4
 corbeau	Corbeau	INVERSION	étire	ADDUCTEURS	3
 corbeau	Corbeau	INVERSION	renforce	TRICEPS	3
 croise-ventral	Croisé ventral	RENFORCEMENT	fortifie	ISCHIO-JAMBIERS	4
-cygne-endormi	Cygne (endormi)	ETIREMENT	étire	FESSIERS	4
 cygne-endormi	Cygne (endormi)	ETIREMENT	étire	ISCHIO-JAMBIERS	1
-cygne	Cygne	ETIREMENT	étire	FESSIERS	4
 cygne	Cygne	ETIREMENT	étire	ISCHIO-JAMBIERS	1
 cygne	Cygne	ETIREMENT	renforce	ÉPAULES	3
 cygne-demi-pigeon	Cygne (demi-pigeon)	ETIREMENT	étire	FESSIERS	4
 cygne-demi-pigeon	Cygne (demi-pigeon)	ETIREMENT	étire	ISCHIO-JAMBIERS	1
-cygne-demi-pigeon	Cygne (demi-pigeon)	ETIREMENT	renforce	ÉPAULES	3
 cobra	Cobra	EXTENSION	tonifie	NUQUE	2
 danseur	Danseur	EQUILIBRE	étire	ISCHIO-JAMBIERS	2
 danseur	Danseur	EQUILIBRE	renforce	QUADRICEPS	2
@@ -72,8 +69,10 @@ demi-lune-laterale	demi Lune latérale	RENFORCEMENT	renforce	COU	2
 demi-lune-laterale	demi Lune latérale	RENFORCEMENT	tonifie	ABDOMINAUX	3
 demi-roue	demi Roue	EXTENSION	étire	QUADRICEPS	1
 demi-roue	demi Roue	EXTENSION	tonifie	NUQUE	3
+demi-roue	demi Roue	EXTENSION	renforce	ABDOMINAUX	2
 demi-roue-soleil	demi Roue (Soleil)	EXTENSION	étire	QUADRICEPS	1
 demi-roue-soleil	demi Roue (Soleil)	EXTENSION	tonifie	NUQUE	3
+demi-roue-soleil	demi Roue (Soleil)	EXTENSION	renforce	ABDOMINAUX	2
 deesse	Déesse	RENFORCEMENT	étire	ADDUCTEURS	2
 deesse	Déesse	RENFORCEMENT	fortifie	QUADRICEPS	3
 deesse-variante	Déesse (variante)	RENFORCEMENT			
@@ -100,13 +99,12 @@ fente-triangle-variante	Fente triangle (variante)	ROTATION	tonifie	COU	3
 estomac	Estomac	ROTATION	étire	ISCHIO-JAMBIERS	2
 estomac-sangle	Estomac (sangle)	ROTATION	étire	ISCHIO-JAMBIERS	2
 eleve	Élève	EXTENSION	renforce	BRAS	2
-force	Force	RENFORCEMENT	fortifie	BRAS	3
+force	Force	RENFORCEMENT	fortifie	ÉPAULES	3
 force	Force	RENFORCEMENT	étire	NUQUE	4
 equerre-debout	Équerre	ETIREMENT	renforce	ÉPAULES	3
 equerre-debout	Équerre	ETIREMENT	étire	ISCHIO-JAMBIERS	4
 equerre-allongee	Équerre allongée	ETIREMENT	étire	ISCHIO-JAMBIERS	2
 equerre-allongee	Équerre allongée	ETIREMENT	tonifie	ABDOMINAUX	2
-etoile	Étoile	RENFORCEMENT	renforce	ÉPAULES	1
 fente-demi-lune	Fente demi lune	EXTENSION	étire	PSOAS	2
 fente-en-rotation	Fente en rotation	ROTATION	renforce	QUADRICEPS	2
 fente-en-rotation	Fente en rotation	ROTATION	étire	PSOAS	2
@@ -162,7 +160,7 @@ poirier	Poirier	INVERSION	étire	MOLLETS	2
 poirier	Poirier	INVERSION	renforce	TRICEPS	3
 poirier	Poirier	INVERSION	étire	ISCHIO-JAMBIERS	3
 poirier-variante	Poirier (variante)	INVERSION	renforce	TRICEPS	4
-poisson	Poisson	EXTENSION	renforce	BRAS	3
+poisson	Poisson	EXTENSION	renforce	ÉPAULES	3
 poisson	Poisson	EXTENSION	étire	NUQUE	4
 pigeon-royal	Pigeon royal	EXTENSION	étire	PSOAS	4
 pigeon-royal-variante	Pigeon royal (variante)	EXTENSION	étire	QUADRICEPS	4
