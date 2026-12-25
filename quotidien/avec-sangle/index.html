@@ -37,12 +37,19 @@
 
   /* un paragraphe et sa photo côte à côte, qui passent l'un sous l'autre
      quand l'écran est trop étroit */
-  .duo { display: grid; grid-template-columns: 1fr; gap: 1.6rem; align-items: center; margin-top: 1.4rem; }
-  @media (min-width: 720px) { .duo { grid-template-columns: 1.1fr 1fr; } }
+  /* 2 colonnes, chacune avec son texte en haut et sa photo dessous. La photo
+     est poussee en bas de sa colonne pour que les 2 reposent sur la meme
+     ligne, quelle que soit la longueur du texte au-dessus. */
+  .duo { display: grid; grid-template-columns: 1fr; gap: 1.6rem 1.4rem; margin-top: 1.4rem; }
+  @media (min-width: 720px) { .duo { grid-template-columns: 1fr 1fr; } }
+  .bloc { display: flex; flex-direction: column; gap: 1rem; }
+  .bloc .vue { margin-top: auto; }
   .duo p { margin: 0; }
   .vue { background: #FFFFFF; border-radius: var(--radius-lg); padding: 1rem; display: grid; justify-items: center; gap: .5rem; }
-  .vue img { max-width: 100%; height: auto; display: block; }
-  .vue figcaption { font-family: "Archivo", sans-serif; font-size: var(--step--1); font-weight: 600; color: #2A2419; }
+  .vue img { max-width: 100%; max-height: 300px; width: auto; height: auto; display: block; }
+  .vue figcaption { font-family: "Archivo", sans-serif; font-size: var(--step--1); font-weight: 600; color: #2A2419;
+                    display: grid; justify-items: center; gap: .1rem; text-align: center; }
+  .vue figcaption span { font-family: "Newsreader", serif; font-size: .9rem; font-weight: 400; color: #7A6A50; }
 
   /* les 2 postures qui changent de placement */
   .paire { display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin-top: 1.4rem; }
@@ -97,18 +104,19 @@
     </div>
 
     <div class="duo">
-      <p>Les sangles sont des alliés formidables, elles s'insèrent sur chaque pied et permettent de vous détendre au lieu d'engager la musculature.</p>
-      <figure class="vue">
-        <img src="/photo-boutique/sangles.webp" alt="Une paire de sangles Before-S" width="1000" height="635" loading="lazy">
-      </figure>
-    </div>
-
-    <div class="duo">
-      <p>Dans cette version de l'éveil musculaire, on rajoute une posture, le Pilier.</p>
-      <figure class="vue">
-        <img src="/photo-posture/pilier-sangle.webp" alt="La posture du Pilier, avec sangle" width="345" height="400" loading="lazy">
-        <figcaption>Pilier</figcaption>
-      </figure>
+      <div class="bloc">
+        <p>Les sangles sont des alliés formidables, elles s'insèrent sur chaque pied et permettent de vous détendre au lieu d'engager la musculature.</p>
+        <figure class="vue">
+          <img src="/photo-boutique/sangles.webp" alt="Une paire de sangles Before-S" width="1000" height="635" loading="lazy">
+        </figure>
+      </div>
+      <div class="bloc">
+        <p>Dans cette version de l'éveil musculaire, on rajoute une posture, le Pilier.</p>
+        <figure class="vue">
+          <img src="/photo-posture/pilier-sangle.webp" alt="La posture du Pilier, avec sangle" width="345" height="400" loading="lazy">
+          <figcaption>Pilier<span>tonifie l'arrière des cuisses</span></figcaption>
+        </figure>
+      </div>
     </div>
 
     <h2>2 postures changent de placement</h2>
@@ -116,11 +124,11 @@
     <div class="paire">
       <figure class="vue">
         <img src="/photo-posture/estomac-sangle.webp" alt="La posture de l'Estomac, avec sangle" width="621" height="406" loading="lazy">
-        <figcaption>Estomac</figcaption>
+        <figcaption>Estomac<span>intensifie Pilier et Croisé</span></figcaption>
       </figure>
       <figure class="vue">
         <img src="/photo-posture/grand-ecart-sangle.webp" alt="La posture du Grand écart, avec sangle" width="556" height="438" loading="lazy">
-        <figcaption>Grand écart</figcaption>
+        <figcaption>Grand écart<span>raffermit les adducteurs</span></figcaption>
       </figure>
     </div>
 
@@ -164,7 +172,7 @@
     </div>
 
     <div class="rang">
-      <p>La même séance se pratique sans rien.<br>sans sangle</p>
+      <p>La même séance se pratique sans rien, sans sangle</p>
       <a class="btn" href="/quotidien/">VIDEOS sans sangles</a>
     </div>
 
