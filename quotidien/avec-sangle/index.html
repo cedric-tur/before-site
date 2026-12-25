@@ -47,6 +47,9 @@
   .duo { display: grid; grid-template-columns: 1fr; gap: 1.6rem 1.4rem; margin-top: 1.4rem; }
   @media (min-width: 720px) { .duo { grid-template-columns: 1fr 1fr; } }
   .bloc { display: flex; flex-direction: column; gap: .35rem; }
+  /* La photo des sangles passe au-dessus du texte et se cale a gauche. */
+  .bloc--sangles .vue { align-self: flex-start; }
+  .bloc--sangles .vue img { max-width: 300px; }
   .duo p { margin: 0; }
   .centre { text-align: center; }
   /* balance : le navigateur egalise la longueur des lignes du bloc,
@@ -112,11 +115,11 @@
     </div>
 
     <div class="duo">
-      <div class="bloc">
-        <p>Les sangles sont des alliés formidables, elles s'insèrent sur chaque pied et permettent de vous détendre au lieu d'engager la musculature.</p>
+      <div class="bloc bloc--sangles">
         <figure class="vue">
           <img src="/photo-boutique/sangles.webp" alt="Une paire de sangles Before-S" width="1000" height="635" loading="lazy">
         </figure>
+        <p>Les sangles sont des alliés formidables, elles s'insèrent sur chaque pied et permettent de vous détendre au lieu d'engager la musculature.</p>
       </div>
       <div class="bloc">
         <p class="centre">On rajoute une posture</p>
