@@ -107,10 +107,8 @@
 
   /* un texte et son bouton côte à côte, qui passent l'un sous l'autre
      quand l'écran est trop étroit */
-  .rang { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1rem; }
+  .rang { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1.4rem; }
   .rang h2, .rang p { margin: 0; }
-  .fin { margin-top: 3.4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-  .fin h2 { margin-top: 0; }
 
   /* --- la fenêtre du lecteur --- */
   .vid { position: fixed; inset: 0; z-index: 50; background: rgba(10,14,24,.88); display: grid; place-items: center; padding: var(--gutter); }
@@ -190,12 +188,9 @@
       <a class="btn" href="/?audios=1">entre 5,40mn et 11mn</a>
     </div>
 
-    <div class="fin">
-      <h2>Pour faciliter le placement dans certaines postures.</h2>
-      <div class="rang">
-        <p>utilisez des sangles</p>
-        <a class="btn" href="/quotidien/avec-sangle/">VIDEOS avec sangles</a>
-      </div>
+    <div class="rang">
+      <p>Pour faciliter le placement dans certaines postures.<br>utilisez des sangles</p>
+      <a class="btn" href="/quotidien/avec-sangle/">VIDEOS avec sangles</a>
     </div>
 
   </div>

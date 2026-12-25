@@ -66,10 +66,8 @@
   .ecran__play { position: absolute; inset: 0; display: grid; place-items: center; }
   .ecran__play svg { width: 42px; height: 48px; fill: #FFFFFF; filter: drop-shadow(0 2px 8px rgba(0,0,0,.55)); }
 
-  .rang { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1rem; }
+  .rang { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1.4rem; }
   .rang p { margin: 0; }
-  .fin { margin-top: 3.4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-  .fin h2 { margin-top: 0; }
 
   /* --- la fenêtre du lecteur --- */
   .vid { position: fixed; inset: 0; z-index: 50; background: rgba(10,14,24,.88); display: grid; place-items: center; padding: var(--gutter); }
@@ -165,12 +163,9 @@
       <a class="btn" href="/?audios=1">entre 6mn et 12mn</a>
     </div>
 
-    <div class="fin">
-      <h2>Sans sangle</h2>
-      <div class="rang">
-        <p>la même séance se pratique sans rien</p>
-        <a class="btn" href="/quotidien/">VIDEOS sans sangles</a>
-      </div>
+    <div class="rang">
+      <p>La même séance se pratique sans rien.<br>sans sangle</p>
+      <a class="btn" href="/quotidien/">VIDEOS sans sangles</a>
     </div>
 
   </div>
