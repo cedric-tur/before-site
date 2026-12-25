@@ -70,7 +70,7 @@
   }
   .ev__box { height: calc(100cqw * .70); width: 100%; margin-bottom: calc(100cqw * .13); display: flex; align-items: flex-end; justify-content: center; }
   /* bl descend la photo pour aligner la pointe du tapis sur celle des voisines */
-  .ev__box img { width: calc(var(--w) * var(--f)); height: auto; max-width: 100%; max-height: 100%; flex: none;
+  .ev__box img { width: calc(var(--w) * var(--f) * var(--kev, 1)); height: auto; max-width: 100%; max-height: 100%; flex: none;
                  margin-bottom: calc(var(--bl, 0) * var(--f) * -1); }
   .ev__t { display: flex; align-items: baseline; gap: .4rem; margin-top: 0; }
   .ev__n { font-family: "Archivo", sans-serif; font-size: .78rem; font-weight: 700; color: #B09154; }
@@ -138,7 +138,7 @@
 
     <div class="quo__tete">
       <h1>L'éveil musculaire</h1>
-      <p class="quo__lede">La souplesse importe peu, découvrez ce que chaque posture procure.</p>
+      <p class="quo__lede">Visualisez les 11 postures de Yoga où la souplesse importe peu.</p>
     </div>
 
     <div class="carou">
@@ -248,8 +248,13 @@
 
   function echappe(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
 
+  /* kev agrandit la photo dans le carrousel seulement, comme sur l'accueil. */
+  var FACTEUR_EV = { "croissant-de-lune": 1.06, "baton": 1.06 };
+
   gal.innerHTML = POSTURES.map(function (p, i) {
-    return '<article class="ev" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl + '">' +
+    var cle = p.i.replace("/photo-posture/", "").replace(".webp", "");
+    return '<article class="ev" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl +
+           (FACTEUR_EV[cle] ? ';--kev:' + FACTEUR_EV[cle] : '') + '">' +
              '<div class="ev__box"><img src="' + p.i + '" alt="Posture ' + echappe(p.n) + '" loading="lazy"></div>' +
              '<span class="ev__t"><span class="ev__n">' + (i + 1) + '</span>' +
              '<span class="ev__nom">' + echappe(p.n) + '</span></span>' +
