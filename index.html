@@ -695,7 +695,10 @@ a { color: inherit; }
   cursor: pointer;
 }
 .ev__box { height: calc(100cqw * .70); width: 100%; margin-bottom: calc(100cqw * .09); display: flex; align-items: flex-end; justify-content: center; }
-.ev__box img { width: calc(var(--w) * var(--f)); height: auto; max-width: 100%; max-height: 100%; flex: none; }
+.ev__box img { width: calc(var(--w) * var(--f)); height: auto; max-width: 100%; max-height: 100%; flex: none;
+  /* meme reglage que les tuiles : bl descend la photo pour aligner la pointe
+     du tapis sur celle des voisines. Seule la Repos porte une valeur. */
+  margin-bottom: calc(var(--bl, 0) * var(--f) * -1); }
 .ev__t { display: flex; align-items: baseline; gap: .4rem; margin-top: .25rem; }
 .ev__n { font-family: "Archivo", sans-serif; font-size: .78rem; font-weight: 700; color: #B09154; }
 .ev__nom { font-family: "Archivo", sans-serif; font-size: .92rem; font-weight: 600; color: #2A2419; }
@@ -3407,7 +3410,7 @@ fill="currentColor" stroke="none">
           var p = resoudre(x.s);
           if (!p) { return ""; }
           return '<article class="ev" data-nom="' + p.n.replace(/"/g, "&quot;") +
-                 '" style="--w:' + p.w + ';--h:' + p.h + '">' +
+                 '" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl + '">' +
                    '<div class="ev__box"><img src="' + p.i + '" alt="Posture ' + p.n + '" loading="lazy"></div>' +
                    '<span class="ev__t"><span class="ev__n">' + (i + 1) + '</span>' +
                    '<span class="ev__nom">' + nomHTML(p.n) + "</span></span>" +
