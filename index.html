@@ -2872,6 +2872,12 @@ fill="currentColor" stroke="none">
     btn.addEventListener("click", function () { setMode(btn.getAttribute("data-mode")); });
   });
 
+  /* Arrivee depuis /quotidien/avec-sangle/ : le mode suit le parametre, pour
+     que le visiteur tombe sur les audios de la version qu'il vient de voir.
+     Sans parametre, la page reste en mode sans sangles, comme toujours. */
+  var vuMode = /(^|[?&])sangles=(avec|sans)(&|$)/.exec(location.search);
+  if (vuMode) { setMode(vuMode[2]); }
+
   /* ============ LES 3 AUDIOS, ET LEUR MISE EN MÉMOIRE ============
      Le bouton ne protège rien : les audios sont libres. Il garde seulement
      la page légère, les 3 cartes ne se dépliant qu'à la demande. */
