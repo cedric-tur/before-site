@@ -67,7 +67,9 @@
 
   /* L'affiche fait bouton. Tant qu'aucune vidéo n'est renseignée, elle reste
      une image et le script pose la mention d'attente. */
-  .ecran { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line);
+  /* Les 3 affiches cote a cote remplissaient l'ecran : on les ramene a
+     une taille ou les 3 etapes se voient d'un coup. */
+  .ecran { position: relative; display: block; width: 100%; max-width: 420px; padding: 0; border: 1px solid var(--line);
     border-radius: var(--radius-lg); overflow: hidden; background: #000; cursor: pointer;
     transition: border-color .18s ease; }
   .ecran:hover:not(:disabled) { border-color: var(--accent); }
