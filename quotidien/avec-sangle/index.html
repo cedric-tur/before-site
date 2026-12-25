@@ -33,8 +33,12 @@
   .topbar__in { justify-content: center; }
   /* Pied de page reduit : le logo seul, centre, puis les mentions. */
   .foot__in { justify-content: center; }
-  /* Les boutons de ces 2 pages sont plus discrets que ceux du blog. */
-  .rang .btn { font-size: var(--step--1); padding: .5rem 1rem; }
+  /* Les boutons de ces 2 pages sont plus doux que ceux du blog : un fond
+     sourd et un filet dore, au lieu de l'aplat plein qui faisait bloc. */
+  .rang .btn { font-size: var(--step--1); font-weight: 500; padding: .5rem 1rem;
+               background: var(--accent-wash); color: var(--accent); border-color: var(--accent); }
+  .rang .btn:hover { background: var(--accent); color: #100C06; filter: none; }
+  .rang + .rang { margin-top: 1rem; }
   .quo { max-width: 860px; margin-inline: auto; }
   /* De l'air entre le dernier bouton et le pied de page. */
   .quo > .rang:last-child { margin-bottom: 4rem; }
