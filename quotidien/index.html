@@ -1,0 +1,319 @@
+<!doctype html>
+<!--
+  PAGE PATIENTS : /quotidien/
+  C'est la page d'arrivée de la carte A6 remise par les ostéopathes et les
+  kinésithérapeutes. L'adresse courte jagi.fr redirige ici.
+
+  PARTI PRIS, décidé le 25 décembre : pas de choix « sans Sangles / avec
+  Sangles » en haut de page. Celui qui arrive n'a pas de sangle et n'a rien
+  à décider. Le carrousel montre donc la séance sans sangles, 11 postures,
+  et l'option à la sangle est posée en bas de page, avec sa propre porte.
+
+  LES 11 POSTURES sont recopiées ici depuis les fiches de l'accueil, pour que
+  cette page n'ait pas à charger les 121 fiches. Si une photo change de
+  dimensions dans index.html, il faut reporter w, h et bl ici.
+
+  LES VIDÉOS sont les mêmes que /before-start/, bibliothèque Bunny 816710,
+  en version sans sangles. Si un identifiant change là-bas, il change ici.
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'éveil musculaire au quotidien | Before-S</title>
+<meta name="description" content="L'éveil musculaire Before-S : 12 postures allongé sur le dos, dans un lit ou sur un tapis. Les 3 vidéos qui détaillent chaque mouvement, de 6 à 14 minutes, gratuitement.">
+<link rel="canonical" href="https://before-s.com/quotidien/">
+<link rel="icon" href="/favicon.png?v=3" type="image/png">
+<link rel="shortcut icon" href="/favicon.png?v=3" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png?v=3">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L'éveil musculaire au quotidien">
+<meta property="og:url" content="https://before-s.com/quotidien/">
+<meta property="og:image" content="https://before-s.com/before-start/affiches/decouverte-sans.webp">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/blog/blog.css">
+<style>
+  .quo { max-width: 860px; margin-inline: auto; }
+  .quo__tete { margin: 2.6rem 0 3.4rem; text-align: center; }
+  .quo h1 { font-size: var(--step-3); line-height: 1.1; margin: 0 0 .6rem; }
+  .quo__lede { font-size: var(--step-1); line-height: 1.5; color: var(--ink-soft); margin: 0 auto; max-width: 56ch; }
+  .quo h2 { font-size: var(--step-2); line-height: 1.2; margin: 3rem 0 .5rem; }
+  .quo p { line-height: 1.65; max-width: 62ch; }
+
+  /* --- le carrousel des postures, repris de l'accueil --- */
+  .carou { display: grid; gap: .8rem; min-width: 0; max-width: 100%; }
+  .carou__cap { font-family: "Archivo", sans-serif; font-size: var(--step--1); color: var(--ink-muted); margin: 0; }
+  .carou__piste { position: relative; min-width: 0; max-width: 100%; }
+  .eveil {
+    display: flex; gap: .8rem; overflow-x: auto; scroll-behavior: smooth;
+    scroll-snap-type: x mandatory; scrollbar-width: none;
+    max-width: 100%; min-width: 0;
+  }
+  .eveil::-webkit-scrollbar { display: none; }
+  .carou__b {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+    width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line);
+    background: var(--surface); color: var(--ink); font-size: 1.1rem; line-height: 1;
+    cursor: pointer; display: grid; place-items: center;
+  }
+  .carou__b--g { left: -.7rem; }
+  .carou__b--d { right: -.7rem; }
+  .carou__b:disabled { opacity: .25; cursor: default; }
+
+  .ev {
+    flex: 0 0 clamp(150px, 46%, 200px); scroll-snap-align: start;
+    background: #FFFFFF; border-radius: 8px; padding: .8rem .8rem .9rem;
+    display: grid; gap: .15rem; justify-items: center;
+    container-type: inline-size;
+    --f: calc(100cqw / 728);
+  }
+  .ev__box { height: calc(100cqw * .70); width: 100%; margin-bottom: calc(100cqw * .13); display: flex; align-items: flex-end; justify-content: center; }
+  /* bl descend la photo pour aligner la pointe du tapis sur celle des voisines */
+  .ev__box img { width: calc(var(--w) * var(--f)); height: auto; max-width: 100%; max-height: 100%; flex: none;
+                 margin-bottom: calc(var(--bl, 0) * var(--f) * -1); }
+  .ev__t { display: flex; align-items: baseline; gap: .4rem; margin-top: 0; }
+  .ev__n { font-family: "Archivo", sans-serif; font-size: .78rem; font-weight: 700; color: #B09154; }
+  .ev__nom { font-family: "Archivo", sans-serif; font-size: .92rem; font-weight: 600; color: #2A2419; }
+  .ev__eff { font-size: .82rem; color: #7A6A50; text-align: center; line-height: 1.3; margin: 0; }
+  .ev__eff b { font-weight: 600; color: #5C4E38; }
+
+  /* --- les 3 vidéos --- */
+  .etapes { display: grid; gap: 2.2rem; margin-top: 1.4rem; }
+  @media (min-width: 760px) { .etapes { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; } }
+  /* chaque etape est un panneau, et l'affiche est poussee en bas : les
+     3 ecrans tombent donc sur la meme ligne quelle que soit la longueur
+     du texte au-dessus. */
+  .etape { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+           padding: 1.1rem; display: flex; flex-direction: column; }
+  .etape h3 { font-family: "Archivo", sans-serif; font-size: var(--step-1); margin: 0 0 .35rem; color: var(--accent); }
+  /* la durée est une indication, pas un titre */
+  .etape h3 span { font-size: var(--step--1); font-weight: 400; color: var(--ink-muted); white-space: nowrap; }
+  .etape p { font-size: var(--step--1); color: var(--ink-soft); margin: 0 0 1rem; line-height: 1.55; }
+  .ecran { margin-top: auto; }
+  .ecran {
+    display: block; width: 100%; padding: 0; border: 1px solid var(--line);
+    border-radius: var(--radius-lg); overflow: hidden; background: var(--fonce);
+    cursor: pointer; position: relative; line-height: 0;
+  }
+  .ecran:hover { border-color: var(--accent); }
+  .ecran img { width: 100%; height: auto; display: block; }
+  .ecran__play {
+    position: absolute; inset: 0; display: grid; place-items: center;
+  }
+  .ecran__play svg { width: 42px; height: 48px; fill: #FFFFFF; filter: drop-shadow(0 2px 8px rgba(0,0,0,.55)); }
+
+  /* --- la porte vers la version à la sangle, et vers le site --- */
+
+  /* un texte et son bouton côte à côte, qui passent l'un sous l'autre
+     quand l'écran est trop étroit */
+  .rang { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.4rem; margin-top: 1rem; }
+  .rang h2, .rang p { margin: 0; }
+  .fin { margin-top: 3.4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  .fin h2 { margin-top: 0; }
+
+  /* --- la fenêtre du lecteur --- */
+  .vid { position: fixed; inset: 0; z-index: 50; background: rgba(10,14,24,.88); display: grid; place-items: center; padding: var(--gutter); }
+  /* sans cette ligne le display:grid ci-dessus bat l'attribut hidden, et le
+     voile de la fenetre recouvre toute la page. */
+  .vid[hidden] { display: none; }
+  .vid__box { width: min(1100px, 100%); display: grid; gap: .7rem; justify-items: end; }
+  .vid__close { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: var(--radius); padding: .4rem .8rem; cursor: pointer; font-family: "Archivo", sans-serif; font-size: .85rem; }
+  .vid__close:hover { border-color: var(--accent); color: var(--accent); }
+  .vid__cadre { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius-lg); overflow: hidden; }
+  .vid__cadre iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+
+<!-- PAS DE MENU ICI, décision du 25 décembre 2026. Celui qui tape jagi.fr
+     arrive envoyé par son praticien : un menu qui ouvre sur une boutique
+     transformerait une recommandation de soin en couloir de vente. Le logo
+     reste, il ramène au site et il rassure. La porte vers before-s.com est
+     en bas de page, après le contenu. -->
+<header class="topbar"><div class="wrap topbar__in">
+  <a class="brand" href="/" aria-label="Before-S, retour à l'accueil"><img src="/photo-marque/before-s.webp" alt="Before-S" width="157" height="38"></a>
+</div></header>
+
+<main class="wrap">
+  <div class="quo">
+
+    <div class="quo__tete">
+      <h1>L'éveil musculaire</h1>
+      <p class="quo__lede">La souplesse importe peu, découvrez ce que chaque posture procure.</p>
+    </div>
+
+    <div class="carou">
+      <div class="carou__piste">
+        <button class="carou__b carou__b--g" type="button" data-sens="-1" aria-label="Postures précédentes">&#8249;</button>
+        <div class="eveil" id="galeveil"></div>
+        <button class="carou__b carou__b--d" type="button" data-sens="1" aria-label="Postures suivantes">&#8250;</button>
+      </div>
+    </div>
+
+    <h2>Familiarisez-vous avec ces 3 vidéos.</h2>
+
+    <div class="etapes">
+
+      <section class="etape">
+        <h3>DÉCOUVERTE <span>(11mn)</span></h3>
+        <p>condensé et sans le croissant de lune</p>
+        <button class="ecran" type="button" data-video="4f016046-4f0d-4dcd-a75a-84b0f8f6517f">
+          <img src="/before-start/affiches/decouverte-sans.webp" alt="Before-Start Découverte" width="1280" height="720" loading="lazy">
+          <span class="ecran__play" aria-hidden="true"><svg viewBox="0 0 16 18"><path d="M15 9 0 18V0z"/></svg></span>
+        </button>
+      </section>
+
+      <section class="etape">
+        <h3>INITIATION <span>(13mn)</span></h3>
+        <p>avec le croissant de lune</p>
+        <button class="ecran" type="button" data-video="b511c415-15e2-48a5-9a5a-586bfe2f4605">
+          <img src="/before-start/affiches/initiation-sans.webp" alt="Before-Start Initiation" width="1280" height="720" loading="lazy">
+          <span class="ecran__play" aria-hidden="true"><svg viewBox="0 0 16 18"><path d="M15 9 0 18V0z"/></svg></span>
+        </button>
+      </section>
+
+      <section class="etape">
+        <h3>INITIATION speed <span>(13 mn)</span></h3>
+        <p>Les postures s'enchainent rapidement.</p>
+        <button class="ecran" type="button" data-video="09bcfea9-9582-4644-b9a9-134dbfef8e90">
+          <img src="/before-start/affiches/speed-sans.webp" alt="Before-Start Initiation SPEED" width="1280" height="720" loading="lazy">
+          <span class="ecran__play" aria-hidden="true"><svg viewBox="0 0 16 18"><path d="M15 9 0 18V0z"/></svg></span>
+        </button>
+      </section>
+
+    </div>
+
+    <h2>Après l'apprentissage</h2>
+    <div class="rang">
+      <p>Découvrez les audios de l'éveil musculaire</p>
+      <a class="btn" href="/?audios=1">entre 5,40mn et 11mn</a>
+    </div>
+
+    <div class="fin">
+      <h2>Pour faciliter le placement dans certaines postures.</h2>
+      <div class="rang">
+        <p>utilisez des sangles</p>
+        <a class="btn" href="/quotidien/avec-sangle/">VIDEOS avec sangles</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div class="vid" id="vid" hidden>
+  <div class="vid__box">
+    <button class="vid__close" id="vidclose" type="button">Fermer</button>
+    <!-- Le cadre du lecteur Bunny est créé au clic et détruit à la fermeture.
+         Rien n'est appelé chez Bunny tant que personne ne demande la vidéo. -->
+    <div class="vid__cadre" id="vidcadre"></div>
+  </div>
+</div>
+
+<footer class="foot"><div class="wrap foot__in">
+  <div>
+    <a class="brand" href="/"><img src="/photo-marque/before-s.webp" alt="Before-S" width="207" height="50" style="height:50px"></a>
+    <p class="foot__def">Before-S est une méthode de yoga accessible et détaillée : un éveil musculaire gratuit de 12 postures allongé sur le dos, qui se pratique dans un lit, sans tapis ni tenue.</p>
+  </div>
+  <nav class="foot__col" aria-label="Ressources">
+    <h2>Ressources</h2>
+    <ul>
+      <li><a href="/before-start/">Before-Start en vidéo</a></li>
+      <li><a href="/blog/">Tous les articles</a></li>
+    </ul>
+  </nav>
+  <p class="foot__legal">Before-S, marque déposée à l'INPI. Tous droits réservés. <a href="/mentions-legales.html">Mentions légales</a> · <a href="/cgv.html">Conditions générales de vente</a> · <a href="/confidentialite.html">Politique de confidentialité</a> · <a href="mailto:contact@before-s.com">contact@before-s.com</a><br>
+  Les séances proposées ne remplacent pas un avis médical. En cas de douleur ou de pathologie, demandez conseil à votre médecin avant de pratiquer.</p>
+</div></footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Les 11 postures de la séance sans sangles, dans l'ordre, recopiées des
+     fiches de l'accueil. bl descend la photo quand sa pointe de tapis est
+     plus haute que celle des voisines. */
+  var POSTURES = [
+    { n: "demi Pont",        w: 505, h: 230, bl: 0,  i: "/photo-posture/demi-pont.webp",         e: "assouplit <b>la colonne vertébrale</b>" },
+    { n: "Bâton",            w: 680, h: 312, bl: 65, i: "/photo-posture/baton.webp",             e: "étire <b>bras et mollets</b>" },
+    { n: "Croissant de lune", w: 627, h: 332, bl: 86, i: "/photo-posture/croissant-de-lune.webp", e: "ouvre <b>flancs et aisselles</b>" },
+    { n: "Croisé",           w: 581, h: 328, bl: 42,  i: "/photo-posture/croise.webp",            e: "stimule <b>la mobilité du dos</b>" },
+    { n: "Estomac",          w: 512, h: 382, bl: 66, i: "/photo-posture/estomac.webp",           e: "tonifie <b>l'arrière des cuisses</b>" },
+    { n: "Équerre allongée", w: 399, h: 476, bl: 0,  i: "/photo-posture/equerre-allongee.webp",  e: "renforce <b>les abdos</b>" },
+    { n: "Aigle en torsion", w: 624, h: 339, bl: 40,  i: "/photo-posture/aigle-en-torsion.webp",  e: "amplifie <b>la rotation du buste</b>" },
+    { n: "Grand écart",      w: 459, h: 507, bl: 0, i: "/photo-posture/grand-ecart.webp",       e: "raffermit <b>les adducteurs</b>" },
+    { n: "Expire",           w: 423, h: 191, bl: 0,  i: "/photo-posture/expire.webp",            e: "comprime <b>les poumons</b>" },
+    { n: "Inspire",          w: 595, h: 184, bl: 0,  i: "/photo-posture/inspire.webp",           e: "déploie <b>la cage thoracique</b>" },
+    { n: "Repos",            w: 651, h: 374, bl: 94, i: "/photo-posture/repos.webp",             e: "relaxe <b>épaules et hanches</b>" }
+  ];
+
+  var gal = document.getElementById("galeveil");
+  var flecheG = document.querySelector(".carou__b--g");
+  var flecheD = document.querySelector(".carou__b--d");
+
+  function echappe(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+
+  gal.innerHTML = POSTURES.map(function (p, i) {
+    return '<article class="ev" style="--w:' + p.w + ';--h:' + p.h + ';--bl:' + p.bl + '">' +
+             '<div class="ev__box"><img src="' + p.i + '" alt="Posture ' + echappe(p.n) + '" loading="lazy"></div>' +
+             '<span class="ev__t"><span class="ev__n">' + (i + 1) + '</span>' +
+             '<span class="ev__nom">' + echappe(p.n) + '</span></span>' +
+             '<span class="ev__eff">' + p.e + '</span>' +
+           '</article>';
+  }).join("");
+
+  function majFleches() {
+    var fin = gal.scrollWidth - gal.clientWidth - 2;
+    flecheG.disabled = gal.scrollLeft <= 2;
+    flecheD.disabled = gal.scrollLeft >= fin;
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".carou__b"), function (b) {
+    b.addEventListener("click", function () {
+      var carte = gal.querySelector(".ev");
+      var pas = carte ? carte.offsetWidth + 13 : 200;
+      gal.scrollLeft += pas * 2 * Number(b.getAttribute("data-sens"));
+    });
+  });
+
+  gal.addEventListener("scroll", majFleches);
+  window.addEventListener("resize", majFleches);
+  majFleches();
+
+  /* --- le lecteur Bunny --- */
+  var BIBLIO = "816710";
+  var fen = document.getElementById("vid");
+  var boite = document.getElementById("vidcadre");
+
+  Array.prototype.forEach.call(document.querySelectorAll(".ecran"), function (e) {
+    e.addEventListener("click", function () {
+      var id = e.getAttribute("data-video");
+      if (!id) { return; }
+      var cadre = document.createElement("iframe");
+      cadre.setAttribute("src", "https://player.mediadelivery.net/embed/" + BIBLIO
+        + "/" + id + "?autoplay=true&loop=false&muted=false&preload=true&responsive=true");
+      cadre.setAttribute("loading", "lazy");
+      cadre.setAttribute("allow", "accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;");
+      cadre.setAttribute("allowfullscreen", "true");
+      cadre.setAttribute("title", "Lecteur vidéo Before-S");
+      boite.innerHTML = "";
+      boite.appendChild(cadre);
+      fen.hidden = false;
+    });
+  });
+
+  function fermer() {
+    boite.innerHTML = "";
+    fen.hidden = true;
+  }
+
+  document.getElementById("vidclose").addEventListener("click", fermer);
+  fen.addEventListener("click", function (e) { if (e.target === fen) { fermer(); } });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !fen.hidden) { fermer(); }
+  });
+}());
+</script>
+
+</body>
+</html>
