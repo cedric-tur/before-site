@@ -55,9 +55,10 @@
   .duo { display: grid; grid-template-columns: 1fr; gap: 1.6rem 1.4rem; margin-top: 1.4rem; }
   @media (min-width: 720px) { .duo { grid-template-columns: 1fr 1fr; } }
   .bloc { display: flex; flex-direction: column; gap: .35rem; }
-  /* La photo des sangles passe au-dessus du texte et se cale a gauche. */
-  .bloc--sangles .vue { align-self: flex-start; }
+  /* La photo des sangles passe au-dessus du texte, les 2 centres. */
+  .bloc--sangles .vue { align-self: center; }
   .bloc--sangles .vue img { max-width: 300px; }
+  .bloc--sangles p { text-align: center; }
   .duo p { margin: 0; }
   .centre { text-align: center; }
   /* balance : le navigateur egalise la longueur des lignes du bloc,
